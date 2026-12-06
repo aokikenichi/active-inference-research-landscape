@@ -1,0 +1,206 @@
+{
+  "lab_id": "LAB-01",
+  "abs_tolerance": 1e-09,
+  "relative_tolerance": 1e-08,
+  "cases": [
+    {
+      "name": "default",
+      "input": {
+        "prior_r": 0.5,
+        "noise": 0.2,
+        "observation": "R"
+      },
+      "expected": {
+        "posterior": [
+          0.2,
+          0.8
+        ],
+        "likelihood": [
+          0.2,
+          0.8
+        ],
+        "entropy_prior": 0.6931471805599453,
+        "entropy_posterior": 0.5004024235381879,
+        "exact": {
+          "vfe": 0.6931471805599453,
+          "negative_elbo": 0.6931471805599454,
+          "elbo": -0.6931471805599454,
+          "negative_log_evidence": 0.6931471805599453,
+          "posterior_gap": 0.0,
+          "complexity": 0.19274475702175747,
+          "negative_accuracy": 0.5004024235381879
+        },
+        "trial_vfe": 0.916290731874155,
+        "trial_vfe_status": "finite"
+      }
+    },
+    {
+      "name": "opposing_prior",
+      "input": {
+        "prior_r": 0.8,
+        "noise": 0.2,
+        "observation": "L"
+      },
+      "expected": {
+        "posterior": [
+          0.4999999999999999,
+          0.5000000000000001
+        ],
+        "likelihood": [
+          0.8,
+          0.2
+        ],
+        "entropy_prior": 0.5004024235381879,
+        "entropy_posterior": 0.6931471805599453,
+        "exact": {
+          "vfe": 1.1394342831883648,
+          "negative_elbo": 1.1394342831883648,
+          "elbo": -1.1394342831883648,
+          "negative_log_evidence": 1.1394342831883648,
+          "posterior_gap": 0.0,
+          "complexity": 0.2231435513142097,
+          "negative_accuracy": 0.9162907318741552
+        },
+        "trial_vfe": 1.3321790402101223,
+        "trial_vfe_status": "finite"
+      }
+    },
+    {
+      "name": "uninformative",
+      "input": {
+        "prior_r": 0.3,
+        "noise": 0.5,
+        "observation": "R"
+      },
+      "expected": {
+        "posterior": [
+          0.7,
+          0.3
+        ],
+        "likelihood": [
+          0.5,
+          0.5
+        ],
+        "entropy_prior": 0.6108643020548935,
+        "entropy_posterior": 0.6108643020548935,
+        "exact": {
+          "vfe": 0.6931471805599453,
+          "negative_elbo": 0.6931471805599453,
+          "elbo": -0.6931471805599453,
+          "negative_log_evidence": 0.6931471805599453,
+          "posterior_gap": 0.0,
+          "complexity": 0.0,
+          "negative_accuracy": 0.6931471805599453
+        },
+        "trial_vfe": 0.6931471805599453,
+        "trial_vfe_status": "finite"
+      }
+    },
+    {
+      "name": "exact_observation",
+      "input": {
+        "prior_r": 0.5,
+        "noise": 0.0,
+        "observation": "R",
+        "q_right": 0.5
+      },
+      "expected": {
+        "posterior": [
+          0.0,
+          1.0
+        ],
+        "likelihood": [
+          0.0,
+          1.0
+        ],
+        "entropy_prior": 0.6931471805599453,
+        "entropy_posterior": -0.0,
+        "exact": {
+          "vfe": 0.6931471805599453,
+          "negative_elbo": 0.6931471805599453,
+          "elbo": -0.6931471805599453,
+          "negative_log_evidence": 0.6931471805599453,
+          "posterior_gap": 0.0,
+          "complexity": 0.6931471805599453,
+          "negative_accuracy": -0.0
+        },
+        "trial_vfe": null,
+        "trial_vfe_status": "infinite"
+      }
+    },
+    {
+      "name": "impossible",
+      "input": {
+        "prior_r": 0.0,
+        "noise": 0.0,
+        "observation": "R"
+      },
+      "expected": {
+        "error": "impossible_observation"
+      }
+    },
+    {
+      "name": "inverted",
+      "input": {
+        "prior_r": 0.5,
+        "noise": 1.0,
+        "observation": "R"
+      },
+      "expected": {
+        "posterior": [
+          1.0,
+          0.0
+        ],
+        "likelihood": [
+          1.0,
+          0.0
+        ],
+        "entropy_prior": 0.6931471805599453,
+        "entropy_posterior": -0.0,
+        "exact": {
+          "vfe": 0.6931471805599453,
+          "negative_elbo": 0.6931471805599453,
+          "elbo": -0.6931471805599453,
+          "negative_log_evidence": 0.6931471805599453,
+          "posterior_gap": 0.0,
+          "complexity": 0.6931471805599453,
+          "negative_accuracy": -0.0
+        },
+        "trial_vfe": null,
+        "trial_vfe_status": "infinite"
+      }
+    },
+    {
+      "name": "degenerate_prior",
+      "input": {
+        "prior_r": 1.0,
+        "noise": 0.2,
+        "observation": "L",
+        "q_right": 0.0
+      },
+      "expected": {
+        "posterior": [
+          0.0,
+          1.0
+        ],
+        "likelihood": [
+          0.8,
+          0.2
+        ],
+        "entropy_prior": -0.0,
+        "entropy_posterior": -0.0,
+        "exact": {
+          "vfe": 1.6094379124341003,
+          "negative_elbo": 1.6094379124341003,
+          "elbo": -1.6094379124341003,
+          "negative_log_evidence": 1.6094379124341003,
+          "posterior_gap": 0.0,
+          "complexity": 0.0,
+          "negative_accuracy": 1.6094379124341003
+        },
+        "trial_vfe": null,
+        "trial_vfe_status": "infinite"
+      }
+    }
+  ]
+}

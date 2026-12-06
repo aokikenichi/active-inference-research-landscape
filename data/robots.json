@@ -1,0 +1,152 @@
+[
+  {
+    "id": "ROB-01",
+    "paper_ids": [
+      "AI-P021"
+    ],
+    "evidence_ids": [],
+    "platform": null,
+    "environment": "review",
+    "task_ja": "分野全体"
+  },
+  {
+    "id": "ROB-02",
+    "paper_ids": [
+      "AI-P022"
+    ],
+    "evidence_ids": [],
+    "platform": null,
+    "environment": "review",
+    "task_ja": "制御・探索の可能性"
+  },
+  {
+    "id": "ROB-03",
+    "paper_ids": [
+      "AI-P039"
+    ],
+    "evidence_ids": [
+      "AI-E026"
+    ],
+    "platform": "robot arm",
+    "environment": "physical",
+    "task_ja": "階層型モデルで操作"
+  },
+  {
+    "id": "ROB-04",
+    "paper_ids": [
+      "AI-P053"
+    ],
+    "evidence_ids": [],
+    "platform": "mobile robot",
+    "environment": "physical_reported_preprint",
+    "task_ja": "世界モデル探索・移動"
+  },
+  {
+    "id": "ROB-05",
+    "paper_ids": [
+      "AI-P106"
+    ],
+    "evidence_ids": [
+      "AI-E036"
+    ],
+    "platform": "PR2",
+    "environment": "simulation",
+    "task_ja": "7自由度アームで到達"
+  },
+  {
+    "id": "ROB-06",
+    "paper_ids": [
+      "AI-P094"
+    ],
+    "evidence_ids": [
+      "AI-E021"
+    ],
+    "platform": "Torobo",
+    "environment": "physical",
+    "task_ja": "目標指向動作の追加学習"
+  },
+  {
+    "id": "ROB-07",
+    "paper_ids": [
+      "AI-P095"
+    ],
+    "evidence_ids": [
+      "AI-E022"
+    ],
+    "platform": "humanoid",
+    "environment": "mixed",
+    "task_ja": "目標と行動の推論"
+  },
+  {
+    "id": "ROB-08",
+    "paper_ids": [
+      "AI-P096"
+    ],
+    "evidence_ids": [
+      "AI-E023"
+    ],
+    "platform": "iCub",
+    "environment": "physical",
+    "task_ja": "到達・追跡"
+  },
+  {
+    "id": "ROB-09",
+    "paper_ids": [
+      "AI-P097"
+    ],
+    "evidence_ids": [
+      "AI-E024"
+    ],
+    "platform": "7-DoF arm",
+    "environment": "simulation",
+    "task_ja": "能動視覚"
+  },
+  {
+    "id": "ROB-10",
+    "paper_ids": [
+      "AI-P098"
+    ],
+    "evidence_ids": [
+      "AI-E025"
+    ],
+    "platform": "robot arm",
+    "environment": "physical",
+    "task_ja": "デモを使った操作"
+  },
+  {
+    "id": "ROB-11",
+    "paper_ids": [
+      "AI-P099"
+    ],
+    "evidence_ids": [
+      "AI-E027"
+    ],
+    "platform": "mobile robot",
+    "environment": "mixed_preprint",
+    "task_ja": "未知環境移動"
+  },
+  {
+    "id": "ROB-12",
+    "paper_ids": [
+      "AI-P100"
+    ],
+    "evidence_ids": [
+      "AI-E028"
+    ],
+    "platform": "Torobo",
+    "environment": "physical",
+    "task_ja": "動的再計画"
+  },
+  {
+    "id": "ROB-13",
+    "paper_ids": [
+      "AI-P060"
+    ],
+    "evidence_ids": [
+      "AI-E034"
+    ],
+    "platform": "Franka",
+    "environment": "physical_preprint",
+    "task_ja": "JEPAで画像目標操作"
+  }
+]

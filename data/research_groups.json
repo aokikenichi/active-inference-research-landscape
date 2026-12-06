@@ -1,0 +1,205 @@
+[
+  {
+    "id": "AI-GRP01",
+    "title_en": "Friston / clinical neuroscience and Bayesian mechanics",
+    "title_ja": "Fristonらの臨床神経科学・ベイズ力学",
+    "domain_ids": [
+      "R02",
+      "R03",
+      "R06"
+    ],
+    "paper_ids": [
+      "AI-P003",
+      "AI-P015",
+      "AI-P016",
+      "AI-P073"
+    ],
+    "source_urls": [
+      "https://pubmed.ncbi.nlm.nih.gov/17097864/",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC6848054/",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC7732703/",
+      "https://doi.org/10.1098/rspa.2021.0518"
+    ],
+    "evidence_type": "Editorial grouping",
+    "verification": "editorial_review",
+    "checked_on": "2026-12-05"
+  },
+  {
+    "id": "AI-GRP02",
+    "title_en": "Sussex / computational neuroscience and alternatives",
+    "title_ja": "Sussex周辺の計算論・批判",
+    "domain_ids": [
+      "R05",
+      "R10"
+    ],
+    "paper_ids": [
+      "AI-P018",
+      "AI-P024",
+      "AI-P025",
+      "AI-P040"
+    ],
+    "source_urls": [
+      "https://pubmed.ncbi.nlm.nih.gov/33400900/",
+      "https://arxiv.org/abs/2006.12964",
+      "https://pubmed.ncbi.nlm.nih.gov/34895862/",
+      "https://www.nature.com/articles/s41467-026-77209-5"
+    ],
+    "evidence_type": "Editorial grouping",
+    "verification": "editorial_review",
+    "checked_on": "2026-12-05"
+  },
+  {
+    "id": "AI-GRP03",
+    "title_en": "Robotics and embodied inference",
+    "title_ja": "ロボティクスと身体化推論",
+    "domain_ids": [
+      "R07"
+    ],
+    "paper_ids": [
+      "AI-P021",
+      "AI-P022",
+      "AI-P039",
+      "AI-P094",
+      "AI-P095",
+      "AI-P096",
+      "AI-P097",
+      "AI-P098",
+      "AI-P099",
+      "AI-P100",
+      "AI-P106"
+    ],
+    "source_urls": [
+      "https://arxiv.org/abs/2112.01871",
+      "https://pubmed.ncbi.nlm.nih.gov/35327872/",
+      "https://keio.elsevierpure.com/en/publications/real-world-robot-control-by-deep-active-inference-with-a-temporal/"
+    ],
+    "evidence_type": "Editorial grouping",
+    "verification": "editorial_review",
+    "checked_on": "2026-12-05"
+  },
+  {
+    "id": "AI-GRP04",
+    "title_en": "Predictive maps and hippocampal structure",
+    "title_ja": "予測地図と海馬の構造学習",
+    "domain_ids": [
+      "R06"
+    ],
+    "paper_ids": [
+      "AI-P034",
+      "AI-P035",
+      "AI-P036",
+      "AI-P090",
+      "AI-P091",
+      "AI-P092",
+      "AI-P093"
+    ],
+    "source_urls": [
+      "https://pubmed.ncbi.nlm.nih.gov/33181068/",
+      "https://pubmed.ncbi.nlm.nih.gov/28967910/",
+      "https://ieeexplore.ieee.org/document/6795455/"
+    ],
+    "evidence_type": "Editorial grouping",
+    "verification": "editorial_review",
+    "checked_on": "2026-12-05"
+  },
+  {
+    "id": "AI-GRP05",
+    "title_en": "Structure learning and collective behaviour",
+    "title_ja": "構造学習・集合行動",
+    "domain_ids": [
+      "R08",
+      "R09"
+    ],
+    "paper_ids": [
+      "AI-P040",
+      "AI-P051",
+      "AI-P101",
+      "AI-P103"
+    ],
+    "source_urls": [
+      "https://www.nature.com/articles/s41467-026-77209-5",
+      "https://pubmed.ncbi.nlm.nih.gov/35455140/"
+    ],
+    "evidence_type": "Editorial grouping",
+    "verification": "editorial_review",
+    "checked_on": "2026-12-05"
+  },
+  {
+    "id": "AI-GRP06",
+    "title_en": "Empirical model comparison",
+    "title_ja": "経験的モデル比較と反証可能性",
+    "domain_ids": [
+      "R06",
+      "R10"
+    ],
+    "paper_ids": [
+      "AI-P031",
+      "AI-P042",
+      "AI-P077",
+      "AI-P078"
+    ],
+    "researcher_ids": [
+      "AI-A011",
+      "AI-A025",
+      "AI-A026",
+      "AI-A027"
+    ],
+    "source_urls": [
+      "https://pubmed.ncbi.nlm.nih.gov/38030100/",
+      "https://pubmed.ncbi.nlm.nih.gov/42285188/",
+      "https://pubmed.ncbi.nlm.nih.gov/32083297/",
+      "https://pubmed.ncbi.nlm.nih.gov/36271279/"
+    ],
+    "evidence_type": "Editorial cluster",
+    "verification": "editorial_scope",
+    "checked_on": "2026-12-06"
+  },
+  {
+    "id": "AI-GRP07",
+    "title_en": "Cognitive neurorobotics",
+    "title_ja": "認知発達ロボティクスと生成モデル",
+    "domain_ids": [
+      "R07"
+    ],
+    "paper_ids": [
+      "AI-P039",
+      "AI-P094",
+      "AI-P095",
+      "AI-P098",
+      "AI-P100"
+    ],
+    "researcher_ids": [
+      "AI-A022",
+      "AI-A023",
+      "AI-A024"
+    ],
+    "source_urls": [
+      "https://keio.elsevierpure.com/en/publications/real-world-robot-control-by-deep-active-inference-with-a-temporal/",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC10670890/",
+      "https://pubmed.ncbi.nlm.nih.gov/35455132/",
+      "https://ieeexplore.ieee.org/document/10710342",
+      "https://onlinelibrary.wiley.com/doi/full/10.1111/tops.70081"
+    ],
+    "evidence_type": "Editorial cluster",
+    "verification": "editorial_scope",
+    "checked_on": "2026-12-06"
+  },
+  {
+    "id": "AI-GRP08",
+    "title_en": "Socially shared cognition",
+    "title_ja": "共同カテゴリ学習における共同認知",
+    "domain_ids": [
+      "R09"
+    ],
+    "paper_ids": [
+      "AI-P101"
+    ],
+    "researcher_ids": [],
+    "source_urls": [
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC12845576/"
+    ],
+    "evidence_type": "Editorial cluster",
+    "verification": "editorial_scope",
+    "checked_on": "2026-12-06"
+  }
+]

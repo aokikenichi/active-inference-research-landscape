@@ -1,0 +1,33 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "concept_dependencies",
+  "type": "array",
+  "items": {
+    "type": "object",
+    "required": [
+      "id",
+      "from_equation_id",
+      "to_equation_id",
+      "type"
+    ],
+    "properties": {
+      "from_equation_id": {
+        "type": "string"
+      },
+      "id": {
+        "type": "string",
+        "minLength": 1
+      },
+      "relation_scope": {
+        "type": "string"
+      },
+      "to_equation_id": {
+        "type": "string"
+      },
+      "type": {
+        "type": "string"
+      }
+    },
+    "additionalProperties": false
+  }
+}

@@ -1,0 +1,194 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "evidence",
+  "type": "array",
+  "items": {
+    "type": "object",
+    "required": [
+      "id",
+      "paper_ids",
+      "domain_ids",
+      "question_ja",
+      "evidence_type",
+      "study_design",
+      "finding_ja",
+      "limitations_ja",
+      "sample_size",
+      "directness",
+      "active_inference_specificity",
+      "competitor_comparison",
+      "causal_intervention",
+      "independent_replication",
+      "verification_status",
+      "source_urls",
+      "claim_ids",
+      "public"
+    ],
+    "properties": {
+      "active_inference_specificity": {
+        "type": "string"
+      },
+      "alternative_explanation_ja": {
+        "type": [
+          "null",
+          "string"
+        ]
+      },
+      "authors_interpretation_ja": {
+        "type": [
+          "null",
+          "string"
+        ]
+      },
+      "causal_intervention": {
+        "type": "object",
+        "required": [
+          "status",
+          "target_ja",
+          "demonstrates_aif_specific_mechanism"
+        ],
+        "properties": {
+          "status": {
+            "type": "string"
+          },
+          "target_ja": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "demonstrates_aif_specific_mechanism": {
+            "type": [
+              "boolean",
+              "null"
+            ]
+          }
+        }
+      },
+      "claim_ids": {
+        "type": "array",
+        "items": {
+          "type": "string"
+        }
+      },
+      "comparison_models": {
+        "type": "array",
+        "items": {
+          "type": "string"
+        }
+      },
+      "competitor_comparison": {
+        "type": "string"
+      },
+      "directness": {
+        "type": "string"
+      },
+      "domain_ids": {
+        "type": "array",
+        "items": {
+          "type": "string"
+        }
+      },
+      "evidence_type": {
+        "type": "string"
+      },
+      "finding_ja": {
+        "type": "string"
+      },
+      "id": {
+        "type": "string",
+        "minLength": 1
+      },
+      "independent_replication": {
+        "type": "string"
+      },
+      "limitations_ja": {
+        "type": "string"
+      },
+      "origin": {
+        "type": "string"
+      },
+      "outcome_metric_ja": {
+        "type": [
+          "null",
+          "string"
+        ]
+      },
+      "paper_ids": {
+        "type": "array",
+        "items": {
+          "type": "string"
+        }
+      },
+      "public": {
+        "type": "boolean"
+      },
+      "question_ja": {
+        "type": "string"
+      },
+      "sample_size": {
+        "type": [
+          "array",
+          "null"
+        ],
+        "items": {
+          "type": "object",
+          "required": [
+            "group",
+            "n"
+          ],
+          "properties": {
+            "group": {
+              "type": "string"
+            },
+            "n": {
+              "type": "integer",
+              "minimum": 1
+            }
+          },
+          "additionalProperties": false
+        }
+      },
+      "sample_size_status": {
+        "type": "string"
+      },
+      "source_level_step3": {
+        "type": [
+          "null",
+          "string"
+        ]
+      },
+      "source_locator": {
+        "type": "string"
+      },
+      "source_urls": {
+        "type": "array",
+        "items": {
+          "type": "string"
+        }
+      },
+      "step3_reported_sample_size": {
+        "type": "array",
+        "items": {
+          "type": "object"
+        }
+      },
+      "study_design": {
+        "type": "string"
+      },
+      "subdomain_ids": {
+        "type": "array",
+        "items": {
+          "type": "string"
+        }
+      },
+      "subject_ja": {
+        "type": "string"
+      },
+      "verification_status": {
+        "type": "string"
+      }
+    },
+    "additionalProperties": false
+  }
+}

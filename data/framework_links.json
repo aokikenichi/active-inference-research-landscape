@@ -1,0 +1,71 @@
+[
+  {
+    "id": "FR-01",
+    "status": "established_in_scope",
+    "frameworks": [
+      "JEPA"
+    ],
+    "paper_ids": [
+      "AI-P037",
+      "AI-P060"
+    ],
+    "text_ja": "潜在表現の予測。V-JEPA 2-ACでは行動条件付きの実機計画を報告。"
+  },
+  {
+    "id": "FR-02",
+    "status": "established_in_scope",
+    "frameworks": [
+      "SR",
+      "SF"
+    ],
+    "paper_ids": [
+      "AI-P036",
+      "AI-P061",
+      "AI-P091"
+    ],
+    "text_ja": "方策依存の将来訪問・特徴の期待値。人間fMRIでSRに整合する信号を報告。"
+  },
+  {
+    "id": "FR-03",
+    "status": "established_in_scope",
+    "frameworks": [
+      "Active Inference"
+    ],
+    "paper_ids": [
+      "AI-P008",
+      "AI-P016",
+      "AI-P040"
+    ],
+    "text_ja": "指定されたモデルで信念を更新し、情報利得を含む方策評価が可能。"
+  },
+  {
+    "id": "FR-04",
+    "status": "conceptual",
+    "frameworks": [
+      "JEPA",
+      "SR",
+      "Active Inference"
+    ],
+    "paper_ids": [
+      "AI-P036",
+      "AI-P060",
+      "AI-P016"
+    ],
+    "text_ja": "未来を参照するが予測対象と学習目的が異なる。"
+  },
+  {
+    "id": "FR-05",
+    "status": "hypothetical",
+    "frameworks": [
+      "JEPA",
+      "SR",
+      "Active Inference"
+    ],
+    "paper_ids": [
+      "AI-P039",
+      "AI-P060",
+      "AI-P061"
+    ],
+    "text_ja": "JEPA型潜在動力学、SFの将来特徴、能動推論の信念・情報利得を組み合わせる研究案。"
+  }
+]

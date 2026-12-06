@@ -1,0 +1,7 @@
+{
+  "seed": 61206,
+  "runs": 256,
+  "max_steps": 48,
+  "threshold": 0.95,
+  "feedback_error": 0.04
+}

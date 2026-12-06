@@ -1,0 +1,111 @@
+{
+  "counts": {
+    "source": "canonical public populations",
+    "fields": [
+      "domains",
+      "papers",
+      "equations",
+      "evidence",
+      "labs"
+    ],
+    "filter": "exclude records with public=false"
+  },
+  "reading-paths": {
+    "source": "reading_paths",
+    "fields": [
+      "prerequisites_ja",
+      "page_ids",
+      "paper_ids",
+      "lab_ids"
+    ]
+  },
+  "domains": {
+    "source": "domains",
+    "fields": [
+      "title_ja",
+      "portal_note_ja",
+      "paper_ids"
+    ]
+  },
+  "featured-labs": {
+    "source": "labs",
+    "ids": [
+      "LAB-01",
+      "LAB-03",
+      "LAB-06"
+    ]
+  },
+  "equation-groups": {
+    "source": "equations",
+    "group_by": "level"
+  },
+  "subdomains": {
+    "source": "subdomains"
+  },
+  "ai-comparisons": {
+    "source": "ai_comparisons"
+  },
+  "robot-studies": {
+    "source": "robots"
+  },
+  "evidence-explorer": {
+    "source": "evidence"
+  },
+  "claim-explorer": {
+    "source": "claims"
+  },
+  "open-questions": {
+    "source": "open_questions"
+  },
+  "glossary": {
+    "source": "glossary"
+  },
+  "timeline": {
+    "source": "timeline",
+    "sort_by": [
+      "sort_year",
+      "id"
+    ]
+  },
+  "paper-explorer": {
+    "source": "papers"
+  },
+  "labs": {
+    "source": "labs",
+    "filter": "public=true"
+  },
+  "data-downloads": {
+    "source": "publication metadata"
+  },
+  "changelog": {
+    "source": "CHANGELOG.md"
+  },
+  "lab-01": {
+    "source": "LAB-01",
+    "contract_file": "labs/specifications/LAB-01.md"
+  },
+  "lab-02": {
+    "source": "LAB-02",
+    "contract_file": "labs/specifications/LAB-02.md"
+  },
+  "lab-03": {
+    "source": "LAB-03",
+    "contract_file": "labs/specifications/LAB-03.md"
+  },
+  "lab-04": {
+    "source": "LAB-04",
+    "contract_file": "labs/specifications/LAB-04.md"
+  },
+  "lab-05": {
+    "source": "LAB-05",
+    "contract_file": "labs/specifications/LAB-05.md"
+  },
+  "lab-06": {
+    "source": "LAB-06",
+    "contract_file": "labs/specifications/LAB-06.md"
+  },
+  "lab-07": {
+    "source": "LAB-07",
+    "contract_file": "labs/specifications/LAB-07.md"
+  }
+}

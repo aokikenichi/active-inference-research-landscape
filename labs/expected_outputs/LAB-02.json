@@ -1,0 +1,513 @@
+{
+  "lab_id": "LAB-02",
+  "abs_tolerance": 1e-09,
+  "relative_tolerance": 1e-08,
+  "cases": [
+    {
+      "name": "efe_at_0.01",
+      "input": {
+        "channel": [
+          [
+            0.85,
+            0.22
+          ],
+          [
+            0.15,
+            0.78
+          ]
+        ],
+        "preference": [
+          0.28,
+          0.72
+        ],
+        "policy_state_r": [
+          0.01
+        ],
+        "mismatched_posterior": [
+          [
+            0.85,
+            0.15
+          ],
+          [
+            0.35,
+            0.65
+          ]
+        ],
+        "preferred_state": [
+          0.3,
+          0.7
+        ],
+        "preferred_channel": [
+          [
+            0.72,
+            0.12
+          ],
+          [
+            0.28,
+            0.88
+          ]
+        ],
+        "gfe_transition_prior": [
+          0.55,
+          0.45
+        ]
+      },
+      "expected": {
+        "policy_state_r": 0.01,
+        "matched": {
+          "efe": 1.1156142191355405,
+          "epistemic": 0.009732107215521868,
+          "pragmatic": -1.1253463263510621,
+          "risk": 0.6918631425932957,
+          "ambiguity": 0.42375107654224475,
+          "posterior_gap": 0.0,
+          "outcome": [
+            0.8437,
+            0.1563
+          ]
+        },
+        "mismatch": {
+          "efe": 1.3695368273689164,
+          "epistemic": 0.009732107215521868,
+          "pragmatic": -1.1253463263510621,
+          "risk": 0.6918631425932957,
+          "ambiguity": 0.42375107654224475,
+          "posterior_gap": 0.2539226082333759,
+          "outcome": [
+            0.8437,
+            0.1563
+          ]
+        },
+        "risk_with_state_preference": 1.1394982913672167,
+        "state_preference_induced_outcomes": [
+          0.409,
+          0.591
+        ],
+        "induced_outcome_risk": 0.40302277455048546,
+        "state_to_outcome_gap": 0.7364755168167312,
+        "future_vfe_exact": 0.43348318375776673,
+        "future_vfe_entropy": 0.4334831837577666,
+        "gfe_future_stage": 0.6040241757615102,
+        "gfe_state_cost": 0.5438421733553945,
+        "gfe_preference_normalizer": -1.0554322167294248,
+        "feef_full_joint": 1.1868804701175713,
+        "same_target_efe": 1.610631546659816,
+        "feef_same_likelihood": 1.1394982913672167,
+        "feef_other_outcome_kl": 0.6380569649896495,
+        "feef_other_posterior_kl": 0.5488235051279219,
+        "feef_matched_posterior": 0.6918631425932957
+      }
+    },
+    {
+      "name": "efe_at_0.05",
+      "input": {
+        "channel": [
+          [
+            0.85,
+            0.22
+          ],
+          [
+            0.15,
+            0.78
+          ]
+        ],
+        "preference": [
+          0.28,
+          0.72
+        ],
+        "policy_state_r": [
+          0.05
+        ],
+        "mismatched_posterior": [
+          [
+            0.85,
+            0.15
+          ],
+          [
+            0.35,
+            0.65
+          ]
+        ],
+        "preferred_state": [
+          0.3,
+          0.7
+        ],
+        "preferred_channel": [
+          [
+            0.72,
+            0.12
+          ],
+          [
+            0.28,
+            0.88
+          ]
+        ],
+        "gfe_transition_prior": [
+          0.55,
+          0.45
+        ]
+      },
+      "expected": {
+        "policy_state_r": 0.05,
+        "matched": {
+          "efe": 1.055804522750795,
+          "epistemic": 0.045741371057477775,
+          "pragmatic": -1.1015458938082727,
+          "risk": 0.6278854912635347,
+          "ambiguity": 0.4279190314872603,
+          "posterior_gap": 0.0,
+          "outcome": [
+            0.8184999999999999,
+            0.1815
+          ]
+        },
+        "mismatch": {
+          "efe": 1.2215331923342654,
+          "epistemic": 0.045741371057477775,
+          "pragmatic": -1.1015458938082727,
+          "risk": 0.6278854912635347,
+          "ambiguity": 0.4279190314872603,
+          "posterior_gap": 0.16572866958347052,
+          "outcome": [
+            0.8184999999999999,
+            0.1815
+          ]
+        },
+        "risk_with_state_preference": 0.963092667960703,
+        "state_preference_induced_outcomes": [
+          0.409,
+          0.591
+        ],
+        "induced_outcome_risk": 0.3535694140571587,
+        "state_to_outcome_gap": 0.6095232539035442,
+        "future_vfe_exact": 0.4736604025447382,
+        "future_vfe_entropy": 0.47366040254473807,
+        "gfe_future_stage": 0.4332647469841785,
+        "gfe_state_cost": 0.4093552921828554,
+        "gfe_preference_normalizer": -1.031895067949472,
+        "feef_full_joint": 1.0101466797437848,
+        "same_target_efe": 1.4380657112310455,
+        "feef_same_likelihood": 0.9630926679607031,
+        "feef_other_outcome_kl": 0.5765278401209202,
+        "feef_other_posterior_kl": 0.43361883962286457,
+        "feef_matched_posterior": 0.6278854912635347
+      }
+    },
+    {
+      "name": "efe_at_0.5",
+      "input": {
+        "channel": [
+          [
+            0.85,
+            0.22
+          ],
+          [
+            0.15,
+            0.78
+          ]
+        ],
+        "preference": [
+          0.28,
+          0.72
+        ],
+        "policy_state_r": [
+          0.5
+        ],
+        "mismatched_posterior": [
+          [
+            0.85,
+            0.15
+          ],
+          [
+            0.35,
+            0.65
+          ]
+        ],
+        "preferred_state": [
+          0.3,
+          0.7
+        ],
+        "preferred_channel": [
+          [
+            0.72,
+            0.12
+          ],
+          [
+            0.28,
+            0.88
+          ]
+        ],
+        "gfe_transition_prior": [
+          0.55,
+          0.45
+        ]
+      },
+      "expected": {
+        "policy_state_r": 0.5,
+        "matched": {
+          "efe": 0.6179043765259243,
+          "epistemic": 0.21588665117596728,
+          "pragmatic": -0.8337910277018916,
+          "risk": 0.14309585190723867,
+          "ambiguity": 0.4748085246186856,
+          "posterior_gap": 0.0,
+          "outcome": [
+            0.535,
+            0.465
+          ]
+        },
+        "mismatch": {
+          "efe": 0.6651395871294055,
+          "epistemic": 0.21588665117596728,
+          "pragmatic": -0.8337910277018916,
+          "risk": 0.14309585190723867,
+          "ambiguity": 0.4748085246186856,
+          "posterior_gap": 0.04723521060348125,
+          "outcome": [
+            0.535,
+            0.465
+          ]
+        },
+        "risk_with_state_preference": 0.08717669357238894,
+        "state_preference_induced_outcomes": [
+          0.409,
+          0.591
+        ],
+        "induced_outcome_risk": 0.032178046610749717,
+        "state_to_outcome_gap": 0.054998646961639294,
+        "future_vfe_exact": 0.6906951757946529,
+        "future_vfe_entropy": 0.6906951757946529,
+        "gfe_future_stage": -0.14417259972233065,
+        "gfe_state_cost": 0.005025167926750666,
+        "gfe_preference_normalizer": -0.7671021441750057,
+        "feef_full_joint": 0.1305388269736503,
+        "same_target_efe": 0.6053473515923359,
+        "feef_same_likelihood": 0.087176693572389,
+        "feef_other_outcome_kl": 0.11928412345123357,
+        "feef_other_posterior_kl": 0.011254703522416849,
+        "feef_matched_posterior": 0.14309585190723867
+      }
+    },
+    {
+      "name": "efe_at_0.95",
+      "input": {
+        "channel": [
+          [
+            0.85,
+            0.22
+          ],
+          [
+            0.15,
+            0.78
+          ]
+        ],
+        "preference": [
+          0.28,
+          0.72
+        ],
+        "policy_state_r": [
+          0.95
+        ],
+        "mismatched_posterior": [
+          [
+            0.85,
+            0.15
+          ],
+          [
+            0.35,
+            0.65
+          ]
+        ],
+        "preferred_state": [
+          0.3,
+          0.7
+        ],
+        "preferred_channel": [
+          [
+            0.72,
+            0.12
+          ],
+          [
+            0.28,
+            0.88
+          ]
+        ],
+        "gfe_transition_prior": [
+          0.55,
+          0.45
+        ]
+      },
+      "expected": {
+        "policy_state_r": 0.95,
+        "matched": {
+          "efe": 0.523757108321715,
+          "epistemic": 0.04227905327379544,
+          "pragmatic": -0.5660361615955102,
+          "risk": 0.0020590905716039963,
+          "ambiguity": 0.5216980177501108,
+          "posterior_gap": 0.0,
+          "outcome": [
+            0.2515,
+            0.7484999999999999
+          ]
+        },
+        "mismatch": {
+          "efe": 1.0980098563526908,
+          "epistemic": 0.04227905327379544,
+          "pragmatic": -0.5660361615955102,
+          "risk": 0.0020590905716039963,
+          "ambiguity": 0.5216980177501108,
+          "posterior_gap": 0.574252748030976,
+          "outcome": [
+            0.2515,
+            0.7484999999999999
+          ]
+        },
+        "risk_with_state_preference": 0.20052459361221997,
+        "state_preference_induced_outcomes": [
+          0.409,
+          0.591
+        ],
+        "induced_outcome_risk": 0.054539557185001766,
+        "state_to_outcome_gap": 0.14598503642721833,
+        "future_vfe_exact": 0.5639770710239063,
+        "future_vfe_entropy": 0.5639770710239063,
+        "gfe_future_stage": 0.6114068060199668,
+        "gfe_state_cost": 0.5899589180987915,
+        "gfe_preference_normalizer": -0.5023092204005394,
+        "feef_full_joint": 0.24019484863166107,
+        "same_target_efe": 0.7618928663817719,
+        "feef_same_likelihood": 0.20052459361222005,
+        "feef_other_outcome_kl": 0.0057932848022079556,
+        "feef_other_posterior_kl": 0.23440156382945318,
+        "feef_matched_posterior": 0.0020590905716039963
+      }
+    },
+    {
+      "name": "efe_at_0.99",
+      "input": {
+        "channel": [
+          [
+            0.85,
+            0.22
+          ],
+          [
+            0.15,
+            0.78
+          ]
+        ],
+        "preference": [
+          0.28,
+          0.72
+        ],
+        "policy_state_r": [
+          0.99
+        ],
+        "mismatched_posterior": [
+          [
+            0.85,
+            0.15
+          ],
+          [
+            0.35,
+            0.65
+          ]
+        ],
+        "preferred_state": [
+          0.3,
+          0.7
+        ],
+        "preferred_channel": [
+          [
+            0.72,
+            0.12
+          ],
+          [
+            0.28,
+            0.88
+          ]
+        ],
+        "gfe_transition_prior": [
+          0.55,
+          0.45
+        ]
+      },
+      "expected": {
+        "policy_state_r": 0.99,
+        "matched": {
+          "efe": 0.5333349088714469,
+          "epistemic": 0.008900820181274027,
+          "pragmatic": -0.5422357290527207,
+          "risk": 0.0074689361763203635,
+          "ambiguity": 0.5258659726951264,
+          "posterior_gap": 0.0,
+          "outcome": [
+            0.2263,
+            0.7736999999999999
+          ]
+        },
+        "mismatch": {
+          "efe": 1.2350336393000907,
+          "epistemic": 0.008900820181274027,
+          "pragmatic": -0.5422357290527207,
+          "risk": 0.0074689361763203635,
+          "ambiguity": 0.5258659726951264,
+          "posterior_gap": 0.7016987304286437,
+          "outcome": [
+            0.2263,
+            0.7736999999999999
+          ]
+        },
+        "risk_with_state_preference": 0.3091463881877571,
+        "state_preference_induced_outcomes": [
+          0.409,
+          0.591
+        ],
+        "induced_outcome_risk": 0.07447369362615253,
+        "state_to_outcome_gap": 0.2346726945616046,
+        "future_vfe_exact": 0.5347667928764003,
+        "future_vfe_entropy": 0.5347667928764004,
+        "gfe_future_stage": 0.7950622921591628,
+        "gfe_state_cost": 0.7404994549083026,
+        "gfe_preference_normalizer": -0.4787720716205867,
+        "feef_full_joint": 0.3484884762399252,
+        "same_target_efe": 0.8743544489350515,
+        "feef_same_likelihood": 0.3091463881877572,
+        "feef_other_outcome_kl": 0.01365165686795626,
+        "feef_other_posterior_kl": 0.3348368193719689,
+        "feef_matched_posterior": 0.0074689361763203635
+      }
+    },
+    {
+      "name": "vfe_gap",
+      "input": {
+        "prior_r": 0.5,
+        "noise": 0.2,
+        "observation": "R"
+      },
+      "expected": {
+        "posterior": [
+          0.2,
+          0.8
+        ],
+        "likelihood": [
+          0.2,
+          0.8
+        ],
+        "entropy_prior": 0.6931471805599453,
+        "entropy_posterior": 0.5004024235381879,
+        "exact": {
+          "vfe": 0.6931471805599453,
+          "negative_elbo": 0.6931471805599454,
+          "elbo": -0.6931471805599454,
+          "negative_log_evidence": 0.6931471805599453,
+          "posterior_gap": 0.0,
+          "complexity": 0.19274475702175747,
+          "negative_accuracy": 0.5004024235381879
+        },
+        "trial_vfe": 0.916290731874155,
+        "trial_vfe_status": "finite"
+      }
+    }
+  ]
+}

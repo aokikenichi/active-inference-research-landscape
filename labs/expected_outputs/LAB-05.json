@@ -1,0 +1,117 @@
+{
+  "lab_id": "LAB-05",
+  "abs_tolerance": 1e-09,
+  "relative_tolerance": 1e-08,
+  "cases": [
+    {
+      "name": "sensor_0",
+      "input": {
+        "reliability": 0.96,
+        "alpha": 25,
+        "beta": 25,
+        "observation": 1
+      },
+      "expected": {
+        "categorical_posterior": [
+          0.040000000000000036,
+          0.96
+        ],
+        "categorical_information_nats": 0.5252030328257722,
+        "beta_information_nats": 0.009900019984027453,
+        "beta_predictive_mean": 0.5,
+        "beta_posterior": [
+          26,
+          25
+        ]
+      }
+    },
+    {
+      "name": "sensor_1",
+      "input": {
+        "reliability": 0.5,
+        "alpha": 0.5,
+        "beta": 0.5,
+        "observation": 0
+      },
+      "expected": {
+        "categorical_posterior": [
+          0.5,
+          0.5
+        ],
+        "categorical_information_nats": 0.0,
+        "beta_information_nats": 0.3068528194400547,
+        "beta_predictive_mean": 0.5,
+        "beta_posterior": [
+          0.5,
+          1.5
+        ]
+      }
+    },
+    {
+      "name": "sensor_2",
+      "input": {
+        "reliability": 1.0,
+        "alpha": 0.1,
+        "beta": 50,
+        "observation": 1
+      },
+      "expected": {
+        "categorical_posterior": [
+          0.0,
+          1.0
+        ],
+        "categorical_information_nats": 0.6931471805599453,
+        "beta_information_nats": 0.0037500935923469488,
+        "beta_predictive_mean": 0.0019960079840319364,
+        "beta_posterior": [
+          1.1,
+          50
+        ]
+      }
+    },
+    {
+      "name": "sensor_3",
+      "input": {
+        "reliability": 0.5,
+        "alpha": 50,
+        "beta": 50,
+        "observation": 1
+      },
+      "expected": {
+        "categorical_posterior": [
+          0.5,
+          0.5
+        ],
+        "categorical_information_nats": 0.0,
+        "beta_information_nats": 0.004975001249749478,
+        "beta_predictive_mean": 0.5,
+        "beta_posterior": [
+          51,
+          50
+        ]
+      }
+    },
+    {
+      "name": "sensor_4",
+      "input": {
+        "reliability": 0.94,
+        "alpha": 10,
+        "beta": 10,
+        "observation": 0
+      },
+      "expected": {
+        "categorical_posterior": [
+          0.94,
+          0.06000000000000005
+        ],
+        "categorical_information_nats": 0.46617965805934075,
+        "beta_information_nats": 0.024375777384517572,
+        "beta_predictive_mean": 0.5,
+        "beta_posterior": [
+          10,
+          11
+        ]
+      }
+    }
+  ]
+}

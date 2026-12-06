@@ -1,0 +1,15 @@
+{
+  "seed": 61207,
+  "action_counts": [
+    2,
+    3,
+    4
+  ],
+  "horizons": [
+    2,
+    4,
+    6
+  ],
+  "instances": 12,
+  "beam_width": 3
+}

@@ -1,0 +1,1038 @@
+[
+  {
+    "id": "AI-C001",
+    "claim_ja": "Active Inferenceは知覚と行動を同一生成モデルで扱える",
+    "evidence_type": "Mathematical/Theoretical",
+    "support_paper_ids": [
+      "AI-P005",
+      "AI-P007",
+      "AI-P016"
+    ],
+    "critical_paper_ids": [],
+    "assessment_ja": "数学的枠組みとして成立。生物が実装するかは別。",
+    "status": "conditional",
+    "experiment_ids": [],
+    "source_location": "Step 1 Appendix D",
+    "verification": "inherited_needs_claim_level_review",
+    "checked_on": "2026-12-05",
+    "source_urls": [
+      "https://pubmed.ncbi.nlm.nih.gov/20148260/",
+      "https://pubmed.ncbi.nlm.nih.gov/22864468/",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC7732703/"
+    ],
+    "step2_status": "Conditional",
+    "step3_status": "Supported under Specified Conditions",
+    "step3_reason_ja": "数学的統合は維持。生物実装は別",
+    "evidence_ids": [
+      "AI-E030"
+    ],
+    "public": true,
+    "category": "mathematical"
+  },
+  {
+    "id": "AI-C002",
+    "claim_ja": "情報獲得が方策選択の目的になり得る",
+    "evidence_type": "Mathematical",
+    "support_paper_ids": [
+      "AI-P008",
+      "AI-P016"
+    ],
+    "critical_paper_ids": [
+      "AI-P018"
+    ],
+    "assessment_ja": "成立。ただしEFE導出には議論。",
+    "status": "mathematical",
+    "experiment_ids": [],
+    "source_location": "Step 1 Appendix D",
+    "verification": "inherited_needs_claim_level_review",
+    "checked_on": "2026-12-05",
+    "source_urls": [
+      "https://pubmed.ncbi.nlm.nih.gov/25689102/",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC7732703/",
+      "https://pubmed.ncbi.nlm.nih.gov/33400900/"
+    ],
+    "step2_status": "Conditional",
+    "step3_status": "Established Mathematical Result",
+    "step3_reason_ja": "information gain方策化は維持",
+    "evidence_ids": [
+      "AI-E030"
+    ],
+    "public": true,
+    "category": "mathematical"
+  },
+  {
+    "id": "AI-C003",
+    "claim_ja": "VFEはnegative log evidenceの上界",
+    "evidence_type": "Mathematical",
+    "support_paper_ids": [
+      "AI-P003",
+      "AI-P004",
+      "AI-P055"
+    ],
+    "critical_paper_ids": [],
+    "assessment_ja": "標準VIとして成立。",
+    "status": "mathematical",
+    "experiment_ids": [
+      "EXP01"
+    ],
+    "source_location": "AI-P055 §2.2",
+    "verification": "reviewed",
+    "checked_on": "2026-12-05",
+    "source_urls": [
+      "https://pubmed.ncbi.nlm.nih.gov/17097864/",
+      "https://pubmed.ncbi.nlm.nih.gov/20068583/",
+      "https://www.tandfonline.com/doi/full/10.1080/01621459.2017.1285773"
+    ],
+    "step2_status": "Established",
+    "step3_status": "Established Mathematical Result",
+    "step3_reason_ja": "変更なし",
+    "evidence_ids": [],
+    "public": true,
+    "category": "mathematical"
+  },
+  {
+    "id": "AI-C004",
+    "claim_ja": "EFEを観測後VFEの未来平均と一般に同一視できる。",
+    "evidence_type": "Theoretical",
+    "support_paper_ids": [],
+    "critical_paper_ids": [
+      "AI-P018"
+    ],
+    "assessment_ja": "同じ生成分布で厳密事後を使った未来平均はH(O)。選好と情報利得を持つEFEとは一般に異なる。",
+    "status": "unsupported",
+    "experiment_ids": [
+      "EXP02"
+    ],
+    "source_location": "AI-P018 future free energy and EFE sections",
+    "verification": "reviewed",
+    "checked_on": "2026-12-05",
+    "source_urls": [
+      "https://pubmed.ncbi.nlm.nih.gov/33400900/"
+    ],
+    "step2_status": "Refuted",
+    "step3_status": "Not Supported as General Identity",
+    "step3_reason_ja": "Step 2監査維持",
+    "evidence_ids": [],
+    "public": true,
+    "category": "mathematical"
+  },
+  {
+    "id": "AI-C005",
+    "claim_ja": "FEPはすべての生命系に一般的に成立する",
+    "evidence_type": "Theoretical",
+    "support_paper_ids": [
+      "AI-P003",
+      "AI-P004"
+    ],
+    "critical_paper_ids": [
+      "AI-P025",
+      "AI-P026",
+      "AI-P028"
+    ],
+    "assessment_ja": "未確立。成立条件の一般性に強い論争。",
+    "status": "contested",
+    "experiment_ids": [],
+    "source_location": "Step 1 Appendix D",
+    "verification": "inherited_needs_claim_level_review",
+    "checked_on": "2026-12-05",
+    "source_urls": [
+      "https://pubmed.ncbi.nlm.nih.gov/17097864/",
+      "https://pubmed.ncbi.nlm.nih.gov/20068583/",
+      "https://pubmed.ncbi.nlm.nih.gov/34895862/",
+      "https://pubmed.ncbi.nlm.nih.gov/33673663/",
+      "https://link.springer.com/article/10.1007/s11229-018-01932-w"
+    ],
+    "step2_status": "Contested",
+    "step3_status": "Contested",
+    "step3_reason_ja": "普遍FEPの実証追加なし",
+    "evidence_ids": [],
+    "public": true,
+    "category": "hypothesis"
+  },
+  {
+    "id": "AI-C006",
+    "claim_ja": "Markov blanketは生物個体の物理境界を自動的に定める",
+    "evidence_type": "Philosophical",
+    "support_paper_ids": [],
+    "critical_paper_ids": [
+      "AI-P027"
+    ],
+    "assessment_ja": "支持不十分。",
+    "status": "insufficient",
+    "experiment_ids": [],
+    "source_location": "Step 1 Appendix D",
+    "verification": "inherited_needs_claim_level_review",
+    "checked_on": "2026-12-05",
+    "source_urls": [
+      "https://pubmed.ncbi.nlm.nih.gov/34674782/"
+    ],
+    "step2_status": "Contested",
+    "step3_status": "Insufficient Evidence",
+    "step3_reason_ja": "physical boundaryの自動導出なし",
+    "evidence_ids": [],
+    "public": true,
+    "category": "hypothesis"
+  },
+  {
+    "id": "AI-C007",
+    "claim_ja": "Active InferenceはRLを完全に置き換える",
+    "evidence_type": "Theoretical",
+    "support_paper_ids": [
+      "AI-P006"
+    ],
+    "critical_paper_ids": [
+      "AI-P020",
+      "AI-P031"
+    ],
+    "assessment_ja": "実証なし。過大主張。",
+    "status": "unsupported",
+    "experiment_ids": [],
+    "source_location": "Step 1 Appendix D",
+    "verification": "inherited_needs_claim_level_review",
+    "checked_on": "2026-12-05",
+    "source_urls": [
+      "https://pubmed.ncbi.nlm.nih.gov/19641614/",
+      "https://pubmed.ncbi.nlm.nih.gov/33400903/",
+      "https://pubmed.ncbi.nlm.nih.gov/38030100/"
+    ],
+    "step2_status": "Unsupported",
+    "step3_status": "Not Supported",
+    "step3_reason_ja": "empirical superiorityなし",
+    "evidence_ids": [],
+    "public": true,
+    "category": "mathematical"
+  },
+  {
+    "id": "AI-C008",
+    "claim_ja": "Active InferenceはRLと一定条件で同等解を持つ",
+    "evidence_type": "Mathematical",
+    "support_paper_ids": [
+      "AI-P007",
+      "AI-P045"
+    ],
+    "critical_paper_ids": [],
+    "assessment_ja": "限定条件下で支持。",
+    "status": "conditional",
+    "experiment_ids": [],
+    "source_location": "AI-P045 Abstract / Proofs",
+    "verification": "reviewed",
+    "checked_on": "2026-12-05",
+    "source_urls": [
+      "https://pubmed.ncbi.nlm.nih.gov/22864468/",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC12697526/"
+    ],
+    "step2_status": "Conditional",
+    "step3_status": "Supported under Specified Conditions",
+    "step3_reason_ja": "条件付き等価性のみ",
+    "evidence_ids": [],
+    "public": true,
+    "category": "mathematical"
+  },
+  {
+    "id": "AI-C009",
+    "claim_ja": "epistemic valueにより探索を自然に表現できる",
+    "evidence_type": "Mathematical/Computational",
+    "support_paper_ids": [
+      "AI-P008",
+      "AI-P016"
+    ],
+    "critical_paper_ids": [
+      "AI-P018"
+    ],
+    "assessment_ja": "標準EFEでは支持。",
+    "status": "mathematical",
+    "experiment_ids": [],
+    "source_location": "Step 1 Appendix D",
+    "verification": "inherited_needs_claim_level_review",
+    "checked_on": "2026-12-05",
+    "source_urls": [
+      "https://pubmed.ncbi.nlm.nih.gov/25689102/",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC7732703/",
+      "https://pubmed.ncbi.nlm.nih.gov/33400900/"
+    ],
+    "step2_status": "Conditional",
+    "step3_status": "Established Mathematical / Limited Empirical",
+    "step3_reason_ja": "行動支持は増えたが固有性限定",
+    "evidence_ids": [
+      "AI-E003",
+      "AI-E030",
+      "AI-E035"
+    ],
+    "public": true,
+    "category": "computational"
+  },
+  {
+    "id": "AI-C010",
+    "claim_ja": "Active Inferenceが既存RLより常にsample-efficient",
+    "evidence_type": "Engineering",
+    "support_paper_ids": [],
+    "critical_paper_ids": [
+      "AI-P031"
+    ],
+    "assessment_ja": "未実証。",
+    "status": "unsupported",
+    "experiment_ids": [],
+    "source_location": "Step 1 Appendix D",
+    "verification": "inherited_needs_claim_level_review",
+    "checked_on": "2026-12-05",
+    "source_urls": [
+      "https://pubmed.ncbi.nlm.nih.gov/38030100/"
+    ],
+    "step2_status": "Unsupported",
+    "step3_status": "Not Supported",
+    "step3_reason_ja": "benchmark evidenceなし",
+    "evidence_ids": [
+      "AI-E003"
+    ],
+    "public": true,
+    "category": "hypothesis"
+  },
+  {
+    "id": "AI-C011",
+    "claim_ja": "predictive codingはActive Inferenceと同義",
+    "evidence_type": "Conceptual",
+    "support_paper_ids": [],
+    "critical_paper_ids": [
+      "AI-P031"
+    ],
+    "assessment_ja": "誤り。階層・適用範囲が異なる。",
+    "status": "unsupported",
+    "experiment_ids": [],
+    "source_location": "Step 1 Appendix D",
+    "verification": "inherited_needs_claim_level_review",
+    "checked_on": "2026-12-05",
+    "source_urls": [
+      "https://pubmed.ncbi.nlm.nih.gov/38030100/"
+    ],
+    "step2_status": "Refuted",
+    "step3_status": "Not Supported",
+    "step3_reason_ja": "PC≠AIFを維持",
+    "evidence_ids": [
+      "AI-E008"
+    ],
+    "public": true,
+    "category": "mathematical"
+  },
+  {
+    "id": "AI-C012",
+    "claim_ja": "Bayesian brainはActive Inferenceを含意する",
+    "evidence_type": "Conceptual",
+    "support_paper_ids": [
+      "AI-P002"
+    ],
+    "critical_paper_ids": [],
+    "assessment_ja": "含意しない。Bayesian brainの方が広い。",
+    "status": "unsupported",
+    "experiment_ids": [],
+    "source_location": "Step 1 Appendix D",
+    "verification": "inherited_needs_claim_level_review",
+    "checked_on": "2026-12-05",
+    "source_urls": [
+      "https://pubmed.ncbi.nlm.nih.gov/15541511/"
+    ],
+    "step2_status": "Refuted",
+    "step3_status": "Not Supported",
+    "step3_reason_ja": "Bayesian Brainはより広い",
+    "evidence_ids": [
+      "AI-E005",
+      "AI-E006"
+    ],
+    "public": true,
+    "category": "mathematical"
+  },
+  {
+    "id": "AI-C013",
+    "claim_ja": "状態・パラメータ・構造は異なる未知量として扱える",
+    "evidence_type": "Mathematical",
+    "support_paper_ids": [
+      "AI-P040"
+    ],
+    "critical_paper_ids": [],
+    "assessment_ja": "明示的に支持。",
+    "status": "mathematical",
+    "experiment_ids": [
+      "EXP05"
+    ],
+    "source_location": "AI-P040 Methods Eqs. 1–3, 6–11",
+    "verification": "reviewed",
+    "checked_on": "2026-12-05",
+    "source_urls": [
+      "https://www.nature.com/articles/s41467-026-77209-5"
+    ],
+    "step2_status": "Conditional",
+    "step3_status": "Established Mathematical Result",
+    "step3_reason_ja": "P040で明示",
+    "evidence_ids": [
+      "AI-E030"
+    ],
+    "public": true,
+    "category": "mathematical"
+  },
+  {
+    "id": "AI-C014",
+    "claim_ja": "尤度を共有する縮約モデルの証拠は、支持条件の下でフルモデル事後から評価できる。",
+    "evidence_type": "Computational",
+    "support_paper_ids": [
+      "AI-P040",
+      "AI-P057"
+    ],
+    "critical_paper_ids": [],
+    "assessment_ja": "一般の計算量改善率は報告なし。正確さはフルモデル事後と共通尤度の条件に依存。",
+    "status": "conditional",
+    "experiment_ids": [],
+    "source_location": "AI-P040 Methods Eqs. 7–9",
+    "verification": "reviewed",
+    "checked_on": "2026-12-05",
+    "source_urls": [
+      "https://www.nature.com/articles/s41467-026-77209-5",
+      "https://pubmed.ncbi.nlm.nih.gov/26569570/"
+    ],
+    "step2_status": "Conditional",
+    "step3_status": "Supported under Specified Conditions",
+    "step3_reason_ja": "BMR条件依存",
+    "evidence_ids": [
+      "AI-E030"
+    ],
+    "public": true,
+    "category": "mathematical"
+  },
+  {
+    "id": "AI-C015",
+    "claim_ja": "Active reasoningは未知規則発見に利用できる",
+    "evidence_type": "Computational",
+    "support_paper_ids": [
+      "AI-P040"
+    ],
+    "critical_paper_ids": [],
+    "assessment_ja": "限定simulationで支持。",
+    "status": "limited",
+    "experiment_ids": [
+      "EXP06"
+    ],
+    "source_location": "AI-P040 Results Figs. 3–6",
+    "verification": "reviewed",
+    "checked_on": "2026-12-05",
+    "source_urls": [
+      "https://www.nature.com/articles/s41467-026-77209-5"
+    ],
+    "step2_status": "Conditional",
+    "step3_status": "Limited Empirical Support",
+    "step3_reason_ja": "simulationのみ。human reasoning未検証",
+    "evidence_ids": [
+      "AI-E030",
+      "AI-E032"
+    ],
+    "public": true,
+    "category": "computational"
+  },
+  {
+    "id": "AI-C016",
+    "claim_ja": "AI-P040はARC-AGI-3のベンチマークを解いた。",
+    "evidence_type": "Engineering",
+    "support_paper_ids": [],
+    "critical_paper_ids": [
+      "AI-P040"
+    ],
+    "assessment_ja": "課題から着想した規則識別の構成要素。ベンチマーク成績は未報告。",
+    "status": "unsupported",
+    "experiment_ids": [],
+    "source_location": "AI-P040 Introduction / Discussion",
+    "verification": "reviewed",
+    "checked_on": "2026-12-05",
+    "source_urls": [
+      "https://www.nature.com/articles/s41467-026-77209-5"
+    ],
+    "step2_status": "Refuted",
+    "step3_status": "Not Supported",
+    "step3_reason_ja": "P040自身がpartial solution",
+    "evidence_ids": [
+      "AI-E030"
+    ],
+    "public": true,
+    "category": "mathematical"
+  },
+  {
+    "id": "AI-C017",
+    "claim_ja": "Active Inferenceは実ロボットで動作している",
+    "evidence_type": "Engineering",
+    "support_paper_ids": [
+      "AI-P022",
+      "AI-P039"
+    ],
+    "critical_paper_ids": [],
+    "assessment_ja": "限定条件で支持。",
+    "status": "empirical",
+    "experiment_ids": [],
+    "source_location": "Step 1 Appendix D",
+    "verification": "inherited_needs_claim_level_review",
+    "checked_on": "2026-12-05",
+    "source_urls": [
+      "https://pubmed.ncbi.nlm.nih.gov/35327872/",
+      "https://keio.elsevierpure.com/en/publications/real-world-robot-control-by-deep-active-inference-with-a-temporal/"
+    ],
+    "step2_status": "Conditional",
+    "step3_status": "Empirically Supported",
+    "step3_reason_ja": "実機研究追加で評価を一段強化",
+    "evidence_ids": [
+      "AI-E021",
+      "AI-E022",
+      "AI-E023",
+      "AI-E025",
+      "AI-E026",
+      "AI-E028",
+      "AI-E036"
+    ],
+    "public": true,
+    "category": "engineering"
+  },
+  {
+    "id": "AI-C018",
+    "claim_ja": "roboticsで既存制御を上回る一般的優位性がある",
+    "evidence_type": "Engineering",
+    "support_paper_ids": [],
+    "critical_paper_ids": [
+      "AI-P021"
+    ],
+    "assessment_ja": "未確立。",
+    "status": "insufficient",
+    "experiment_ids": [],
+    "source_location": "Step 1 Appendix D",
+    "verification": "inherited_needs_claim_level_review",
+    "checked_on": "2026-12-05",
+    "source_urls": [
+      "https://arxiv.org/abs/2112.01871"
+    ],
+    "step2_status": "Unsupported",
+    "step3_status": "Insufficient Evidence",
+    "step3_reason_ja": "一般優位なし",
+    "evidence_ids": [
+      "AI-E024",
+      "AI-E025",
+      "AI-E026",
+      "AI-E027",
+      "AI-E036"
+    ],
+    "public": true,
+    "category": "hypothesis"
+  },
+  {
+    "id": "AI-C019",
+    "claim_ja": "Active Inferenceは脳活動の確立済み理論である",
+    "evidence_type": "Empirical",
+    "support_paper_ids": [],
+    "critical_paper_ids": [
+      "AI-P031",
+      "AI-P042"
+    ],
+    "assessment_ja": "未確立。",
+    "status": "unsupported",
+    "experiment_ids": [],
+    "source_location": "Step 1 Appendix D",
+    "verification": "inherited_needs_claim_level_review",
+    "checked_on": "2026-12-05",
+    "source_urls": [
+      "https://pubmed.ncbi.nlm.nih.gov/38030100/",
+      "https://pubmed.ncbi.nlm.nih.gov/42285188/"
+    ],
+    "step2_status": "Unsupported",
+    "step3_status": "Not Supported as Established Theory",
+    "step3_reason_ja": "2024/2026 reviewsが確認",
+    "evidence_ids": [
+      "AI-E001",
+      "AI-E002",
+      "AI-E007",
+      "AI-E008",
+      "AI-E020",
+      "AI-E014"
+    ],
+    "public": true,
+    "category": "hypothesis"
+  },
+  {
+    "id": "AI-C020",
+    "claim_ja": "Active Inferenceはテスト可能な神経・行動予測を作れる",
+    "evidence_type": "Empirical/Theoretical",
+    "support_paper_ids": [
+      "AI-P042"
+    ],
+    "critical_paper_ids": [],
+    "assessment_ja": "可能。検証agenda進行中。",
+    "status": "conditional",
+    "experiment_ids": [],
+    "source_location": "Step 1 Appendix D",
+    "verification": "inherited_needs_claim_level_review",
+    "checked_on": "2026-12-05",
+    "source_urls": [
+      "https://pubmed.ncbi.nlm.nih.gov/42285188/"
+    ],
+    "step2_status": "Conditional",
+    "step3_status": "Supported",
+    "step3_reason_ja": "identifiable predictionsが明文化された",
+    "evidence_ids": [
+      "AI-E001",
+      "AI-E002",
+      "AI-E004",
+      "AI-E010",
+      "AI-E012",
+      "AI-E013"
+    ],
+    "public": true,
+    "category": "empirical"
+  },
+  {
+    "id": "AI-C021",
+    "claim_ja": "SRは海馬のpredictive map仮説と関係する",
+    "evidence_type": "Computational/Empirical",
+    "support_paper_ids": [
+      "AI-P035",
+      "AI-P036"
+    ],
+    "critical_paper_ids": [],
+    "assessment_ja": "Established。",
+    "status": "empirical",
+    "experiment_ids": [],
+    "source_location": "Step 1 Appendix D",
+    "verification": "inherited_needs_claim_level_review",
+    "checked_on": "2026-12-05",
+    "source_urls": [
+      "https://pubmed.ncbi.nlm.nih.gov/28967910/",
+      "https://ieeexplore.ieee.org/document/6795455/"
+    ],
+    "step2_status": "Established",
+    "step3_status": "Empirically Supported",
+    "step3_reason_ja": "human SR-like neural evidenceを追加",
+    "evidence_ids": [
+      "AI-E015",
+      "AI-E016",
+      "AI-E017",
+      "AI-E018",
+      "AI-E019"
+    ],
+    "public": true,
+    "category": "empirical"
+  },
+  {
+    "id": "AI-C022",
+    "claim_ja": "TEMはJEPA・SR・AIFを統合する",
+    "evidence_type": "Conceptual",
+    "support_paper_ids": [],
+    "critical_paper_ids": [
+      "AI-P034"
+    ],
+    "assessment_ja": "本調査では支持なし。",
+    "status": "unsupported",
+    "experiment_ids": [],
+    "source_location": "Step 1 Appendix D",
+    "verification": "inherited_needs_claim_level_review",
+    "checked_on": "2026-12-05",
+    "source_urls": [
+      "https://pubmed.ncbi.nlm.nih.gov/33181068/"
+    ],
+    "step2_status": "Unsupported",
+    "step3_status": "Not Supported",
+    "step3_reason_ja": "TEMは統合理論でない",
+    "evidence_ids": [
+      "AI-E019",
+      "AI-E020"
+    ],
+    "public": true,
+    "category": "mathematical"
+  },
+  {
+    "id": "AI-C023",
+    "claim_ja": "JEPAとAIFは同じpredictive architecture",
+    "evidence_type": "Conceptual",
+    "support_paper_ids": [],
+    "critical_paper_ids": [
+      "AI-P037",
+      "AI-P016"
+    ],
+    "assessment_ja": "同一ではない。",
+    "status": "unsupported",
+    "experiment_ids": [],
+    "source_location": "Step 1 Appendix D",
+    "verification": "inherited_needs_claim_level_review",
+    "checked_on": "2026-12-05",
+    "source_urls": [
+      "https://openaccess.thecvf.com/content/CVPR2023/html/Assran_Self-Supervised_Learning_From_Images_With_a_Joint-Embedding_Predictive_Architecture_CVPR_2023_paper.html",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC7732703/"
+    ],
+    "step2_status": "Refuted",
+    "step3_status": "Not Supported",
+    "step3_reason_ja": "V-JEPA2でも目的関数が異なる",
+    "evidence_ids": [
+      "AI-E034"
+    ],
+    "public": true,
+    "category": "mathematical"
+  },
+  {
+    "id": "AI-C024",
+    "claim_ja": "world model RLとAIFはlatent future predictionを共有し得る",
+    "evidence_type": "Conceptual",
+    "support_paper_ids": [
+      "AI-P038",
+      "AI-P039"
+    ],
+    "critical_paper_ids": [],
+    "assessment_ja": "Conceptual bridge。",
+    "status": "hypothesis",
+    "experiment_ids": [],
+    "source_location": "Step 1 Appendix D",
+    "verification": "inherited_needs_claim_level_review",
+    "checked_on": "2026-12-05",
+    "source_urls": [
+      "https://pubmed.ncbi.nlm.nih.gov/40175544/",
+      "https://keio.elsevierpure.com/en/publications/real-world-robot-control-by-deep-active-inference-with-a-temporal/"
+    ],
+    "step2_status": "Conceptual",
+    "step3_status": "Conceptual",
+    "step3_reason_ja": "latent prediction共有は維持",
+    "evidence_ids": [
+      "AI-E026",
+      "AI-E034"
+    ],
+    "public": true,
+    "category": "computational"
+  },
+  {
+    "id": "AI-C025",
+    "claim_ja": "一定の行動数Aに対する固定長Hの開ループ方策はA^H個ある。",
+    "evidence_type": "Computational",
+    "support_paper_ids": [
+      "AI-P054"
+    ],
+    "critical_paper_ids": [],
+    "assessment_ja": "厳密な候補数。観測分岐を含む方策木とは別の計数。",
+    "status": "mathematical",
+    "experiment_ids": [
+      "EXP07"
+    ],
+    "source_location": "AI-P054 Introduction",
+    "verification": "reviewed",
+    "checked_on": "2026-12-05",
+    "source_urls": [
+      "https://www.sciencedirect.com/science/article/pii/S0925231224020903"
+    ],
+    "step2_status": "Established",
+    "step3_status": "Established Mathematical Result",
+    "step3_reason_ja": "\\(A^H\\) 維持",
+    "evidence_ids": [],
+    "public": true,
+    "category": "mathematical"
+  },
+  {
+    "id": "AI-C026",
+    "claim_ja": "tree searchでscalingを改善できる",
+    "evidence_type": "Computational",
+    "support_paper_ids": [
+      "AI-P054"
+    ],
+    "critical_paper_ids": [],
+    "assessment_ja": "限定POMDPで支持。",
+    "status": "conditional",
+    "experiment_ids": [
+      "EXP07"
+    ],
+    "source_location": "AI-P054 Numerical results",
+    "verification": "reviewed",
+    "checked_on": "2026-12-05",
+    "source_urls": [
+      "https://www.sciencedirect.com/science/article/pii/S0925231224020903"
+    ],
+    "step2_status": "Conditional",
+    "step3_status": "Supported under Specified Conditions",
+    "step3_reason_ja": "tree/hierarchyで改善例",
+    "evidence_ids": [],
+    "public": true,
+    "category": "computational"
+  },
+  {
+    "id": "AI-C027",
+    "claim_ja": "embodied interactionはpassive generative AIと異なる情報獲得を可能にする",
+    "evidence_type": "Theoretical",
+    "support_paper_ids": [
+      "AI-P030"
+    ],
+    "critical_paper_ids": [],
+    "assessment_ja": "理論的主張。広範な実証は今後。",
+    "status": "hypothesis",
+    "experiment_ids": [],
+    "source_location": "Step 1 Appendix D",
+    "verification": "inherited_needs_claim_level_review",
+    "checked_on": "2026-12-05",
+    "source_urls": [
+      "https://pubmed.ncbi.nlm.nih.gov/37973519/"
+    ],
+    "step2_status": "Conditional",
+    "step3_status": "Theoretical Hypothesis",
+    "step3_reason_ja": "V-JEPA等もactive interaction可能でAIF固有でない",
+    "evidence_ids": [
+      "AI-E024",
+      "AI-E034",
+      "AI-E035"
+    ],
+    "public": true,
+    "category": "hypothesis"
+  },
+  {
+    "id": "AI-C028",
+    "claim_ja": "同一の予測同時分布を用いると、結果リスク＋曖昧性は負の情報利得−期待対数選好に一致する。",
+    "evidence_type": "Identity + numerical check",
+    "support_paper_ids": [
+      "AI-P016",
+      "AI-P018",
+      "AI-P040"
+    ],
+    "critical_paper_ids": [],
+    "assessment_ja": "ターゲット事後が予測Bayes条件付きと異なる場合、直接定義に非負の期待KL補正が加わる。",
+    "status": "mathematical",
+    "experiment_ids": [
+      "EXP02"
+    ],
+    "source_location": "AI-P016 Appendix A; AI-P040 Eq. 2; EQ-022–024",
+    "verification": "reviewed",
+    "checked_on": "2026-12-05",
+    "source_urls": [
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC7732703/",
+      "https://pubmed.ncbi.nlm.nih.gov/33400900/",
+      "https://www.nature.com/articles/s41467-026-77209-5"
+    ],
+    "step2_status": "Established",
+    "step3_status": "Established under stated factorisation",
+    "step3_reason_ja": "Step2数理監査維持",
+    "evidence_ids": [],
+    "public": true,
+    "category": "mathematical"
+  },
+  {
+    "id": "AI-C029",
+    "claim_ja": "起点論文の500試行の式は、108種類をすべて観測する確率の式としては成立しない。",
+    "evidence_type": "Mathematical correction",
+    "support_paper_ids": [],
+    "critical_paper_ids": [
+      "AI-P040"
+    ],
+    "assessment_ja": "同式は一つの指定組合せの観測確率。独立・一様なら全種観測は占有数DPで約0.346。",
+    "status": "mathematical",
+    "experiment_ids": [],
+    "source_location": "AI-P040 Results / The three-ball paradigm; mathematical_audit.md",
+    "verification": "reviewed",
+    "checked_on": "2026-12-05",
+    "source_urls": [
+      "https://www.nature.com/articles/s41467-026-77209-5"
+    ],
+    "step2_status": "Established",
+    "step3_status": "Supported",
+    "step3_reason_ja": "「全108種」と「指定1種」を区別",
+    "evidence_ids": [
+      "AI-E031"
+    ],
+    "public": true,
+    "category": "mathematical"
+  },
+  {
+    "id": "AI-C030",
+    "claim_ja": "起点論文のコードと図注では、反復シミュレーションの試行数表記が異なる。",
+    "evidence_type": "Source code inspection",
+    "support_paper_ids": [
+      "AI-P040"
+    ],
+    "critical_paper_ids": [],
+    "assessment_ja": "固定版DEM_reasoning.mは64×64。Fig. 4の図注は64×32。公開結果がどの実行設定で生成されたかは未確定。",
+    "status": "contested",
+    "experiment_ids": [],
+    "source_location": "AI-P040 Fig. 4; DEM_reasoning.m lines 324–339",
+    "verification": "reviewed",
+    "checked_on": "2026-12-05",
+    "source_urls": [
+      "https://www.nature.com/articles/s41467-026-77209-5",
+      "https://github.com/spm/spm/blob/28d1f103b021f729266cb7ea07baaf4d0285b22a/toolbox/DEM/DEM_reasoning.m"
+    ],
+    "step2_status": "Established",
+    "step3_status": "Contested / unresolved audit",
+    "step3_reason_ja": "SPM26変更もあり固定版条件保持",
+    "evidence_ids": [
+      "AI-E033"
+    ],
+    "public": true,
+    "category": "mathematical"
+  },
+  {
+    "id": "AI-C031",
+    "claim_ja": "Three-ballの81規則を固定版のフィードバック写像に写すと、異なる写像は75個となる。",
+    "evidence_type": "Code-derived finite enumeration",
+    "support_paper_ids": [],
+    "critical_paper_ids": [
+      "AI-P040"
+    ],
+    "assessment_ja": "原論文本文は79。常に同じ球の位置を参照する各3条件は文脈位置によらず同一になる。原MATLAB実行は未実施。",
+    "status": "contested",
+    "experiment_ids": [],
+    "source_location": "AI-P040 Fig. 2 / Results; spm_MDP_rules.m lines 51–103",
+    "verification": "reviewed",
+    "checked_on": "2026-12-05",
+    "source_urls": [
+      "https://www.nature.com/articles/s41467-026-77209-5",
+      "https://github.com/spm/spm/blob/28d1f103b021f729266cb7ea07baaf4d0285b22a/toolbox/DEM/spm_MDP_rules.m"
+    ],
+    "step2_status": "Established",
+    "step3_status": "Contested / unresolved audit",
+    "step3_reason_ja": "75 vs 79、MATLAB完全再現なし",
+    "evidence_ids": [
+      "AI-E032"
+    ],
+    "public": true,
+    "category": "mathematical"
+  },
+  {
+    "id": "AI-C032",
+    "claim_ja": "神経調節への介入は一部の精度関連指標を変える。",
+    "evidence_type": "Empirical Evidence",
+    "support_paper_ids": [
+      "AI-P083",
+      "AI-P084",
+      "AI-P085",
+      "AI-P086",
+      "AI-P105"
+    ],
+    "critical_paper_ids": [],
+    "assessment_ja": "対象となる指標と薬理条件を限定する。",
+    "status": "empirical",
+    "experiment_ids": [],
+    "source_location": "Step 3 本文とStep 4統合",
+    "verification": "editorial_review",
+    "checked_on": "2026-12-06",
+    "source_urls": [
+      "https://pubmed.ncbi.nlm.nih.gov/23658161/",
+      "https://pubmed.ncbi.nlm.nih.gov/25411501/",
+      "https://pubmed.ncbi.nlm.nih.gov/27846219/",
+      "https://pubmed.ncbi.nlm.nih.gov/27225761/",
+      "https://pubmed.ncbi.nlm.nih.gov/38241174/"
+    ],
+    "evidence_ids": [
+      "AI-E008",
+      "AI-E009",
+      "AI-E010",
+      "AI-E011",
+      "AI-E038"
+    ],
+    "public": true,
+    "category": "empirical"
+  },
+  {
+    "id": "AI-C033",
+    "claim_ja": "神経伝達物質と能動推論における精度変数には一対一の対応が確立している。",
+    "evidence_type": "Hypotheses & Open Questions",
+    "support_paper_ids": [],
+    "critical_paper_ids": [
+      "AI-P076",
+      "AI-P077",
+      "AI-P085",
+      "AI-P086",
+      "AI-P104",
+      "AI-P105"
+    ],
+    "assessment_ja": "感覚・方策・事前信念の精度を独立に操作した識別実験が必要。",
+    "status": "unsupported",
+    "experiment_ids": [],
+    "source_location": "Step 3 本文とStep 4統合",
+    "verification": "editorial_review",
+    "checked_on": "2026-12-06",
+    "source_urls": [
+      "https://pubmed.ncbi.nlm.nih.gov/25056572/",
+      "https://pubmed.ncbi.nlm.nih.gov/32083297/",
+      "https://pubmed.ncbi.nlm.nih.gov/27846219/",
+      "https://pubmed.ncbi.nlm.nih.gov/27225761/",
+      "https://pubmed.ncbi.nlm.nih.gov/38316333/",
+      "https://pubmed.ncbi.nlm.nih.gov/38241174/"
+    ],
+    "evidence_ids": [
+      "AI-E001",
+      "AI-E002",
+      "AI-E010",
+      "AI-E037",
+      "AI-E038"
+    ],
+    "public": true,
+    "category": "hypothesis"
+  },
+  {
+    "id": "AI-C034",
+    "claim_ja": "候補集合が真の規則を含まなくても、候補内の事後が一つに集中することがある。",
+    "evidence_type": "Computational Evidence",
+    "support_paper_ids": [
+      "AI-P040"
+    ],
+    "critical_paper_ids": [],
+    "assessment_ja": "LAB-06拡張の決定論的なサンプル経路で検算。成功は候補内の確信とは別に扱う。",
+    "status": "conditional",
+    "experiment_ids": [
+      "EXP06"
+    ],
+    "source_location": "Step 3 本文とStep 4統合",
+    "verification": "editorial_review",
+    "checked_on": "2026-12-06",
+    "source_urls": [
+      "https://www.nature.com/articles/s41467-026-77209-5"
+    ],
+    "evidence_ids": [
+      "AI-E030"
+    ],
+    "public": true,
+    "category": "computational"
+  },
+  {
+    "id": "AI-C035",
+    "claim_ja": "同じ観測行動は、能動推論と情報ボーナス付き計画の両方で生じ得る。",
+    "evidence_type": "Computational Evidence",
+    "support_paper_ids": [
+      "AI-P008",
+      "AI-P020",
+      "AI-P042"
+    ],
+    "critical_paper_ids": [],
+    "assessment_ja": "目的関数・スケーリング・候補方策を揃えた場合を含む。行動の一致から機構は識別できない。",
+    "status": "conditional",
+    "experiment_ids": [
+      "EXP04"
+    ],
+    "source_location": "Step 3 本文とStep 4統合",
+    "verification": "editorial_review",
+    "checked_on": "2026-12-06",
+    "source_urls": [
+      "https://pubmed.ncbi.nlm.nih.gov/25689102/",
+      "https://pubmed.ncbi.nlm.nih.gov/33400903/",
+      "https://pubmed.ncbi.nlm.nih.gov/42285188/"
+    ],
+    "evidence_ids": [
+      "AI-E002",
+      "AI-E003"
+    ],
+    "public": true,
+    "category": "computational"
+  },
+  {
+    "id": "AI-C036",
+    "claim_ja": "VRの共同カテゴリ課題を能動推論で記述した人間対象の研究がある。",
+    "evidence_type": "Empirical Evidence",
+    "support_paper_ids": [
+      "AI-P101"
+    ],
+    "critical_paper_ids": [],
+    "assessment_ja": "小規模データへの適用の存在を示す。外部妥当性は未検証。",
+    "status": "limited",
+    "experiment_ids": [],
+    "source_location": "Step 3 本文とStep 4統合",
+    "verification": "editorial_review",
+    "checked_on": "2026-12-06",
+    "source_urls": [
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC12845576/"
+    ],
+    "evidence_ids": [
+      "AI-E029"
+    ],
+    "public": true,
+    "category": "empirical"
+  }
+]

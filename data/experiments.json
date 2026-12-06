@@ -1,0 +1,58 @@
+[
+  {
+    "id": "EXP01",
+    "lab_id": "LAB-01",
+    "code_path": "labs/reference_python/experiments/exp01_bayesian_perception/run.py",
+    "config_path": "labs/reference_python/experiments/exp01_bayesian_perception/config.json",
+    "result_path": "labs/reference_python/experiments/exp01_bayesian_perception/results.json",
+    "verification": "step4_rerun"
+  },
+  {
+    "id": "EXP02",
+    "lab_id": "LAB-02",
+    "code_path": "labs/reference_python/experiments/exp02_efe_decomposition/run.py",
+    "config_path": "labs/reference_python/experiments/exp02_efe_decomposition/config.json",
+    "result_path": "labs/reference_python/experiments/exp02_efe_decomposition/results.json",
+    "verification": "step4_rerun"
+  },
+  {
+    "id": "EXP03",
+    "lab_id": "LAB-03",
+    "code_path": "labs/reference_python/experiments/exp03_t_maze/run.py",
+    "config_path": "labs/reference_python/experiments/exp03_t_maze/config.json",
+    "result_path": "labs/reference_python/experiments/exp03_t_maze/results.json",
+    "verification": "step4_rerun"
+  },
+  {
+    "id": "EXP04",
+    "lab_id": "LAB-04",
+    "code_path": "labs/reference_python/experiments/exp04_rl_vs_aif/run.py",
+    "config_path": "labs/reference_python/experiments/exp04_rl_vs_aif/config.json",
+    "result_path": "labs/reference_python/experiments/exp04_rl_vs_aif/results.json",
+    "verification": "step4_rerun"
+  },
+  {
+    "id": "EXP05",
+    "lab_id": "LAB-05",
+    "code_path": "labs/reference_python/experiments/exp05_uncertainty/run.py",
+    "config_path": "labs/reference_python/experiments/exp05_uncertainty/config.json",
+    "result_path": "labs/reference_python/experiments/exp05_uncertainty/results.json",
+    "verification": "step4_rerun"
+  },
+  {
+    "id": "EXP06",
+    "lab_id": "LAB-06",
+    "code_path": "labs/reference_python/experiments/exp06_artificial_reasoning/run.py",
+    "config_path": "labs/reference_python/experiments/exp06_artificial_reasoning/config.json",
+    "result_path": "labs/reference_python/experiments/exp06_artificial_reasoning/results.json",
+    "verification": "step4_rerun"
+  },
+  {
+    "id": "EXP07",
+    "lab_id": "LAB-07",
+    "code_path": "labs/reference_python/experiments/exp07_planning_scalability/run.py",
+    "config_path": "labs/reference_python/experiments/exp07_planning_scalability/config.json",
+    "result_path": "labs/reference_python/experiments/exp07_planning_scalability/results.json",
+    "verification": "step4_rerun"
+  }
+]

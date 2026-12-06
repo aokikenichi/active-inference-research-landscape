@@ -1,0 +1,100 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "ai_comparisons",
+  "type": "array",
+  "items": {
+    "type": "object",
+    "required": [
+      "id",
+      "name_en",
+      "problem_ja",
+      "objective_latex",
+      "evidence_ja"
+    ],
+    "properties": {
+      "checked_on": {
+        "type": "string"
+      },
+      "complexity_ja": {
+        "type": "string"
+      },
+      "difference_ja": {
+        "type": "string"
+      },
+      "difficulty": {
+        "type": "string"
+      },
+      "domain_ids": {
+        "type": "array",
+        "items": {
+          "type": "string"
+        }
+      },
+      "equivalence_conditions_ja": {
+        "type": "string"
+      },
+      "evidence_ja": {
+        "type": "string"
+      },
+      "evidence_type": {
+        "type": "string"
+      },
+      "future_prediction_ja": {
+        "type": "string"
+      },
+      "generative_model_ja": {
+        "type": "string"
+      },
+      "id": {
+        "type": "string",
+        "minLength": 1
+      },
+      "information_gain_ja": {
+        "type": "string"
+      },
+      "learning_ja": {
+        "type": "string"
+      },
+      "name_en": {
+        "type": "string"
+      },
+      "name_ja": {
+        "type": "string"
+      },
+      "objective_latex": {
+        "type": "string"
+      },
+      "paper_ids": {
+        "type": "array",
+        "items": {
+          "type": "string"
+        }
+      },
+      "policy_selection_ja": {
+        "type": "string"
+      },
+      "problem_ja": {
+        "type": "string"
+      },
+      "similarity_ja": {
+        "type": "string"
+      },
+      "source_urls": {
+        "type": "array",
+        "items": {
+          "type": "string"
+        }
+      },
+      "state_representation_ja": {
+        "type": "string"
+      },
+      "uncertainty_ja": {
+        "type": "string"
+      },
+      "verification": {
+        "type": "string"
+      }
+    },
+    "additionalProperties": false
+  }
+}

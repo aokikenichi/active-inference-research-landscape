@@ -1,0 +1,111 @@
+[
+  {
+    "id": "AI-SW01",
+    "title_en": "pymdp",
+    "title_ja": "pymdp",
+    "domain_ids": [
+      "R03",
+      "R05"
+    ],
+    "paper_ids": [
+      "AI-P072"
+    ],
+    "source_urls": [
+      "https://joss.theoj.org/papers/10.21105/joss.04098",
+      "https://github.com/infer-actively/pymdp/releases/tag/v1.0.4",
+      "https://pymdp-rtd.readthedocs.io/en/latest/api/agent/"
+    ],
+    "evidence_type": "Software",
+    "verification": "docs_checked",
+    "checked_on": "2026-12-05",
+    "language": "Python / JAX",
+    "version": "v1.0.4",
+    "implementation_url": "https://github.com/infer-actively/pymdp/releases",
+    "scope_ja": "公式v1.0.4を確認。v1.0系はJAXを標準とし、pymdp.legacyに従来のNumPy系。Agent APIは q_pi, neg_efe を返す。今回の環境には未導入。",
+    "difficulty": "Middle"
+  },
+  {
+    "id": "AI-SW02",
+    "title_en": "SPM / DEM",
+    "title_ja": "SPM / DEM",
+    "domain_ids": [
+      "R03",
+      "R05"
+    ],
+    "paper_ids": [
+      "AI-P040"
+    ],
+    "source_urls": [
+      "https://www.nature.com/articles/s41467-026-77209-5"
+    ],
+    "evidence_type": "Software",
+    "verification": "source_inspected",
+    "checked_on": "2026-12-05",
+    "language": "MATLAB",
+    "version": "SPM 25 / SHA 28d1f103b021f729266cb7ea07baaf4d0285b22a",
+    "implementation_url": "https://github.com/spm/spm/blob/28d1f103b021f729266cb7ea07baaf4d0285b22a/toolbox/DEM/DEM_reasoning.m",
+    "scope_ja": "論文対応コードを静的確認。MATLAB実行未実施。",
+    "difficulty": "Middle"
+  },
+  {
+    "id": "AI-SW03",
+    "title_en": "ActiveInference.jl",
+    "title_ja": "ActiveInference.jl",
+    "domain_ids": [
+      "R03",
+      "R05"
+    ],
+    "paper_ids": [],
+    "source_urls": [],
+    "evidence_type": "Software",
+    "verification": "inherited",
+    "checked_on": "2026-12-05",
+    "language": "Julia",
+    "version": "未確認",
+    "implementation_url": "https://github.com/ilabcode/ActiveInference.jl",
+    "scope_ja": "離散能動推論の候補。Step 1の継承。",
+    "difficulty": "Middle"
+  },
+  {
+    "id": "AI-SW04",
+    "title_en": "RxInfer.jl",
+    "title_ja": "RxInfer.jl",
+    "domain_ids": [
+      "R03",
+      "R05"
+    ],
+    "paper_ids": [],
+    "source_urls": [],
+    "evidence_type": "Software",
+    "verification": "inherited",
+    "checked_on": "2026-12-05",
+    "language": "Julia",
+    "version": "未固定",
+    "implementation_url": "https://rxinfer.com/",
+    "scope_ja": "変分メッセージ伝播基盤。Step 1の継承。",
+    "difficulty": "Middle"
+  },
+  {
+    "id": "AI-SW05",
+    "title_en": "DAIf-TemporallyHierarchicalWM",
+    "title_ja": "階層世界モデルの深層能動推論",
+    "domain_ids": [
+      "R03",
+      "R05"
+    ],
+    "paper_ids": [
+      "AI-P039"
+    ],
+    "source_urls": [
+      "https://keio.elsevierpure.com/en/publications/real-world-robot-control-by-deep-active-inference-with-a-temporal/"
+    ],
+    "evidence_type": "Software",
+    "verification": "repository_found",
+    "checked_on": "2026-12-05",
+    "language": "Python",
+    "version": "論文付属実装",
+    "implementation_url": "https://github.com/keio-crl/DAIf-TemporallyHierarchicalWM",
+    "scope_ja": "実ロボットの論文の公式リポジトリ。今回未実行。",
+    "difficulty": "Middle"
+  }
+]

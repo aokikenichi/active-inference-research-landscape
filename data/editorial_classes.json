@@ -1,0 +1,27 @@
+[
+  {
+    "id": "mathematical",
+    "label_ja": "数理的結果",
+    "label_en": "Mathematical Results"
+  },
+  {
+    "id": "computational",
+    "label_ja": "計算上の証拠",
+    "label_en": "Computational Evidence"
+  },
+  {
+    "id": "empirical",
+    "label_ja": "経験的証拠",
+    "label_en": "Empirical Evidence"
+  },
+  {
+    "id": "engineering",
+    "label_ja": "工学的証拠",
+    "label_en": "Engineering Evidence"
+  },
+  {
+    "id": "hypothesis",
+    "label_ja": "仮説・未解決問題",
+    "label_en": "Hypotheses & Open Questions"
+  }
+]

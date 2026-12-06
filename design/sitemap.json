@@ -1,0 +1,5549 @@
+{
+  "base_mode": "relative_project_subpath",
+  "routes": [
+    {
+      "id": "home",
+      "path": "./",
+      "title_ja": "トップ",
+      "parent_id": null,
+      "content_path": "content/home.md",
+      "data_sets": [
+        "domains",
+        "papers",
+        "evidence",
+        "labs",
+        "reading_paths",
+        "timeline"
+      ],
+      "widget": "home",
+      "template": "home"
+    },
+    {
+      "id": "getting-started",
+      "path": "getting-started/",
+      "title_ja": "はじめに",
+      "parent_id": "home",
+      "content_path": "content/getting_started/index.md",
+      "data_sets": [],
+      "widget": null,
+      "template": "article"
+    },
+    {
+      "id": "getting-started-30s",
+      "path": "getting-started/30s/",
+      "title_ja": "30秒で理解する",
+      "parent_id": "getting-started",
+      "content_path": "content/getting_started/30s.md",
+      "data_sets": [
+        "equations",
+        "labs"
+      ],
+      "widget": null,
+      "template": "article"
+    },
+    {
+      "id": "getting-started-5m",
+      "path": "getting-started/5m/",
+      "title_ja": "5分で理解する",
+      "parent_id": "getting-started",
+      "content_path": "content/getting_started/5m.md",
+      "data_sets": [
+        "equations",
+        "labs"
+      ],
+      "widget": null,
+      "template": "article"
+    },
+    {
+      "id": "getting-started-30m",
+      "path": "getting-started/30m/",
+      "title_ja": "30分の入門コース",
+      "parent_id": "getting-started",
+      "content_path": "content/getting_started/30m.md",
+      "data_sets": [
+        "equations",
+        "labs"
+      ],
+      "widget": null,
+      "template": "article"
+    },
+    {
+      "id": "landscape",
+      "path": "landscape/",
+      "title_ja": "研究マップ",
+      "parent_id": "home",
+      "content_path": "content/domains/index.md",
+      "data_sets": [
+        "domains",
+        "domain_relations"
+      ],
+      "widget": "domain-map",
+      "template": "network"
+    },
+    {
+      "id": "r01",
+      "path": "landscape/r01/",
+      "title_ja": "理論的起源",
+      "parent_id": "landscape",
+      "content_path": "content/domains/r01.md",
+      "data_sets": [
+        "domains",
+        "papers",
+        "researchers",
+        "equations",
+        "evidence",
+        "labs",
+        "open_questions"
+      ],
+      "widget": null,
+      "template": "domain-detail"
+    },
+    {
+      "id": "r02",
+      "path": "landscape/r02/",
+      "title_ja": "自由エネルギー原理",
+      "parent_id": "landscape",
+      "content_path": "content/domains/r02.md",
+      "data_sets": [
+        "domains",
+        "papers",
+        "researchers",
+        "equations",
+        "evidence",
+        "labs",
+        "open_questions"
+      ],
+      "widget": null,
+      "template": "domain-detail"
+    },
+    {
+      "id": "r03",
+      "path": "landscape/r03/",
+      "title_ja": "数理的基礎",
+      "parent_id": "landscape",
+      "content_path": "content/domains/r03.md",
+      "data_sets": [
+        "domains",
+        "papers",
+        "researchers",
+        "equations",
+        "evidence",
+        "labs",
+        "open_questions"
+      ],
+      "widget": null,
+      "template": "domain-detail"
+    },
+    {
+      "id": "r04",
+      "path": "landscape/r04/",
+      "title_ja": "知覚・行動・学習",
+      "parent_id": "landscape",
+      "content_path": "content/domains/r04.md",
+      "data_sets": [
+        "domains",
+        "papers",
+        "researchers",
+        "equations",
+        "evidence",
+        "labs",
+        "open_questions"
+      ],
+      "widget": null,
+      "template": "domain-detail"
+    },
+    {
+      "id": "r05",
+      "path": "landscape/r05/",
+      "title_ja": "AI・機械学習",
+      "parent_id": "landscape",
+      "content_path": "content/domains/r05.md",
+      "data_sets": [
+        "domains",
+        "papers",
+        "researchers",
+        "equations",
+        "evidence",
+        "labs",
+        "open_questions"
+      ],
+      "widget": null,
+      "template": "domain-detail"
+    },
+    {
+      "id": "r06",
+      "path": "landscape/r06/",
+      "title_ja": "神経科学・認知科学",
+      "parent_id": "landscape",
+      "content_path": "content/domains/r06.md",
+      "data_sets": [
+        "domains",
+        "papers",
+        "researchers",
+        "equations",
+        "evidence",
+        "labs",
+        "open_questions"
+      ],
+      "widget": null,
+      "template": "domain-detail"
+    },
+    {
+      "id": "r07",
+      "path": "landscape/r07/",
+      "title_ja": "ロボティクス・身体化知能",
+      "parent_id": "landscape",
+      "content_path": "content/domains/r07.md",
+      "data_sets": [
+        "domains",
+        "papers",
+        "researchers",
+        "equations",
+        "evidence",
+        "labs",
+        "open_questions"
+      ],
+      "widget": null,
+      "template": "domain-detail"
+    },
+    {
+      "id": "r08",
+      "path": "landscape/r08/",
+      "title_ja": "人工的推論・構造学習",
+      "parent_id": "landscape",
+      "content_path": "content/domains/r08.md",
+      "data_sets": [
+        "domains",
+        "papers",
+        "researchers",
+        "equations",
+        "evidence",
+        "labs",
+        "open_questions"
+      ],
+      "widget": null,
+      "template": "domain-detail"
+    },
+    {
+      "id": "r09",
+      "path": "landscape/r09/",
+      "title_ja": "集合・社会的知能",
+      "parent_id": "landscape",
+      "content_path": "content/domains/r09.md",
+      "data_sets": [
+        "domains",
+        "papers",
+        "researchers",
+        "equations",
+        "evidence",
+        "labs",
+        "open_questions"
+      ],
+      "widget": null,
+      "template": "domain-detail"
+    },
+    {
+      "id": "r10",
+      "path": "landscape/r10/",
+      "title_ja": "批判・限界・代替",
+      "parent_id": "landscape",
+      "content_path": "content/domains/r10.md",
+      "data_sets": [
+        "domains",
+        "papers",
+        "researchers",
+        "equations",
+        "evidence",
+        "labs",
+        "open_questions"
+      ],
+      "widget": null,
+      "template": "domain-detail"
+    },
+    {
+      "id": "mathematics",
+      "path": "mathematics/",
+      "title_ja": "数理",
+      "parent_id": "home",
+      "content_path": "content/mathematics/index.md",
+      "data_sets": [
+        "equations",
+        "concept_dependencies"
+      ],
+      "widget": "equation-groups",
+      "template": "catalogue"
+    },
+    {
+      "id": "free-energy",
+      "path": "mathematics/free-energy/",
+      "title_ja": "自由エネルギーの比較",
+      "parent_id": "mathematics",
+      "content_path": "content/mathematics/free-energy.md",
+      "data_sets": [
+        "equations",
+        "papers"
+      ],
+      "widget": null,
+      "template": "article"
+    },
+    {
+      "id": "eq-001",
+      "path": "mathematics/eq-001/",
+      "title_ja": "条件付き確率",
+      "parent_id": "mathematics",
+      "content_path": "content/mathematics/eq-001.md",
+      "data_sets": [
+        "equations",
+        "papers",
+        "glossary",
+        "labs"
+      ],
+      "widget": null,
+      "template": "equation-detail"
+    },
+    {
+      "id": "eq-002",
+      "path": "mathematics/eq-002/",
+      "title_ja": "ベイズの定理",
+      "parent_id": "mathematics",
+      "content_path": "content/mathematics/eq-002.md",
+      "data_sets": [
+        "equations",
+        "papers",
+        "glossary",
+        "labs"
+      ],
+      "widget": null,
+      "template": "equation-detail"
+    },
+    {
+      "id": "eq-003",
+      "path": "mathematics/eq-003/",
+      "title_ja": "周辺化",
+      "parent_id": "mathematics",
+      "content_path": "content/mathematics/eq-003.md",
+      "data_sets": [
+        "equations",
+        "papers",
+        "glossary",
+        "labs"
+      ],
+      "widget": null,
+      "template": "equation-detail"
+    },
+    {
+      "id": "eq-004",
+      "path": "mathematics/eq-004/",
+      "title_ja": "エントロピーと自己情報量",
+      "parent_id": "mathematics",
+      "content_path": "content/mathematics/eq-004.md",
+      "data_sets": [
+        "equations",
+        "papers",
+        "glossary",
+        "labs"
+      ],
+      "widget": null,
+      "template": "equation-detail"
+    },
+    {
+      "id": "eq-005",
+      "path": "mathematics/eq-005/",
+      "title_ja": "KLダイバージェンス",
+      "parent_id": "mathematics",
+      "content_path": "content/mathematics/eq-005.md",
+      "data_sets": [
+        "equations",
+        "papers",
+        "glossary",
+        "labs"
+      ],
+      "widget": null,
+      "template": "equation-detail"
+    },
+    {
+      "id": "eq-006",
+      "path": "mathematics/eq-006/",
+      "title_ja": "相互情報量と期待情報利得",
+      "parent_id": "mathematics",
+      "content_path": "content/mathematics/eq-006.md",
+      "data_sets": [
+        "equations",
+        "papers",
+        "glossary",
+        "labs"
+      ],
+      "widget": null,
+      "template": "equation-detail"
+    },
+    {
+      "id": "eq-007",
+      "path": "mathematics/eq-007/",
+      "title_ja": "確率的生成モデルとモデル証拠",
+      "parent_id": "mathematics",
+      "content_path": "content/mathematics/eq-007.md",
+      "data_sets": [
+        "equations",
+        "papers",
+        "glossary",
+        "labs"
+      ],
+      "widget": null,
+      "template": "equation-detail"
+    },
+    {
+      "id": "eq-008",
+      "path": "mathematics/eq-008/",
+      "title_ja": "事後分布と変分分布",
+      "parent_id": "mathematics",
+      "content_path": "content/mathematics/eq-008.md",
+      "data_sets": [
+        "equations",
+        "papers",
+        "glossary",
+        "labs"
+      ],
+      "widget": null,
+      "template": "equation-detail"
+    },
+    {
+      "id": "eq-009",
+      "path": "mathematics/eq-009/",
+      "title_ja": "証拠下界（ELBO）",
+      "parent_id": "mathematics",
+      "content_path": "content/mathematics/eq-009.md",
+      "data_sets": [
+        "equations",
+        "papers",
+        "glossary",
+        "labs"
+      ],
+      "widget": null,
+      "template": "equation-detail"
+    },
+    {
+      "id": "eq-010",
+      "path": "mathematics/eq-010/",
+      "title_ja": "変分自由エネルギー（VFE）",
+      "parent_id": "mathematics",
+      "content_path": "content/mathematics/eq-010.md",
+      "data_sets": [
+        "equations",
+        "papers",
+        "glossary",
+        "labs"
+      ],
+      "widget": null,
+      "template": "equation-detail"
+    },
+    {
+      "id": "eq-011",
+      "path": "mathematics/eq-011/",
+      "title_ja": "平均場近似",
+      "parent_id": "mathematics",
+      "content_path": "content/mathematics/eq-011.md",
+      "data_sets": [
+        "equations",
+        "papers",
+        "glossary",
+        "labs"
+      ],
+      "widget": null,
+      "template": "equation-detail"
+    },
+    {
+      "id": "eq-012",
+      "path": "mathematics/eq-012/",
+      "title_ja": "メッセージパッシング",
+      "parent_id": "mathematics",
+      "content_path": "content/mathematics/eq-012.md",
+      "data_sets": [
+        "equations",
+        "papers",
+        "glossary",
+        "labs"
+      ],
+      "widget": null,
+      "template": "equation-detail"
+    },
+    {
+      "id": "eq-013",
+      "path": "mathematics/eq-013/",
+      "title_ja": "マルコフモデルと隠れマルコフモデル",
+      "parent_id": "mathematics",
+      "content_path": "content/mathematics/eq-013.md",
+      "data_sets": [
+        "equations",
+        "papers",
+        "glossary",
+        "labs"
+      ],
+      "widget": null,
+      "template": "equation-detail"
+    },
+    {
+      "id": "eq-014",
+      "path": "mathematics/eq-014/",
+      "title_ja": "マルコフ決定過程と部分観測版",
+      "parent_id": "mathematics",
+      "content_path": "content/mathematics/eq-014.md",
+      "data_sets": [
+        "equations",
+        "papers",
+        "glossary",
+        "labs"
+      ],
+      "widget": null,
+      "template": "equation-detail"
+    },
+    {
+      "id": "eq-015",
+      "path": "mathematics/eq-015/",
+      "title_ja": "状態空間モデル・生成過程と生成モデル",
+      "parent_id": "mathematics",
+      "content_path": "content/mathematics/eq-015.md",
+      "data_sets": [
+        "equations",
+        "papers",
+        "glossary",
+        "labs"
+      ],
+      "widget": null,
+      "template": "equation-detail"
+    },
+    {
+      "id": "eq-016",
+      "path": "mathematics/eq-016/",
+      "title_ja": "離散能動推論のA/B/C/D/E",
+      "parent_id": "mathematics",
+      "content_path": "content/mathematics/eq-016.md",
+      "data_sets": [
+        "equations",
+        "papers",
+        "glossary",
+        "labs"
+      ],
+      "widget": null,
+      "template": "equation-detail"
+    },
+    {
+      "id": "eq-017",
+      "path": "mathematics/eq-017/",
+      "title_ja": "カテゴリ状態の厳密フィルタリング",
+      "parent_id": "mathematics",
+      "content_path": "content/mathematics/eq-017.md",
+      "data_sets": [
+        "equations",
+        "papers",
+        "glossary",
+        "labs"
+      ],
+      "widget": null,
+      "template": "equation-detail"
+    },
+    {
+      "id": "eq-018",
+      "path": "mathematics/eq-018/",
+      "title_ja": "予測信念",
+      "parent_id": "mathematics",
+      "content_path": "content/mathematics/eq-018.md",
+      "data_sets": [
+        "equations",
+        "papers",
+        "glossary",
+        "labs"
+      ],
+      "widget": null,
+      "template": "equation-detail"
+    },
+    {
+      "id": "eq-019",
+      "path": "mathematics/eq-019/",
+      "title_ja": "期待自由エネルギー（EFE）",
+      "parent_id": "mathematics",
+      "content_path": "content/mathematics/eq-019.md",
+      "data_sets": [
+        "equations",
+        "papers",
+        "glossary",
+        "labs"
+      ],
+      "widget": null,
+      "template": "equation-detail"
+    },
+    {
+      "id": "eq-020",
+      "path": "mathematics/eq-020/",
+      "title_ja": "事前選好と実用的価値",
+      "parent_id": "mathematics",
+      "content_path": "content/mathematics/eq-020.md",
+      "data_sets": [
+        "equations",
+        "papers",
+        "glossary",
+        "labs"
+      ],
+      "widget": null,
+      "template": "equation-detail"
+    },
+    {
+      "id": "eq-021",
+      "path": "mathematics/eq-021/",
+      "title_ja": "認識的価値",
+      "parent_id": "mathematics",
+      "content_path": "content/mathematics/eq-021.md",
+      "data_sets": [
+        "equations",
+        "papers",
+        "glossary",
+        "labs"
+      ],
+      "widget": null,
+      "template": "equation-detail"
+    },
+    {
+      "id": "eq-022",
+      "path": "mathematics/eq-022/",
+      "title_ja": "結果リスクと状態リスク",
+      "parent_id": "mathematics",
+      "content_path": "content/mathematics/eq-022.md",
+      "data_sets": [
+        "equations",
+        "papers",
+        "glossary",
+        "labs"
+      ],
+      "widget": null,
+      "template": "equation-detail"
+    },
+    {
+      "id": "eq-023",
+      "path": "mathematics/eq-023/",
+      "title_ja": "曖昧性と整合したEFE分解",
+      "parent_id": "mathematics",
+      "content_path": "content/mathematics/eq-023.md",
+      "data_sets": [
+        "equations",
+        "papers",
+        "glossary",
+        "labs"
+      ],
+      "widget": null,
+      "template": "equation-detail"
+    },
+    {
+      "id": "eq-024",
+      "path": "mathematics/eq-024/",
+      "title_ja": "事後分布不一致の補正",
+      "parent_id": "mathematics",
+      "content_path": "content/mathematics/eq-024.md",
+      "data_sets": [
+        "equations",
+        "papers",
+        "glossary",
+        "labs"
+      ],
+      "widget": null,
+      "template": "equation-detail"
+    },
+    {
+      "id": "eq-025",
+      "path": "mathematics/eq-025/",
+      "title_ja": "方策事後・精度・習慣",
+      "parent_id": "mathematics",
+      "content_path": "content/mathematics/eq-025.md",
+      "data_sets": [
+        "equations",
+        "papers",
+        "glossary",
+        "labs"
+      ],
+      "widget": null,
+      "template": "equation-detail"
+    },
+    {
+      "id": "eq-026",
+      "path": "mathematics/eq-026/",
+      "title_ja": "行動選択",
+      "parent_id": "mathematics",
+      "content_path": "content/mathematics/eq-026.md",
+      "data_sets": [
+        "equations",
+        "papers",
+        "glossary",
+        "labs"
+      ],
+      "widget": null,
+      "template": "equation-detail"
+    },
+    {
+      "id": "eq-027",
+      "path": "mathematics/eq-027/",
+      "title_ja": "ディリクレ分布",
+      "parent_id": "mathematics",
+      "content_path": "content/mathematics/eq-027.md",
+      "data_sets": [
+        "equations",
+        "papers",
+        "glossary",
+        "labs"
+      ],
+      "widget": null,
+      "template": "equation-detail"
+    },
+    {
+      "id": "eq-028",
+      "path": "mathematics/eq-028/",
+      "title_ja": "パラメータ学習と情報利得",
+      "parent_id": "mathematics",
+      "content_path": "content/mathematics/eq-028.md",
+      "data_sets": [
+        "equations",
+        "papers",
+        "glossary",
+        "labs"
+      ],
+      "widget": null,
+      "template": "equation-detail"
+    },
+    {
+      "id": "eq-029",
+      "path": "mathematics/eq-029/",
+      "title_ja": "ベイズモデル選択",
+      "parent_id": "mathematics",
+      "content_path": "content/mathematics/eq-029.md",
+      "data_sets": [
+        "equations",
+        "papers",
+        "glossary",
+        "labs"
+      ],
+      "widget": null,
+      "template": "equation-detail"
+    },
+    {
+      "id": "eq-030",
+      "path": "mathematics/eq-030/",
+      "title_ja": "ベイズモデル縮約（BMR）",
+      "parent_id": "mathematics",
+      "content_path": "content/mathematics/eq-030.md",
+      "data_sets": [
+        "equations",
+        "papers",
+        "glossary",
+        "labs"
+      ],
+      "widget": null,
+      "template": "equation-detail"
+    },
+    {
+      "id": "eq-031",
+      "path": "mathematics/eq-031/",
+      "title_ja": "状態・パラメータ・構造の情報利得",
+      "parent_id": "mathematics",
+      "content_path": "content/mathematics/eq-031.md",
+      "data_sets": [
+        "equations",
+        "papers",
+        "glossary",
+        "labs"
+      ],
+      "widget": null,
+      "template": "equation-detail"
+    },
+    {
+      "id": "eq-032",
+      "path": "mathematics/eq-032/",
+      "title_ja": "能動的な仮説識別とベイズ実験計画",
+      "parent_id": "mathematics",
+      "content_path": "content/mathematics/eq-032.md",
+      "data_sets": [
+        "equations",
+        "papers",
+        "glossary",
+        "labs"
+      ],
+      "widget": null,
+      "template": "equation-detail"
+    },
+    {
+      "id": "eq-033",
+      "path": "mathematics/eq-033/",
+      "title_ja": "一般化自由エネルギー（GFE）",
+      "parent_id": "mathematics",
+      "content_path": "content/mathematics/eq-033.md",
+      "data_sets": [
+        "equations",
+        "papers",
+        "glossary",
+        "labs"
+      ],
+      "widget": null,
+      "template": "equation-detail"
+    },
+    {
+      "id": "eq-034",
+      "path": "mathematics/eq-034/",
+      "title_ja": "予測される未来の自由エネルギー（FEEF）",
+      "parent_id": "mathematics",
+      "content_path": "content/mathematics/eq-034.md",
+      "data_sets": [
+        "equations",
+        "papers",
+        "glossary",
+        "labs"
+      ],
+      "widget": null,
+      "template": "equation-detail"
+    },
+    {
+      "id": "eq-035",
+      "path": "mathematics/eq-035/",
+      "title_ja": "精緻な推論",
+      "parent_id": "mathematics",
+      "content_path": "content/mathematics/eq-035.md",
+      "data_sets": [
+        "equations",
+        "papers",
+        "glossary",
+        "labs"
+      ],
+      "widget": null,
+      "template": "equation-detail"
+    },
+    {
+      "id": "eq-036",
+      "path": "mathematics/eq-036/",
+      "title_ja": "能動推論の木探索",
+      "parent_id": "mathematics",
+      "content_path": "content/mathematics/eq-036.md",
+      "data_sets": [
+        "equations",
+        "papers",
+        "glossary",
+        "labs"
+      ],
+      "widget": null,
+      "template": "equation-detail"
+    },
+    {
+      "id": "eq-037",
+      "path": "mathematics/eq-037/",
+      "title_ja": "連続能動推論と一般化座標",
+      "parent_id": "mathematics",
+      "content_path": "content/mathematics/eq-037.md",
+      "data_sets": [
+        "equations",
+        "papers",
+        "glossary",
+        "labs"
+      ],
+      "widget": null,
+      "template": "equation-detail"
+    },
+    {
+      "id": "eq-038",
+      "path": "mathematics/eq-038/",
+      "title_ja": "深層・階層的能動推論",
+      "parent_id": "mathematics",
+      "content_path": "content/mathematics/eq-038.md",
+      "data_sets": [
+        "equations",
+        "papers",
+        "glossary",
+        "labs"
+      ],
+      "widget": null,
+      "template": "equation-detail"
+    },
+    {
+      "id": "ai-robotics",
+      "path": "ai-robotics/",
+      "title_ja": "AI・ロボティクス",
+      "parent_id": "landscape",
+      "content_path": "content/ai_robotics/index.md",
+      "data_sets": [
+        "ai_comparisons",
+        "software",
+        "papers",
+        "labs"
+      ],
+      "widget": "ai-comparisons",
+      "template": "comparison"
+    },
+    {
+      "id": "robotics-evidence",
+      "path": "ai-robotics/robotics-evidence/",
+      "title_ja": "ロボット研究の比較",
+      "parent_id": "ai-robotics",
+      "content_path": "content/ai_robotics/robotics-evidence.md",
+      "data_sets": [
+        "robots",
+        "evidence",
+        "papers"
+      ],
+      "widget": "robot-studies",
+      "template": "comparison"
+    },
+    {
+      "id": "brain-mind",
+      "path": "brain-mind/",
+      "title_ja": "脳と認知",
+      "parent_id": "landscape",
+      "content_path": "content/brain_mind/index.md",
+      "data_sets": [
+        "subdomains",
+        "evidence",
+        "papers"
+      ],
+      "widget": "subdomains",
+      "template": "catalogue"
+    },
+    {
+      "id": "n01",
+      "path": "brain-mind/n01/",
+      "title_ja": "ベイズ脳と予測処理",
+      "parent_id": "brain-mind",
+      "content_path": "content/brain_mind/n01.md",
+      "data_sets": [
+        "subdomains",
+        "evidence",
+        "papers",
+        "open_questions"
+      ],
+      "widget": null,
+      "template": "subdomain-detail"
+    },
+    {
+      "id": "n02",
+      "path": "brain-mind/n02/",
+      "title_ja": "神経実装",
+      "parent_id": "brain-mind",
+      "content_path": "content/brain_mind/n02.md",
+      "data_sets": [
+        "subdomains",
+        "evidence",
+        "papers",
+        "open_questions"
+      ],
+      "widget": null,
+      "template": "subdomain-detail"
+    },
+    {
+      "id": "n03",
+      "path": "brain-mind/n03/",
+      "title_ja": "知覚と注意",
+      "parent_id": "brain-mind",
+      "content_path": "content/brain_mind/n03.md",
+      "data_sets": [
+        "subdomains",
+        "evidence",
+        "papers",
+        "open_questions"
+      ],
+      "widget": null,
+      "template": "subdomain-detail"
+    },
+    {
+      "id": "n04",
+      "path": "brain-mind/n04/",
+      "title_ja": "意思決定と学習",
+      "parent_id": "brain-mind",
+      "content_path": "content/brain_mind/n04.md",
+      "data_sets": [
+        "subdomains",
+        "evidence",
+        "papers",
+        "open_questions"
+      ],
+      "widget": null,
+      "template": "subdomain-detail"
+    },
+    {
+      "id": "n05",
+      "path": "brain-mind/n05/",
+      "title_ja": "海馬と認知地図",
+      "parent_id": "brain-mind",
+      "content_path": "content/brain_mind/n05.md",
+      "data_sets": [
+        "subdomains",
+        "evidence",
+        "papers",
+        "open_questions"
+      ],
+      "widget": null,
+      "template": "subdomain-detail"
+    },
+    {
+      "id": "n06",
+      "path": "brain-mind/n06/",
+      "title_ja": "運動制御と身体性",
+      "parent_id": "brain-mind",
+      "content_path": "content/brain_mind/n06.md",
+      "data_sets": [
+        "subdomains",
+        "evidence",
+        "papers",
+        "open_questions"
+      ],
+      "widget": null,
+      "template": "subdomain-detail"
+    },
+    {
+      "id": "n07",
+      "path": "brain-mind/n07/",
+      "title_ja": "内受容感覚・感情・臨床モデル",
+      "parent_id": "brain-mind",
+      "content_path": "content/brain_mind/n07.md",
+      "data_sets": [
+        "subdomains",
+        "evidence",
+        "papers",
+        "open_questions"
+      ],
+      "widget": null,
+      "template": "subdomain-detail"
+    },
+    {
+      "id": "n08",
+      "path": "brain-mind/n08/",
+      "title_ja": "意識と自己",
+      "parent_id": "brain-mind",
+      "content_path": "content/brain_mind/n08.md",
+      "data_sets": [
+        "subdomains",
+        "evidence",
+        "papers",
+        "open_questions"
+      ],
+      "widget": null,
+      "template": "subdomain-detail"
+    },
+    {
+      "id": "n09",
+      "path": "brain-mind/n09/",
+      "title_ja": "社会認知と集団認知",
+      "parent_id": "brain-mind",
+      "content_path": "content/brain_mind/n09.md",
+      "data_sets": [
+        "subdomains",
+        "evidence",
+        "papers",
+        "open_questions"
+      ],
+      "widget": null,
+      "template": "subdomain-detail"
+    },
+    {
+      "id": "precision",
+      "path": "brain-mind/precision/",
+      "title_ja": "精度の使い分け",
+      "parent_id": "brain-mind",
+      "content_path": "content/brain_mind/precision.md",
+      "data_sets": [
+        "precision_terms",
+        "papers",
+        "evidence"
+      ],
+      "widget": null,
+      "template": "article"
+    },
+    {
+      "id": "artificial-reasoning",
+      "path": "artificial-reasoning/",
+      "title_ja": "人工的推論",
+      "parent_id": "landscape",
+      "content_path": "content/artificial_reasoning/index.md",
+      "data_sets": [
+        "papers",
+        "equations",
+        "evidence",
+        "labs"
+      ],
+      "widget": null,
+      "template": "article"
+    },
+    {
+      "id": "technical-notes",
+      "path": "artificial-reasoning/technical-notes/",
+      "title_ja": "技術ノート",
+      "parent_id": "artificial-reasoning",
+      "content_path": "content/artificial_reasoning/technical-notes.md",
+      "data_sets": [
+        "technical_notes",
+        "papers",
+        "claims",
+        "evidence"
+      ],
+      "widget": null,
+      "template": "article"
+    },
+    {
+      "id": "paper-explorer",
+      "path": "papers/",
+      "title_ja": "論文を探す",
+      "parent_id": "home",
+      "content_path": "content/papers/index.md",
+      "data_sets": [
+        "papers",
+        "domains",
+        "evidence",
+        "reading_paths"
+      ],
+      "widget": "paper-explorer",
+      "template": "explorer"
+    },
+    {
+      "id": "timeline",
+      "path": "timeline/",
+      "title_ja": "研究史",
+      "parent_id": "landscape",
+      "content_path": "content/timeline/index.md",
+      "data_sets": [
+        "timeline",
+        "papers",
+        "domains"
+      ],
+      "widget": "timeline",
+      "template": "timeline"
+    },
+    {
+      "id": "labs",
+      "path": "labs/",
+      "title_ja": "Interactive Labs",
+      "parent_id": "home",
+      "content_path": "content/labs/index.md",
+      "data_sets": [
+        "labs",
+        "equations"
+      ],
+      "widget": "labs",
+      "template": "catalogue"
+    },
+    {
+      "id": "lab-01",
+      "path": "labs/lab-01/",
+      "title_ja": "曖昧な手がかりで信念を更新",
+      "parent_id": "labs",
+      "content_path": "content/labs/lab-01.md",
+      "data_sets": [
+        "labs",
+        "experiments",
+        "equations",
+        "papers",
+        "evidence"
+      ],
+      "widget": "lab-01",
+      "template": "lab-detail"
+    },
+    {
+      "id": "lab-02",
+      "path": "labs/lab-02/",
+      "title_ja": "自由エネルギーの分解",
+      "parent_id": "labs",
+      "content_path": "content/labs/lab-02.md",
+      "data_sets": [
+        "labs",
+        "experiments",
+        "equations",
+        "papers",
+        "evidence"
+      ],
+      "widget": "lab-02",
+      "template": "lab-detail"
+    },
+    {
+      "id": "lab-03",
+      "path": "labs/lab-03/",
+      "title_ja": "手がかりを取りに行くT字路",
+      "parent_id": "labs",
+      "content_path": "content/labs/lab-03.md",
+      "data_sets": [
+        "labs",
+        "experiments",
+        "equations",
+        "papers",
+        "evidence"
+      ],
+      "widget": "lab-03",
+      "template": "lab-detail"
+    },
+    {
+      "id": "lab-04",
+      "path": "labs/lab-04/",
+      "title_ja": "報酬と情報をそろえて比べる",
+      "parent_id": "labs",
+      "content_path": "content/labs/lab-04.md",
+      "data_sets": [
+        "labs",
+        "experiments",
+        "equations",
+        "papers",
+        "evidence"
+      ],
+      "widget": "lab-04",
+      "template": "lab-detail"
+    },
+    {
+      "id": "lab-05",
+      "path": "labs/lab-05/",
+      "title_ja": "三種類の不確実性",
+      "parent_id": "labs",
+      "content_path": "content/labs/lab-05.md",
+      "data_sets": [
+        "labs",
+        "experiments",
+        "equations",
+        "papers",
+        "evidence"
+      ],
+      "widget": "lab-05",
+      "template": "lab-detail"
+    },
+    {
+      "id": "lab-06",
+      "path": "labs/lab-06/",
+      "title_ja": "球の規則を質問で発見",
+      "parent_id": "labs",
+      "content_path": "content/labs/lab-06.md",
+      "data_sets": [
+        "labs",
+        "experiments",
+        "equations",
+        "papers",
+        "evidence"
+      ],
+      "widget": "lab-06",
+      "template": "lab-detail"
+    },
+    {
+      "id": "lab-07",
+      "path": "labs/lab-07/",
+      "title_ja": "計画候補はどう増えるか",
+      "parent_id": "labs",
+      "content_path": "content/labs/lab-07.md",
+      "data_sets": [
+        "labs",
+        "experiments",
+        "equations",
+        "papers",
+        "evidence"
+      ],
+      "widget": "lab-07",
+      "template": "lab-detail"
+    },
+    {
+      "id": "evidence-explorer",
+      "path": "evidence/",
+      "title_ja": "Evidence Explorer",
+      "parent_id": "home",
+      "content_path": "content/evidence_critiques/evidence.md",
+      "data_sets": [
+        "evidence",
+        "claims",
+        "paper_audit"
+      ],
+      "widget": "evidence-explorer",
+      "template": "explorer"
+    },
+    {
+      "id": "claim-explorer",
+      "path": "evidence/claims/",
+      "title_ja": "Claim Explorer",
+      "parent_id": "evidence-explorer",
+      "content_path": "content/evidence_critiques/claims.md",
+      "data_sets": [
+        "claims",
+        "evidence",
+        "claim_evidence_relations"
+      ],
+      "widget": "claim-explorer",
+      "template": "explorer"
+    },
+    {
+      "id": "critiques",
+      "path": "evidence/critiques/",
+      "title_ja": "批判・限界",
+      "parent_id": "evidence-explorer",
+      "content_path": "content/evidence_critiques/critiques.md",
+      "data_sets": [
+        "claims",
+        "papers",
+        "open_questions"
+      ],
+      "widget": null,
+      "template": "article"
+    },
+    {
+      "id": "open-questions",
+      "path": "evidence/open-questions/",
+      "title_ja": "未解決問題",
+      "parent_id": "evidence-explorer",
+      "content_path": "content/evidence_critiques/open-questions.md",
+      "data_sets": [
+        "open_questions",
+        "papers",
+        "claims",
+        "evidence"
+      ],
+      "widget": "open-questions",
+      "template": "catalogue"
+    },
+    {
+      "id": "beyond-llms",
+      "path": "beyond-llms/",
+      "title_ja": "Beyond LLMs",
+      "parent_id": "landscape",
+      "content_path": "content/beyond_llms/index.md",
+      "data_sets": [
+        "framework_links",
+        "papers",
+        "evidence"
+      ],
+      "widget": null,
+      "template": "comparison"
+    },
+    {
+      "id": "reading-guide",
+      "path": "reading-guide/",
+      "title_ja": "読書ガイド",
+      "parent_id": "getting-started",
+      "content_path": "content/reading_guides/index.md",
+      "data_sets": [
+        "reading_paths",
+        "papers",
+        "labs"
+      ],
+      "widget": "reading-paths",
+      "template": "catalogue"
+    },
+    {
+      "id": "glossary",
+      "path": "glossary/",
+      "title_ja": "用語集",
+      "parent_id": "home",
+      "content_path": "content/glossary/index.md",
+      "data_sets": [
+        "glossary",
+        "equations",
+        "papers"
+      ],
+      "widget": "glossary",
+      "template": "explorer"
+    },
+    {
+      "id": "about",
+      "path": "about/",
+      "title_ja": "調査方法・データ",
+      "parent_id": "home",
+      "content_path": "content/about/index.md",
+      "data_sets": [
+        "papers",
+        "original_paper_audit",
+        "paper_id_mapping",
+        "paper_audit"
+      ],
+      "widget": "data-downloads",
+      "template": "about"
+    },
+    {
+      "id": "ai-p001",
+      "path": "papers/ai-p001/",
+      "title_ja": "視覚野の予測符号化",
+      "parent_id": "paper-explorer",
+      "content_path": null,
+      "data_sets": [
+        "papers",
+        "paper_audit",
+        "evidence",
+        "claims",
+        "paper_relations",
+        "timeline",
+        "researchers",
+        "reading_paths"
+      ],
+      "widget": "paper-detail",
+      "template": "paper-detail"
+    },
+    {
+      "id": "ai-p002",
+      "path": "papers/ai-p002/",
+      "title_ja": "ベイズ脳と神経符号化における不確実性",
+      "parent_id": "paper-explorer",
+      "content_path": null,
+      "data_sets": [
+        "papers",
+        "paper_audit",
+        "evidence",
+        "claims",
+        "paper_relations",
+        "timeline",
+        "researchers",
+        "reading_paths"
+      ],
+      "widget": "paper-detail",
+      "template": "paper-detail"
+    },
+    {
+      "id": "ai-p003",
+      "path": "papers/ai-p003/",
+      "title_ja": "脳の自由エネルギー原理",
+      "parent_id": "paper-explorer",
+      "content_path": null,
+      "data_sets": [
+        "papers",
+        "paper_audit",
+        "evidence",
+        "claims",
+        "paper_relations",
+        "timeline",
+        "researchers",
+        "reading_paths"
+      ],
+      "widget": "paper-detail",
+      "template": "paper-detail"
+    },
+    {
+      "id": "ai-p004",
+      "path": "papers/ai-p004/",
+      "title_ja": "自由エネルギー原理は脳の統一理論か",
+      "parent_id": "paper-explorer",
+      "content_path": null,
+      "data_sets": [
+        "papers",
+        "paper_audit",
+        "evidence",
+        "claims",
+        "paper_relations",
+        "timeline",
+        "researchers",
+        "reading_paths"
+      ],
+      "widget": "paper-detail",
+      "template": "paper-detail"
+    },
+    {
+      "id": "ai-p005",
+      "path": "papers/ai-p005/",
+      "title_ja": "行為と行動の自由エネルギー定式化",
+      "parent_id": "paper-explorer",
+      "content_path": null,
+      "data_sets": [
+        "papers",
+        "paper_audit",
+        "evidence",
+        "claims",
+        "paper_relations",
+        "timeline",
+        "researchers",
+        "reading_paths"
+      ],
+      "widget": "paper-detail",
+      "template": "paper-detail"
+    },
+    {
+      "id": "ai-p006",
+      "path": "papers/ai-p006/",
+      "title_ja": "強化学習と能動推論の比較",
+      "parent_id": "paper-explorer",
+      "content_path": null,
+      "data_sets": [
+        "papers",
+        "paper_audit",
+        "evidence",
+        "claims",
+        "paper_relations",
+        "timeline",
+        "researchers",
+        "reading_paths"
+      ],
+      "widget": "paper-detail",
+      "template": "paper-detail"
+    },
+    {
+      "id": "ai-p007",
+      "path": "papers/ai-p007/",
+      "title_ja": "能動推論と主体性",
+      "parent_id": "paper-explorer",
+      "content_path": null,
+      "data_sets": [
+        "papers",
+        "paper_audit",
+        "evidence",
+        "claims",
+        "paper_relations",
+        "timeline",
+        "researchers",
+        "reading_paths"
+      ],
+      "widget": "paper-detail",
+      "template": "paper-detail"
+    },
+    {
+      "id": "ai-p008",
+      "path": "papers/ai-p008/",
+      "title_ja": "能動推論と認識的価値",
+      "parent_id": "paper-explorer",
+      "content_path": null,
+      "data_sets": [
+        "papers",
+        "paper_audit",
+        "evidence",
+        "claims",
+        "paper_relations",
+        "timeline",
+        "researchers",
+        "reading_paths"
+      ],
+      "widget": "paper-detail",
+      "template": "paper-detail"
+    },
+    {
+      "id": "ai-p009",
+      "path": "papers/ai-p009/",
+      "title_ja": "恒常性の調整と適応行動制御",
+      "parent_id": "paper-explorer",
+      "content_path": null,
+      "data_sets": [
+        "papers",
+        "paper_audit",
+        "evidence",
+        "claims",
+        "paper_relations",
+        "timeline",
+        "researchers",
+        "reading_paths"
+      ],
+      "widget": "paper-detail",
+      "template": "paper-detail"
+    },
+    {
+      "id": "ai-p010",
+      "path": "papers/ai-p010/",
+      "title_ja": "能動推論と学習",
+      "parent_id": "paper-explorer",
+      "content_path": null,
+      "data_sets": [
+        "papers",
+        "paper_audit",
+        "evidence",
+        "claims",
+        "paper_relations",
+        "timeline",
+        "researchers",
+        "reading_paths"
+      ],
+      "widget": "paper-detail",
+      "template": "paper-detail"
+    },
+    {
+      "id": "ai-p011",
+      "path": "papers/ai-p011/",
+      "title_ja": "能動推論の過程理論",
+      "parent_id": "paper-explorer",
+      "content_path": null,
+      "data_sets": [
+        "papers",
+        "paper_audit",
+        "evidence",
+        "claims",
+        "paper_relations",
+        "timeline",
+        "researchers",
+        "reading_paths"
+      ],
+      "widget": "paper-detail",
+      "template": "paper-detail"
+    },
+    {
+      "id": "ai-p012",
+      "path": "papers/ai-p012/",
+      "title_ja": "能動推論による計画とナビゲーション",
+      "parent_id": "paper-explorer",
+      "content_path": null,
+      "data_sets": [
+        "papers",
+        "paper_audit",
+        "evidence",
+        "claims",
+        "paper_relations",
+        "timeline",
+        "researchers",
+        "reading_paths"
+      ],
+      "widget": "paper-detail",
+      "template": "paper-detail"
+    },
+    {
+      "id": "ai-p013",
+      "path": "papers/ai-p013/",
+      "title_ja": "能動推論・新奇性・半側空間無視",
+      "parent_id": "paper-explorer",
+      "content_path": null,
+      "data_sets": [
+        "papers",
+        "paper_audit",
+        "evidence",
+        "claims",
+        "paper_relations",
+        "timeline",
+        "researchers",
+        "reading_paths"
+      ],
+      "widget": "paper-detail",
+      "template": "paper-detail"
+    },
+    {
+      "id": "ai-p014",
+      "path": "papers/ai-p014/",
+      "title_ja": "離散と連続をつなぐ脳モデル",
+      "parent_id": "paper-explorer",
+      "content_path": null,
+      "data_sets": [
+        "papers",
+        "paper_audit",
+        "evidence",
+        "claims",
+        "paper_relations",
+        "timeline",
+        "researchers",
+        "reading_paths"
+      ],
+      "widget": "paper-detail",
+      "template": "paper-detail"
+    },
+    {
+      "id": "ai-p015",
+      "path": "papers/ai-p015/",
+      "title_ja": "一般化自由エネルギーと能動推論",
+      "parent_id": "paper-explorer",
+      "content_path": null,
+      "data_sets": [
+        "papers",
+        "paper_audit",
+        "evidence",
+        "claims",
+        "paper_relations",
+        "timeline",
+        "researchers",
+        "reading_paths"
+      ],
+      "widget": "paper-detail",
+      "template": "paper-detail"
+    },
+    {
+      "id": "ai-p016",
+      "path": "papers/ai-p016/",
+      "title_ja": "離散状態空間の能動推論の総合的整理",
+      "parent_id": "paper-explorer",
+      "content_path": null,
+      "data_sets": [
+        "papers",
+        "paper_audit",
+        "evidence",
+        "claims",
+        "paper_relations",
+        "timeline",
+        "researchers",
+        "reading_paths"
+      ],
+      "widget": "paper-detail",
+      "template": "paper-detail"
+    },
+    {
+      "id": "ai-p017",
+      "path": "papers/ai-p017/",
+      "title_ja": "精緻な推論",
+      "parent_id": "paper-explorer",
+      "content_path": null,
+      "data_sets": [
+        "papers",
+        "paper_audit",
+        "evidence",
+        "claims",
+        "paper_relations",
+        "timeline",
+        "researchers",
+        "reading_paths"
+      ],
+      "widget": "paper-detail",
+      "template": "paper-detail"
+    },
+    {
+      "id": "ai-p018",
+      "path": "papers/ai-p018/",
+      "title_ja": "期待自由エネルギーはどこから来るか",
+      "parent_id": "paper-explorer",
+      "content_path": null,
+      "data_sets": [
+        "papers",
+        "paper_audit",
+        "evidence",
+        "claims",
+        "paper_relations",
+        "timeline",
+        "researchers",
+        "reading_paths"
+      ],
+      "widget": "paper-detail",
+      "template": "paper-detail"
+    },
+    {
+      "id": "ai-p019",
+      "path": "papers/ai-p019/",
+      "title_ja": "能動推論と経験データへの応用のチュートリアル",
+      "parent_id": "paper-explorer",
+      "content_path": null,
+      "data_sets": [
+        "papers",
+        "paper_audit",
+        "evidence",
+        "claims",
+        "paper_relations",
+        "timeline",
+        "researchers",
+        "reading_paths"
+      ],
+      "widget": "paper-detail",
+      "template": "paper-detail"
+    },
+    {
+      "id": "ai-p020",
+      "path": "papers/ai-p020/",
+      "title_ja": "能動推論の整理と比較",
+      "parent_id": "paper-explorer",
+      "content_path": null,
+      "data_sets": [
+        "papers",
+        "paper_audit",
+        "evidence",
+        "claims",
+        "paper_relations",
+        "timeline",
+        "researchers",
+        "reading_paths"
+      ],
+      "widget": "paper-detail",
+      "template": "paper-detail"
+    },
+    {
+      "id": "ai-p021",
+      "path": "papers/ai-p021/",
+      "title_ja": "ロボット・人工エージェントにおける能動推論の調査",
+      "parent_id": "paper-explorer",
+      "content_path": null,
+      "data_sets": [
+        "papers",
+        "paper_audit",
+        "evidence",
+        "claims",
+        "paper_relations",
+        "timeline",
+        "researchers",
+        "reading_paths"
+      ],
+      "widget": "paper-detail",
+      "template": "paper-detail"
+    },
+    {
+      "id": "ai-p022",
+      "path": "papers/ai-p022/",
+      "title_ja": "ロボティクスにおける能動推論の可能性",
+      "parent_id": "paper-explorer",
+      "content_path": null,
+      "data_sets": [
+        "papers",
+        "paper_audit",
+        "evidence",
+        "claims",
+        "paper_relations",
+        "timeline",
+        "researchers",
+        "reading_paths"
+      ],
+      "widget": "paper-detail",
+      "template": "paper-detail"
+    },
+    {
+      "id": "ai-p023",
+      "path": "papers/ai-p023/",
+      "title_ja": "能動推論による強化学習",
+      "parent_id": "paper-explorer",
+      "content_path": null,
+      "data_sets": [
+        "papers",
+        "paper_audit",
+        "evidence",
+        "claims",
+        "paper_relations",
+        "timeline",
+        "researchers",
+        "reading_paths"
+      ],
+      "widget": "paper-detail",
+      "template": "paper-detail"
+    },
+    {
+      "id": "ai-p024",
+      "path": "papers/ai-p024/",
+      "title_ja": "能動推論と推論としての制御の関係",
+      "parent_id": "paper-explorer",
+      "content_path": null,
+      "data_sets": [
+        "papers",
+        "paper_audit",
+        "evidence",
+        "claims",
+        "paper_relations",
+        "timeline",
+        "researchers",
+        "reading_paths"
+      ],
+      "widget": "paper-detail",
+      "template": "paper-detail"
+    },
+    {
+      "id": "ai-p025",
+      "path": "papers/ai-p025/",
+      "title_ja": "自由エネルギー原理の確率力学はどれほど特殊か",
+      "parent_id": "paper-explorer",
+      "content_path": null,
+      "data_sets": [
+        "papers",
+        "paper_audit",
+        "evidence",
+        "claims",
+        "paper_relations",
+        "timeline",
+        "researchers",
+        "reading_paths"
+      ],
+      "widget": "paper-detail",
+      "template": "paper-detail"
+    },
+    {
+      "id": "ai-p026",
+      "path": "papers/ai-p026/",
+      "title_ja": "自由エネルギー原理に対する技術的批判",
+      "parent_id": "paper-explorer",
+      "content_path": null,
+      "data_sets": [
+        "papers",
+        "paper_audit",
+        "evidence",
+        "claims",
+        "paper_relations",
+        "timeline",
+        "researchers",
+        "reading_paths"
+      ],
+      "widget": "paper-detail",
+      "template": "paper-detail"
+    },
+    {
+      "id": "ai-p027",
+      "path": "papers/ai-p027/",
+      "title_ja": "裸の王様のマルコフブランケット",
+      "parent_id": "paper-explorer",
+      "content_path": null,
+      "data_sets": [
+        "papers",
+        "paper_audit",
+        "evidence",
+        "claims",
+        "paper_relations",
+        "timeline",
+        "researchers",
+        "reading_paths"
+      ],
+      "widget": "paper-detail",
+      "template": "paper-detail"
+    },
+    {
+      "id": "ai-p028",
+      "path": "papers/ai-p028/",
+      "title_ja": "生命科学の第一原理と自由エネルギー原理",
+      "parent_id": "paper-explorer",
+      "content_path": null,
+      "data_sets": [
+        "papers",
+        "paper_audit",
+        "evidence",
+        "claims",
+        "paper_relations",
+        "timeline",
+        "researchers",
+        "reading_paths"
+      ],
+      "widget": "paper-detail",
+      "template": "paper-detail"
+    },
+    {
+      "id": "ai-p029",
+      "path": "papers/ai-p029/",
+      "title_ja": "感覚を伴う行動の理論としての能動推論",
+      "parent_id": "paper-explorer",
+      "content_path": null,
+      "data_sets": [
+        "papers",
+        "paper_audit",
+        "evidence",
+        "claims",
+        "paper_relations",
+        "timeline",
+        "researchers",
+        "reading_paths"
+      ],
+      "widget": "paper-detail",
+      "template": "paper-detail"
+    },
+    {
+      "id": "ai-p030",
+      "path": "papers/ai-p030/",
+      "title_ja": "意味の生成と受動的AIの範囲・限界",
+      "parent_id": "paper-explorer",
+      "content_path": null,
+      "data_sets": [
+        "papers",
+        "paper_audit",
+        "evidence",
+        "claims",
+        "paper_relations",
+        "timeline",
+        "researchers",
+        "reading_paths"
+      ],
+      "widget": "paper-detail",
+      "template": "paper-detail"
+    },
+    {
+      "id": "ai-p031",
+      "path": "papers/ai-p031/",
+      "title_ja": "予測符号化と能動推論の実証状況",
+      "parent_id": "paper-explorer",
+      "content_path": null,
+      "data_sets": [
+        "papers",
+        "paper_audit",
+        "evidence",
+        "claims",
+        "paper_relations",
+        "timeline",
+        "researchers",
+        "reading_paths"
+      ],
+      "widget": "paper-detail",
+      "template": "paper-detail"
+    },
+    {
+      "id": "ai-p032",
+      "path": "papers/ai-p032/",
+      "title_ja": "自由エネルギー原理の簡潔な整理",
+      "parent_id": "paper-explorer",
+      "content_path": null,
+      "data_sets": [
+        "papers",
+        "paper_audit",
+        "evidence",
+        "claims",
+        "paper_relations",
+        "timeline",
+        "researchers",
+        "reading_paths"
+      ],
+      "widget": "paper-detail",
+      "template": "paper-detail"
+    },
+    {
+      "id": "ai-p033",
+      "path": "papers/ai-p033/",
+      "title_ja": "能動推論における系列ダイナミクスの生成モデル",
+      "parent_id": "paper-explorer",
+      "content_path": null,
+      "data_sets": [
+        "papers",
+        "paper_audit",
+        "evidence",
+        "claims",
+        "paper_relations",
+        "timeline",
+        "researchers",
+        "reading_paths"
+      ],
+      "widget": "paper-detail",
+      "template": "paper-detail"
+    },
+    {
+      "id": "ai-p034",
+      "path": "papers/ai-p034/",
+      "title_ja": "トールマン＝アイヘンバウム・マシン",
+      "parent_id": "paper-explorer",
+      "content_path": null,
+      "data_sets": [
+        "papers",
+        "paper_audit",
+        "evidence",
+        "claims",
+        "paper_relations",
+        "timeline",
+        "researchers",
+        "reading_paths"
+      ],
+      "widget": "paper-detail",
+      "template": "paper-detail"
+    },
+    {
+      "id": "ai-p035",
+      "path": "papers/ai-p035/",
+      "title_ja": "予測地図としての海馬",
+      "parent_id": "paper-explorer",
+      "content_path": null,
+      "data_sets": [
+        "papers",
+        "paper_audit",
+        "evidence",
+        "claims",
+        "paper_relations",
+        "timeline",
+        "researchers",
+        "reading_paths"
+      ],
+      "widget": "paper-detail",
+      "template": "paper-detail"
+    },
+    {
+      "id": "ai-p036",
+      "path": "papers/ai-p036/",
+      "title_ja": "時間差分学習の一般化とサクセサ表象",
+      "parent_id": "paper-explorer",
+      "content_path": null,
+      "data_sets": [
+        "papers",
+        "paper_audit",
+        "evidence",
+        "claims",
+        "paper_relations",
+        "timeline",
+        "researchers",
+        "reading_paths"
+      ],
+      "widget": "paper-detail",
+      "template": "paper-detail"
+    },
+    {
+      "id": "ai-p037",
+      "path": "papers/ai-p037/",
+      "title_ja": "共同埋め込み予測による画像自己教師あり学習",
+      "parent_id": "paper-explorer",
+      "content_path": null,
+      "data_sets": [
+        "papers",
+        "paper_audit",
+        "evidence",
+        "claims",
+        "paper_relations",
+        "timeline",
+        "researchers",
+        "reading_paths"
+      ],
+      "widget": "paper-detail",
+      "template": "paper-detail"
+    },
+    {
+      "id": "ai-p038",
+      "path": "papers/ai-p038/",
+      "title_ja": "世界モデルによる多様な制御課題の習得",
+      "parent_id": "paper-explorer",
+      "content_path": null,
+      "data_sets": [
+        "papers",
+        "paper_audit",
+        "evidence",
+        "claims",
+        "paper_relations",
+        "timeline",
+        "researchers",
+        "reading_paths"
+      ],
+      "widget": "paper-detail",
+      "template": "paper-detail"
+    },
+    {
+      "id": "ai-p039",
+      "path": "papers/ai-p039/",
+      "title_ja": "時間階層世界モデルと深層能動推論による実ロボット制御",
+      "parent_id": "paper-explorer",
+      "content_path": null,
+      "data_sets": [
+        "papers",
+        "paper_audit",
+        "evidence",
+        "claims",
+        "paper_relations",
+        "timeline",
+        "researchers",
+        "reading_paths"
+      ],
+      "widget": "paper-detail",
+      "template": "paper-detail"
+    },
+    {
+      "id": "ai-p040",
+      "path": "papers/ai-p040/",
+      "title_ja": "能動推論と人工的推論",
+      "parent_id": "paper-explorer",
+      "content_path": null,
+      "data_sets": [
+        "papers",
+        "paper_audit",
+        "evidence",
+        "claims",
+        "paper_relations",
+        "timeline",
+        "researchers",
+        "reading_paths"
+      ],
+      "widget": "paper-detail",
+      "template": "paper-detail"
+    },
+    {
+      "id": "ai-p041",
+      "path": "papers/ai-p041/",
+      "title_ja": "再利用可能な状態依存価値を用いる能動推論",
+      "parent_id": "paper-explorer",
+      "content_path": null,
+      "data_sets": [
+        "papers",
+        "paper_audit",
+        "evidence",
+        "claims",
+        "paper_relations",
+        "timeline",
+        "researchers",
+        "reading_paths"
+      ],
+      "widget": "paper-detail",
+      "template": "paper-detail"
+    },
+    {
+      "id": "ai-p042",
+      "path": "papers/ai-p042/",
+      "title_ja": "能動推論の経験科学に向けた行動の予測",
+      "parent_id": "paper-explorer",
+      "content_path": null,
+      "data_sets": [
+        "papers",
+        "paper_audit",
+        "evidence",
+        "claims",
+        "paper_relations",
+        "timeline",
+        "researchers",
+        "reading_paths"
+      ],
+      "widget": "paper-detail",
+      "template": "paper-detail"
+    },
+    {
+      "id": "ai-p043",
+      "path": "papers/ai-p043/",
+      "title_ja": "能動推論制御の生成軌道モデル比較",
+      "parent_id": "paper-explorer",
+      "content_path": null,
+      "data_sets": [
+        "papers",
+        "paper_audit",
+        "evidence",
+        "claims",
+        "paper_relations",
+        "timeline",
+        "researchers",
+        "reading_paths"
+      ],
+      "widget": "paper-detail",
+      "template": "paper-detail"
+    },
+    {
+      "id": "ai-p044",
+      "path": "papers/ai-p044/",
+      "title_ja": "空間交替課題と海馬―前頭前野回路の階層モデル",
+      "parent_id": "paper-explorer",
+      "content_path": null,
+      "data_sets": [
+        "papers",
+        "paper_audit",
+        "evidence",
+        "claims",
+        "paper_relations",
+        "timeline",
+        "researchers",
+        "reading_paths"
+      ],
+      "widget": "paper-detail",
+      "template": "paper-detail"
+    },
+    {
+      "id": "ai-p045",
+      "path": "papers/ai-p045/",
+      "title_ja": "離散能動推論による報酬最大化",
+      "parent_id": "paper-explorer",
+      "content_path": null,
+      "data_sets": [
+        "papers",
+        "paper_audit",
+        "evidence",
+        "claims",
+        "paper_relations",
+        "timeline",
+        "researchers",
+        "reading_paths"
+      ],
+      "widget": "paper-detail",
+      "template": "paper-detail"
+    },
+    {
+      "id": "ai-p047",
+      "path": "papers/ai-p047/",
+      "title_ja": "認知的努力と能動推論",
+      "parent_id": "paper-explorer",
+      "content_path": null,
+      "data_sets": [
+        "papers",
+        "paper_audit",
+        "evidence",
+        "claims",
+        "paper_relations",
+        "timeline",
+        "researchers",
+        "reading_paths"
+      ],
+      "widget": "paper-detail",
+      "template": "paper-detail"
+    },
+    {
+      "id": "ai-p048",
+      "path": "papers/ai-p048/",
+      "title_ja": "熟考と習慣のバランスとしての認知制御",
+      "parent_id": "paper-explorer",
+      "content_path": null,
+      "data_sets": [
+        "papers",
+        "paper_audit",
+        "evidence",
+        "claims",
+        "paper_relations",
+        "timeline",
+        "researchers",
+        "reading_paths"
+      ],
+      "widget": "paper-detail",
+      "template": "paper-detail"
+    },
+    {
+      "id": "ai-p049",
+      "path": "papers/ai-p049/",
+      "title_ja": "能動推論における神経表象",
+      "parent_id": "paper-explorer",
+      "content_path": null,
+      "data_sets": [
+        "papers",
+        "paper_audit",
+        "evidence",
+        "claims",
+        "paper_relations",
+        "timeline",
+        "researchers",
+        "reading_paths"
+      ],
+      "widget": "paper-detail",
+      "template": "paper-detail"
+    },
+    {
+      "id": "ai-p050",
+      "path": "papers/ai-p050/",
+      "title_ja": "意識へのアクセスの能動推論モデル",
+      "parent_id": "paper-explorer",
+      "content_path": null,
+      "data_sets": [
+        "papers",
+        "paper_audit",
+        "evidence",
+        "claims",
+        "paper_relations",
+        "timeline",
+        "researchers",
+        "reading_paths"
+      ],
+      "widget": "paper-detail",
+      "template": "paper-detail"
+    },
+    {
+      "id": "ai-p051",
+      "path": "papers/ai-p051/",
+      "title_ja": "能動推論に基づく認識共同体",
+      "parent_id": "paper-explorer",
+      "content_path": null,
+      "data_sets": [
+        "papers",
+        "paper_audit",
+        "evidence",
+        "claims",
+        "paper_relations",
+        "timeline",
+        "researchers",
+        "reading_paths"
+      ],
+      "widget": "paper-detail",
+      "template": "paper-detail"
+    },
+    {
+      "id": "ai-p052",
+      "path": "papers/ai-p052/",
+      "title_ja": "能動推論の予測的計画と反実仮想学習",
+      "parent_id": "paper-explorer",
+      "content_path": null,
+      "data_sets": [
+        "papers",
+        "paper_audit",
+        "evidence",
+        "claims",
+        "paper_relations",
+        "timeline",
+        "researchers",
+        "reading_paths"
+      ],
+      "widget": "paper-detail",
+      "template": "paper-detail"
+    },
+    {
+      "id": "ai-p053",
+      "path": "papers/ai-p053/",
+      "title_ja": "拡散方策と多時間尺度世界モデルを用いる深層能動推論",
+      "parent_id": "paper-explorer",
+      "content_path": null,
+      "data_sets": [
+        "papers",
+        "paper_audit",
+        "evidence",
+        "claims",
+        "paper_relations",
+        "timeline",
+        "researchers",
+        "reading_paths"
+      ],
+      "widget": "paper-detail",
+      "template": "paper-detail"
+    },
+    {
+      "id": "ai-p054",
+      "path": "papers/ai-p054/",
+      "title_ja": "大規模POMDPにおける能動推論木探索",
+      "parent_id": "paper-explorer",
+      "content_path": null,
+      "data_sets": [
+        "papers",
+        "paper_audit",
+        "evidence",
+        "claims",
+        "paper_relations",
+        "timeline",
+        "researchers",
+        "reading_paths"
+      ],
+      "widget": "paper-detail",
+      "template": "paper-detail"
+    },
+    {
+      "id": "ai-p055",
+      "path": "papers/ai-p055/",
+      "title_ja": "統計家のための変分推論",
+      "parent_id": "paper-explorer",
+      "content_path": null,
+      "data_sets": [
+        "papers",
+        "paper_audit",
+        "evidence",
+        "claims",
+        "paper_relations",
+        "timeline",
+        "researchers",
+        "reading_paths"
+      ],
+      "widget": "paper-detail",
+      "template": "paper-detail"
+    },
+    {
+      "id": "ai-p056",
+      "path": "papers/ai-p056/",
+      "title_ja": "実験が与える情報量の尺度",
+      "parent_id": "paper-explorer",
+      "content_path": null,
+      "data_sets": [
+        "papers",
+        "paper_audit",
+        "evidence",
+        "claims",
+        "paper_relations",
+        "timeline",
+        "researchers",
+        "reading_paths"
+      ],
+      "widget": "paper-detail",
+      "template": "paper-detail"
+    },
+    {
+      "id": "ai-p057",
+      "path": "papers/ai-p057/",
+      "title_ja": "ベイズモデル縮約と群DCMの経験ベイズ",
+      "parent_id": "paper-explorer",
+      "content_path": null,
+      "data_sets": [
+        "papers",
+        "paper_audit",
+        "evidence",
+        "claims",
+        "paper_relations",
+        "timeline",
+        "researchers",
+        "reading_paths"
+      ],
+      "widget": "paper-detail",
+      "template": "paper-detail"
+    },
+    {
+      "id": "ai-p058",
+      "path": "papers/ai-p058/",
+      "title_ja": "確率推論としての強化学習と制御",
+      "parent_id": "paper-explorer",
+      "content_path": null,
+      "data_sets": [
+        "papers",
+        "paper_audit",
+        "evidence",
+        "claims",
+        "paper_relations",
+        "timeline",
+        "researchers",
+        "reading_paths"
+      ],
+      "widget": "paper-detail",
+      "template": "paper-detail"
+    },
+    {
+      "id": "ai-p059",
+      "path": "papers/ai-p059/",
+      "title_ja": "動画の特徴予測による視覚表現学習の再検討",
+      "parent_id": "paper-explorer",
+      "content_path": null,
+      "data_sets": [
+        "papers",
+        "paper_audit",
+        "evidence",
+        "claims",
+        "paper_relations",
+        "timeline",
+        "researchers",
+        "reading_paths"
+      ],
+      "widget": "paper-detail",
+      "template": "paper-detail"
+    },
+    {
+      "id": "ai-p060",
+      "path": "papers/ai-p060/",
+      "title_ja": "V-JEPA 2の動画理解・予測・計画",
+      "parent_id": "paper-explorer",
+      "content_path": null,
+      "data_sets": [
+        "papers",
+        "paper_audit",
+        "evidence",
+        "claims",
+        "paper_relations",
+        "timeline",
+        "researchers",
+        "reading_paths"
+      ],
+      "widget": "paper-detail",
+      "template": "paper-detail"
+    },
+    {
+      "id": "ai-p061",
+      "path": "papers/ai-p061/",
+      "title_ja": "強化学習転移のサクセサ特徴",
+      "parent_id": "paper-explorer",
+      "content_path": null,
+      "data_sets": [
+        "papers",
+        "paper_audit",
+        "evidence",
+        "claims",
+        "paper_relations",
+        "timeline",
+        "researchers",
+        "reading_paths"
+      ],
+      "widget": "paper-detail",
+      "template": "paper-detail"
+    },
+    {
+      "id": "ai-p062",
+      "path": "papers/ai-p062/",
+      "title_ja": "Q学習",
+      "parent_id": "paper-explorer",
+      "content_path": null,
+      "data_sets": [
+        "papers",
+        "paper_audit",
+        "evidence",
+        "claims",
+        "paper_relations",
+        "timeline",
+        "researchers",
+        "reading_paths"
+      ],
+      "widget": "paper-detail",
+      "template": "paper-detail"
+    },
+    {
+      "id": "ai-p063",
+      "path": "papers/ai-p063/",
+      "title_ja": "部分観測確率領域における計画と行動",
+      "parent_id": "paper-explorer",
+      "content_path": null,
+      "data_sets": [
+        "papers",
+        "paper_audit",
+        "evidence",
+        "claims",
+        "paper_relations",
+        "timeline",
+        "researchers",
+        "reading_paths"
+      ],
+      "widget": "paper-detail",
+      "template": "paper-detail"
+    },
+    {
+      "id": "ai-p064",
+      "path": "papers/ai-p064/",
+      "title_ja": "最大エントロピー深層強化学習のSoft Actor-Critic",
+      "parent_id": "paper-explorer",
+      "content_path": null,
+      "data_sets": [
+        "papers",
+        "paper_audit",
+        "evidence",
+        "claims",
+        "paper_relations",
+        "timeline",
+        "researchers",
+        "reading_paths"
+      ],
+      "widget": "paper-detail",
+      "template": "paper-detail"
+    },
+    {
+      "id": "ai-p065",
+      "path": "papers/ai-p065/",
+      "title_ja": "自己教師あり予測による好奇心駆動探索",
+      "parent_id": "paper-explorer",
+      "content_path": null,
+      "data_sets": [
+        "papers",
+        "paper_audit",
+        "evidence",
+        "claims",
+        "paper_relations",
+        "timeline",
+        "researchers",
+        "reading_paths"
+      ],
+      "widget": "paper-detail",
+      "template": "paper-detail"
+    },
+    {
+      "id": "ai-p066",
+      "path": "papers/ai-p066/",
+      "title_ja": "能動学習の文献調査",
+      "parent_id": "paper-explorer",
+      "content_path": null,
+      "data_sets": [
+        "papers",
+        "paper_audit",
+        "evidence",
+        "claims",
+        "paper_relations",
+        "timeline",
+        "researchers",
+        "reading_paths"
+      ],
+      "widget": "paper-detail",
+      "template": "paper-detail"
+    },
+    {
+      "id": "ai-p067",
+      "path": "papers/ai-p067/",
+      "title_ja": "ベイズ強化学習の調査",
+      "parent_id": "paper-explorer",
+      "content_path": null,
+      "data_sets": [
+        "papers",
+        "paper_audit",
+        "evidence",
+        "claims",
+        "paper_relations",
+        "timeline",
+        "researchers",
+        "reading_paths"
+      ],
+      "widget": "paper-detail",
+      "template": "paper-detail"
+    },
+    {
+      "id": "ai-p068",
+      "path": "papers/ai-p068/",
+      "title_ja": "再帰的世界モデルによる方策進化",
+      "parent_id": "paper-explorer",
+      "content_path": null,
+      "data_sets": [
+        "papers",
+        "paper_audit",
+        "evidence",
+        "claims",
+        "paper_relations",
+        "timeline",
+        "researchers",
+        "reading_paths"
+      ],
+      "widget": "paper-detail",
+      "template": "paper-detail"
+    },
+    {
+      "id": "ai-p069",
+      "path": "papers/ai-p069/",
+      "title_ja": "因果表現学習に向けて",
+      "parent_id": "paper-explorer",
+      "content_path": null,
+      "data_sets": [
+        "papers",
+        "paper_audit",
+        "evidence",
+        "claims",
+        "paper_relations",
+        "timeline",
+        "researchers",
+        "reading_paths"
+      ],
+      "widget": "paper-detail",
+      "template": "paper-detail"
+    },
+    {
+      "id": "ai-p070",
+      "path": "papers/ai-p070/",
+      "title_ja": "連続最適化によるDAG構造学習",
+      "parent_id": "paper-explorer",
+      "content_path": null,
+      "data_sets": [
+        "papers",
+        "paper_audit",
+        "evidence",
+        "claims",
+        "paper_relations",
+        "timeline",
+        "researchers",
+        "reading_paths"
+      ],
+      "widget": "paper-detail",
+      "template": "paper-detail"
+    },
+    {
+      "id": "ai-p071",
+      "path": "papers/ai-p071/",
+      "title_ja": "身体化AI研究のプラットフォームHabitat",
+      "parent_id": "paper-explorer",
+      "content_path": null,
+      "data_sets": [
+        "papers",
+        "paper_audit",
+        "evidence",
+        "claims",
+        "paper_relations",
+        "timeline",
+        "researchers",
+        "reading_paths"
+      ],
+      "widget": "paper-detail",
+      "template": "paper-detail"
+    },
+    {
+      "id": "ai-p072",
+      "path": "papers/ai-p072/",
+      "title_ja": "離散能動推論のPythonライブラリpymdp",
+      "parent_id": "paper-explorer",
+      "content_path": null,
+      "data_sets": [
+        "papers",
+        "paper_audit",
+        "evidence",
+        "claims",
+        "paper_relations",
+        "timeline",
+        "researchers",
+        "reading_paths"
+      ],
+      "widget": "paper-detail",
+      "template": "paper-detail"
+    },
+    {
+      "id": "ai-p073",
+      "path": "papers/ai-p073/",
+      "title_ja": "定常過程のベイズ力学",
+      "parent_id": "paper-explorer",
+      "content_path": null,
+      "data_sets": [
+        "papers",
+        "paper_audit",
+        "evidence",
+        "claims",
+        "paper_relations",
+        "timeline",
+        "researchers",
+        "reading_paths"
+      ],
+      "widget": "paper-detail",
+      "template": "paper-detail"
+    },
+    {
+      "id": "ai-p074",
+      "path": "papers/ai-p074/",
+      "title_ja": "確率的ダイナミクスモデルによる少数試行での強化学習",
+      "parent_id": "paper-explorer",
+      "content_path": null,
+      "data_sets": [
+        "papers",
+        "paper_audit",
+        "evidence",
+        "claims",
+        "paper_relations",
+        "timeline",
+        "researchers",
+        "reading_paths"
+      ],
+      "widget": "paper-detail",
+      "template": "paper-detail"
+    },
+    {
+      "id": "ai-p075",
+      "path": "papers/ai-p075/",
+      "title_ja": "大規模POMDPのモンテカルロ計画",
+      "parent_id": "paper-explorer",
+      "content_path": null,
+      "data_sets": [
+        "papers",
+        "paper_audit",
+        "evidence",
+        "claims",
+        "paper_relations",
+        "timeline",
+        "researchers",
+        "reading_paths"
+      ],
+      "widget": "paper-detail",
+      "template": "paper-detail"
+    },
+    {
+      "id": "ai-p076",
+      "path": "papers/ai-p076/",
+      "title_ja": "中脳と方策の確かさ",
+      "parent_id": "paper-explorer",
+      "content_path": null,
+      "data_sets": [
+        "papers",
+        "paper_audit",
+        "evidence",
+        "claims",
+        "paper_relations",
+        "timeline",
+        "researchers",
+        "reading_paths"
+      ],
+      "widget": "paper-detail",
+      "template": "paper-detail"
+    },
+    {
+      "id": "ai-p077",
+      "path": "papers/ai-p077/",
+      "title_ja": "線条体ドーパミンと行動選択のばらつき",
+      "parent_id": "paper-explorer",
+      "content_path": null,
+      "data_sets": [
+        "papers",
+        "paper_audit",
+        "evidence",
+        "claims",
+        "paper_relations",
+        "timeline",
+        "researchers",
+        "reading_paths"
+      ],
+      "widget": "paper-detail",
+      "template": "paper-detail"
+    },
+    {
+      "id": "ai-p078",
+      "path": "papers/ai-p078/",
+      "title_ja": "二段階課題での能動推論",
+      "parent_id": "paper-explorer",
+      "content_path": null,
+      "data_sets": [
+        "papers",
+        "paper_audit",
+        "evidence",
+        "claims",
+        "paper_relations",
+        "timeline",
+        "researchers",
+        "reading_paths"
+      ],
+      "widget": "paper-detail",
+      "template": "paper-detail"
+    },
+    {
+      "id": "ai-p079",
+      "path": "papers/ai-p079/",
+      "title_ja": "視覚と固有感覚の葛藤",
+      "parent_id": "paper-explorer",
+      "content_path": null,
+      "data_sets": [
+        "papers",
+        "paper_audit",
+        "evidence",
+        "claims",
+        "paper_relations",
+        "timeline",
+        "researchers",
+        "reading_paths"
+      ],
+      "widget": "paper-detail",
+      "template": "paper-detail"
+    },
+    {
+      "id": "ai-p080",
+      "path": "papers/ai-p080/",
+      "title_ja": "環境の変化と予測的な眼球運動",
+      "parent_id": "paper-explorer",
+      "content_path": null,
+      "data_sets": [
+        "papers",
+        "paper_audit",
+        "evidence",
+        "claims",
+        "paper_relations",
+        "timeline",
+        "researchers",
+        "reading_paths"
+      ],
+      "widget": "paper-detail",
+      "template": "paper-detail"
+    },
+    {
+      "id": "ai-p081",
+      "path": "papers/ai-p081/",
+      "title_ja": "瞳孔反応と予測誤差",
+      "parent_id": "paper-explorer",
+      "content_path": null,
+      "data_sets": [
+        "papers",
+        "paper_audit",
+        "evidence",
+        "claims",
+        "paper_relations",
+        "timeline",
+        "researchers",
+        "reading_paths"
+      ],
+      "widget": "paper-detail",
+      "template": "paper-detail"
+    },
+    {
+      "id": "ai-p082",
+      "path": "papers/ai-p082/",
+      "title_ja": "内受容感覚の計算モデル",
+      "parent_id": "paper-explorer",
+      "content_path": null,
+      "data_sets": [
+        "papers",
+        "paper_audit",
+        "evidence",
+        "claims",
+        "paper_relations",
+        "timeline",
+        "researchers",
+        "reading_paths"
+      ],
+      "widget": "paper-detail",
+      "template": "paper-detail"
+    },
+    {
+      "id": "ai-p083",
+      "path": "papers/ai-p083/",
+      "title_ja": "コリン作動系と誤差の重み",
+      "parent_id": "paper-explorer",
+      "content_path": null,
+      "data_sets": [
+        "papers",
+        "paper_audit",
+        "evidence",
+        "claims",
+        "paper_relations",
+        "timeline",
+        "researchers",
+        "reading_paths"
+      ],
+      "widget": "paper-detail",
+      "template": "paper-detail"
+    },
+    {
+      "id": "ai-p084",
+      "path": "papers/ai-p084/",
+      "title_ja": "コリン作動系と空間注意",
+      "parent_id": "paper-explorer",
+      "content_path": null,
+      "data_sets": [
+        "papers",
+        "paper_audit",
+        "evidence",
+        "claims",
+        "paper_relations",
+        "timeline",
+        "researchers",
+        "reading_paths"
+      ],
+      "widget": "paper-detail",
+      "template": "paper-detail"
+    },
+    {
+      "id": "ai-p085",
+      "path": "papers/ai-p085/",
+      "title_ja": "文脈的不確実性の薬理学",
+      "parent_id": "paper-explorer",
+      "content_path": null,
+      "data_sets": [
+        "papers",
+        "paper_audit",
+        "evidence",
+        "claims",
+        "paper_relations",
+        "timeline",
+        "researchers",
+        "reading_paths"
+      ],
+      "widget": "paper-detail",
+      "template": "paper-detail"
+    },
+    {
+      "id": "ai-p086",
+      "path": "papers/ai-p086/",
+      "title_ja": "カテコールアミンと知覚の精度",
+      "parent_id": "paper-explorer",
+      "content_path": null,
+      "data_sets": [
+        "papers",
+        "paper_audit",
+        "evidence",
+        "claims",
+        "paper_relations",
+        "timeline",
+        "researchers",
+        "reading_paths"
+      ],
+      "widget": "paper-detail",
+      "template": "paper-detail"
+    },
+    {
+      "id": "ai-p087",
+      "path": "papers/ai-p087/",
+      "title_ja": "選択における新奇性と変動性",
+      "parent_id": "paper-explorer",
+      "content_path": null,
+      "data_sets": [
+        "papers",
+        "paper_audit",
+        "evidence",
+        "claims",
+        "paper_relations",
+        "timeline",
+        "researchers",
+        "reading_paths"
+      ],
+      "widget": "paper-detail",
+      "template": "paper-detail"
+    },
+    {
+      "id": "ai-p088",
+      "path": "papers/ai-p088/",
+      "title_ja": "目標と報酬の不確実性",
+      "parent_id": "paper-explorer",
+      "content_path": null,
+      "data_sets": [
+        "papers",
+        "paper_audit",
+        "evidence",
+        "claims",
+        "paper_relations",
+        "timeline",
+        "researchers",
+        "reading_paths"
+      ],
+      "widget": "paper-detail",
+      "template": "paper-detail"
+    },
+    {
+      "id": "ai-p089",
+      "path": "papers/ai-p089/",
+      "title_ja": "精神病早期段階の行動選択モデル",
+      "parent_id": "paper-explorer",
+      "content_path": null,
+      "data_sets": [
+        "papers",
+        "paper_audit",
+        "evidence",
+        "claims",
+        "paper_relations",
+        "timeline",
+        "researchers",
+        "reading_paths"
+      ],
+      "widget": "paper-detail",
+      "template": "paper-detail"
+    },
+    {
+      "id": "ai-p090",
+      "path": "papers/ai-p090/",
+      "title_ja": "海馬の予測地図と報酬一般化",
+      "parent_id": "paper-explorer",
+      "content_path": null,
+      "data_sets": [
+        "papers",
+        "paper_audit",
+        "evidence",
+        "claims",
+        "paper_relations",
+        "timeline",
+        "researchers",
+        "reading_paths"
+      ],
+      "widget": "paper-detail",
+      "template": "paper-detail"
+    },
+    {
+      "id": "ai-p091",
+      "path": "papers/ai-p091/",
+      "title_ja": "未来の系列とサクセサ表象",
+      "parent_id": "paper-explorer",
+      "content_path": null,
+      "data_sets": [
+        "papers",
+        "paper_audit",
+        "evidence",
+        "claims",
+        "paper_relations",
+        "timeline",
+        "researchers",
+        "reading_paths"
+      ],
+      "widget": "paper-detail",
+      "template": "paper-detail"
+    },
+    {
+      "id": "ai-p092",
+      "path": "papers/ai-p092/",
+      "title_ja": "海馬と前頭前野の予測ホライズン",
+      "parent_id": "paper-explorer",
+      "content_path": null,
+      "data_sets": [
+        "papers",
+        "paper_audit",
+        "evidence",
+        "claims",
+        "paper_relations",
+        "timeline",
+        "researchers",
+        "reading_paths"
+      ],
+      "widget": "paper-detail",
+      "template": "paper-detail"
+    },
+    {
+      "id": "ai-p093",
+      "path": "papers/ai-p093/",
+      "title_ja": "海馬の予測表現の学習",
+      "parent_id": "paper-explorer",
+      "content_path": null,
+      "data_sets": [
+        "papers",
+        "paper_audit",
+        "evidence",
+        "claims",
+        "paper_relations",
+        "timeline",
+        "researchers",
+        "reading_paths"
+      ],
+      "widget": "paper-detail",
+      "template": "paper-detail"
+    },
+    {
+      "id": "ai-p094",
+      "path": "papers/ai-p094/",
+      "title_ja": "動的環境での実機逐次学習",
+      "parent_id": "paper-explorer",
+      "content_path": null,
+      "data_sets": [
+        "papers",
+        "paper_audit",
+        "evidence",
+        "claims",
+        "paper_relations",
+        "timeline",
+        "researchers",
+        "reading_paths"
+      ],
+      "widget": "paper-detail",
+      "template": "paper-detail"
+    },
+    {
+      "id": "ai-p095",
+      "path": "papers/ai-p095/",
+      "title_ja": "実機とシミュレーションの目標推論",
+      "parent_id": "paper-explorer",
+      "content_path": null,
+      "data_sets": [
+        "papers",
+        "paper_audit",
+        "evidence",
+        "claims",
+        "paper_relations",
+        "timeline",
+        "researchers",
+        "reading_paths"
+      ],
+      "widget": "paper-detail",
+      "template": "paper-detail"
+    },
+    {
+      "id": "ai-p096",
+      "path": "papers/ai-p096/",
+      "title_ja": "iCubにおける能動推論",
+      "parent_id": "paper-explorer",
+      "content_path": null,
+      "data_sets": [
+        "papers",
+        "paper_audit",
+        "evidence",
+        "claims",
+        "paper_relations",
+        "timeline",
+        "researchers",
+        "reading_paths"
+      ],
+      "widget": "paper-detail",
+      "template": "paper-detail"
+    },
+    {
+      "id": "ai-p097",
+      "path": "papers/ai-p097/",
+      "title_ja": "アームの能動視覚シミュレーション",
+      "parent_id": "paper-explorer",
+      "content_path": null,
+      "data_sets": [
+        "papers",
+        "paper_audit",
+        "evidence",
+        "claims",
+        "paper_relations",
+        "timeline",
+        "researchers",
+        "reading_paths"
+      ],
+      "widget": "paper-detail",
+      "template": "paper-detail"
+    },
+    {
+      "id": "ai-p098",
+      "path": "papers/ai-p098/",
+      "title_ja": "対照的な深層能動推論による実機制御",
+      "parent_id": "paper-explorer",
+      "content_path": null,
+      "data_sets": [
+        "papers",
+        "paper_audit",
+        "evidence",
+        "claims",
+        "paper_relations",
+        "timeline",
+        "researchers",
+        "reading_paths"
+      ],
+      "widget": "paper-detail",
+      "template": "paper-detail"
+    },
+    {
+      "id": "ai-p099",
+      "path": "papers/ai-p099/",
+      "title_ja": "未知環境のオンライン地図構築・計画",
+      "parent_id": "paper-explorer",
+      "content_path": null,
+      "data_sets": [
+        "papers",
+        "paper_audit",
+        "evidence",
+        "claims",
+        "paper_relations",
+        "timeline",
+        "researchers",
+        "reading_paths"
+      ],
+      "widget": "paper-detail",
+      "template": "paper-detail"
+    },
+    {
+      "id": "ai-p100",
+      "path": "papers/ai-p100/",
+      "title_ja": "連続時空間の潜在変数推論",
+      "parent_id": "paper-explorer",
+      "content_path": null,
+      "data_sets": [
+        "papers",
+        "paper_audit",
+        "evidence",
+        "claims",
+        "paper_relations",
+        "timeline",
+        "researchers",
+        "reading_paths"
+      ],
+      "widget": "paper-detail",
+      "template": "paper-detail"
+    },
+    {
+      "id": "ai-p101",
+      "path": "papers/ai-p101/",
+      "title_ja": "VRでの共同認知",
+      "parent_id": "paper-explorer",
+      "content_path": null,
+      "data_sets": [
+        "papers",
+        "paper_audit",
+        "evidence",
+        "claims",
+        "paper_relations",
+        "timeline",
+        "researchers",
+        "reading_paths"
+      ],
+      "widget": "paper-detail",
+      "template": "paper-detail"
+    },
+    {
+      "id": "ai-p103",
+      "path": "papers/ai-p103/",
+      "title_ja": "AIエージェントの文脈獲得",
+      "parent_id": "paper-explorer",
+      "content_path": null,
+      "data_sets": [
+        "papers",
+        "paper_audit",
+        "evidence",
+        "claims",
+        "paper_relations",
+        "timeline",
+        "researchers",
+        "reading_paths"
+      ],
+      "widget": "paper-detail",
+      "template": "paper-detail"
+    },
+    {
+      "id": "ai-p104",
+      "path": "papers/ai-p104/",
+      "title_ja": "脅威の予測誤差とノルアドレナリン",
+      "parent_id": "paper-explorer",
+      "content_path": null,
+      "data_sets": [
+        "papers",
+        "paper_audit",
+        "evidence",
+        "claims",
+        "paper_relations",
+        "timeline",
+        "researchers",
+        "reading_paths"
+      ],
+      "widget": "paper-detail",
+      "template": "paper-detail"
+    },
+    {
+      "id": "ai-p105",
+      "path": "papers/ai-p105/",
+      "title_ja": "聴覚皮質の予測誤差とアセチルコリン",
+      "parent_id": "paper-explorer",
+      "content_path": null,
+      "data_sets": [
+        "papers",
+        "paper_audit",
+        "evidence",
+        "claims",
+        "paper_relations",
+        "timeline",
+        "researchers",
+        "reading_paths"
+      ],
+      "widget": "paper-detail",
+      "template": "paper-detail"
+    },
+    {
+      "id": "ai-p106",
+      "path": "papers/ai-p106/",
+      "title_ja": "模擬PR2アームでの能動推論",
+      "parent_id": "paper-explorer",
+      "content_path": null,
+      "data_sets": [
+        "papers",
+        "paper_audit",
+        "evidence",
+        "claims",
+        "paper_relations",
+        "timeline",
+        "researchers",
+        "reading_paths"
+      ],
+      "widget": "paper-detail",
+      "template": "paper-detail"
+    },
+    {
+      "id": "ai-e001",
+      "path": "evidence/ai-e001/",
+      "title_ja": "方策の確かさと中脳活動は対応するか",
+      "parent_id": "evidence-explorer",
+      "content_path": null,
+      "data_sets": [
+        "evidence",
+        "papers",
+        "claims",
+        "claim_evidence_relations"
+      ],
+      "widget": "evidence-detail",
+      "template": "evidence-detail"
+    },
+    {
+      "id": "ai-e002",
+      "path": "evidence/ai-e002/",
+      "title_ja": "線条体のドーパミン指標は選択のばらつきと関連するか",
+      "parent_id": "evidence-explorer",
+      "content_path": null,
+      "data_sets": [
+        "evidence",
+        "papers",
+        "claims",
+        "claim_evidence_relations"
+      ],
+      "widget": "evidence-detail",
+      "template": "evidence-detail"
+    },
+    {
+      "id": "ai-e003",
+      "path": "evidence/ai-e003/",
+      "title_ja": "二段階課題は二つのモデルを識別できるか",
+      "parent_id": "evidence-explorer",
+      "content_path": null,
+      "data_sets": [
+        "evidence",
+        "papers",
+        "claims",
+        "claim_evidence_relations"
+      ],
+      "widget": "evidence-detail",
+      "template": "evidence-detail"
+    },
+    {
+      "id": "ai-e004",
+      "path": "evidence/ai-e004/",
+      "title_ja": "視覚と固有感覚が食い違うと推定はどう変わるか",
+      "parent_id": "evidence-explorer",
+      "content_path": null,
+      "data_sets": [
+        "evidence",
+        "papers",
+        "claims",
+        "claim_evidence_relations"
+      ],
+      "widget": "evidence-detail",
+      "template": "evidence-detail"
+    },
+    {
+      "id": "ai-e005",
+      "path": "evidence/ai-e005/",
+      "title_ja": "環境の変化に眼球運動は適応するか",
+      "parent_id": "evidence-explorer",
+      "content_path": null,
+      "data_sets": [
+        "evidence",
+        "papers",
+        "claims",
+        "claim_evidence_relations"
+      ],
+      "widget": "evidence-detail",
+      "template": "evidence-detail"
+    },
+    {
+      "id": "ai-e006",
+      "path": "evidence/ai-e006/",
+      "title_ja": "瞳孔反応は計算上の誤差や学習率と関連するか",
+      "parent_id": "evidence-explorer",
+      "content_path": null,
+      "data_sets": [
+        "evidence",
+        "papers",
+        "claims",
+        "claim_evidence_relations"
+      ],
+      "widget": "evidence-detail",
+      "template": "evidence-detail"
+    },
+    {
+      "id": "ai-e007",
+      "path": "evidence/ai-e007/",
+      "title_ja": "内受容のモデル変数は脳波と関連するか",
+      "parent_id": "evidence-explorer",
+      "content_path": null,
+      "data_sets": [
+        "evidence",
+        "papers",
+        "claims",
+        "claim_evidence_relations"
+      ],
+      "widget": "evidence-detail",
+      "template": "evidence-detail"
+    },
+    {
+      "id": "ai-e008",
+      "path": "evidence/ai-e008/",
+      "title_ja": "コリン作動系を変えると誤差信号に変化が生じるか",
+      "parent_id": "evidence-explorer",
+      "content_path": null,
+      "data_sets": [
+        "evidence",
+        "papers",
+        "claims",
+        "claim_evidence_relations"
+      ],
+      "widget": "evidence-detail",
+      "template": "evidence-detail"
+    },
+    {
+      "id": "ai-e009",
+      "path": "evidence/ai-e009/",
+      "title_ja": "薬理操作は空間注意下の学習に影響するか",
+      "parent_id": "evidence-explorer",
+      "content_path": null,
+      "data_sets": [
+        "evidence",
+        "papers",
+        "claims",
+        "claim_evidence_relations"
+      ],
+      "widget": "evidence-detail",
+      "template": "evidence-detail"
+    },
+    {
+      "id": "ai-e010",
+      "path": "evidence/ai-e010/",
+      "title_ja": "文脈変化への適応は薬理条件により異なるか",
+      "parent_id": "evidence-explorer",
+      "content_path": null,
+      "data_sets": [
+        "evidence",
+        "papers",
+        "claims",
+        "claim_evidence_relations"
+      ],
+      "widget": "evidence-detail",
+      "template": "evidence-detail"
+    },
+    {
+      "id": "ai-e011",
+      "path": "evidence/ai-e011/",
+      "title_ja": "カテコールアミン操作は感覚表現に影響するか",
+      "parent_id": "evidence-explorer",
+      "content_path": null,
+      "data_sets": [
+        "evidence",
+        "papers",
+        "claims",
+        "claim_evidence_relations"
+      ],
+      "widget": "evidence-detail",
+      "template": "evidence-detail"
+    },
+    {
+      "id": "ai-e012",
+      "path": "evidence/ai-e012/",
+      "title_ja": "探索の新奇性と変動性は行動・脳波に現れるか",
+      "parent_id": "evidence-explorer",
+      "content_path": null,
+      "data_sets": [
+        "evidence",
+        "papers",
+        "claims",
+        "claim_evidence_relations"
+      ],
+      "widget": "evidence-detail",
+      "template": "evidence-detail"
+    },
+    {
+      "id": "ai-e013",
+      "path": "evidence/ai-e013/",
+      "title_ja": "目標の具体性と報酬の不確実性は異なる脳信号に対応するか",
+      "parent_id": "evidence-explorer",
+      "content_path": null,
+      "data_sets": [
+        "evidence",
+        "papers",
+        "claims",
+        "claim_evidence_relations"
+      ],
+      "widget": "evidence-detail",
+      "template": "evidence-detail"
+    },
+    {
+      "id": "ai-e014",
+      "path": "evidence/ai-e014/",
+      "title_ja": "精神病早期と対照の行動モデルに群差があるか",
+      "parent_id": "evidence-explorer",
+      "content_path": null,
+      "data_sets": [
+        "evidence",
+        "papers",
+        "claims",
+        "claim_evidence_relations"
+      ],
+      "widget": "evidence-detail",
+      "template": "evidence-detail"
+    },
+    {
+      "id": "ai-e015",
+      "path": "evidence/ai-e015/",
+      "title_ja": "空間と予測の表現は報酬一般化を説明するか",
+      "parent_id": "evidence-explorer",
+      "content_path": null,
+      "data_sets": [
+        "evidence",
+        "papers",
+        "claims",
+        "claim_evidence_relations"
+      ],
+      "widget": "evidence-detail",
+      "template": "evidence-detail"
+    },
+    {
+      "id": "ai-e016",
+      "path": "evidence/ai-e016/",
+      "title_ja": "学習系列の将来項目は脳の表現に現れるか",
+      "parent_id": "evidence-explorer",
+      "content_path": null,
+      "data_sets": [
+        "evidence",
+        "papers",
+        "claims",
+        "claim_evidence_relations"
+      ],
+      "widget": "evidence-detail",
+      "template": "evidence-detail"
+    },
+    {
+      "id": "ai-e017",
+      "path": "evidence/ai-e017/",
+      "title_ja": "脳領域により予測の時間・距離範囲は異なるか",
+      "parent_id": "evidence-explorer",
+      "content_path": null,
+      "data_sets": [
+        "evidence",
+        "papers",
+        "claims",
+        "claim_evidence_relations"
+      ],
+      "widget": "evidence-detail",
+      "template": "evidence-detail"
+    },
+    {
+      "id": "ai-e018",
+      "path": "evidence/ai-e018/",
+      "title_ja": "学習の進展で海馬の表現はどう変わるか",
+      "parent_id": "evidence-explorer",
+      "content_path": null,
+      "data_sets": [
+        "evidence",
+        "papers",
+        "claims",
+        "claim_evidence_relations"
+      ],
+      "widget": "evidence-detail",
+      "template": "evidence-detail"
+    },
+    {
+      "id": "ai-e019",
+      "path": "evidence/ai-e019/",
+      "title_ja": "関係構造を別の環境へ転用できるか",
+      "parent_id": "evidence-explorer",
+      "content_path": null,
+      "data_sets": [
+        "evidence",
+        "papers",
+        "claims",
+        "claim_evidence_relations"
+      ],
+      "widget": "evidence-detail",
+      "template": "evidence-detail"
+    },
+    {
+      "id": "ai-e020",
+      "path": "evidence/ai-e020/",
+      "title_ja": "海馬と前頭前野の役割を階層生成モデルで説明できるか",
+      "parent_id": "evidence-explorer",
+      "content_path": null,
+      "data_sets": [
+        "evidence",
+        "papers",
+        "claims",
+        "claim_evidence_relations"
+      ],
+      "widget": "evidence-detail",
+      "template": "evidence-detail"
+    },
+    {
+      "id": "ai-e021",
+      "path": "evidence/ai-e021/",
+      "title_ja": "実機が動的環境で目標指向動作を追加学習できるか",
+      "parent_id": "evidence-explorer",
+      "content_path": null,
+      "data_sets": [
+        "evidence",
+        "papers",
+        "claims",
+        "claim_evidence_relations"
+      ],
+      "widget": "evidence-detail",
+      "template": "evidence-detail"
+    },
+    {
+      "id": "ai-e022",
+      "path": "evidence/ai-e022/",
+      "title_ja": "動作の計画と目標の推定を実機で行えるか",
+      "parent_id": "evidence-explorer",
+      "content_path": null,
+      "data_sets": [
+        "evidence",
+        "papers",
+        "claims",
+        "claim_evidence_relations"
+      ],
+      "widget": "evidence-detail",
+      "template": "evidence-detail"
+    },
+    {
+      "id": "ai-e023",
+      "path": "evidence/ai-e023/",
+      "title_ja": "視覚・固有感覚の変動下で実機を制御できるか",
+      "parent_id": "evidence-explorer",
+      "content_path": null,
+      "data_sets": [
+        "evidence",
+        "papers",
+        "claims",
+        "claim_evidence_relations"
+      ],
+      "widget": "evidence-detail",
+      "template": "evidence-detail"
+    },
+    {
+      "id": "ai-e024",
+      "path": "evidence/ai-e024/",
+      "title_ja": "能動視覚はアームのシミュレーションで現れるか",
+      "parent_id": "evidence-explorer",
+      "content_path": null,
+      "data_sets": [
+        "evidence",
+        "papers",
+        "claims",
+        "claim_evidence_relations"
+      ],
+      "widget": "evidence-detail",
+      "template": "evidence-detail"
+    },
+    {
+      "id": "ai-e025",
+      "path": "evidence/ai-e025/",
+      "title_ja": "デモを取り入れた深層モデルは実機で動くか",
+      "parent_id": "evidence-explorer",
+      "content_path": null,
+      "data_sets": [
+        "evidence",
+        "papers",
+        "claims",
+        "claim_evidence_relations"
+      ],
+      "widget": "evidence-detail",
+      "template": "evidence-detail"
+    },
+    {
+      "id": "ai-e026",
+      "path": "evidence/ai-e026/",
+      "title_ja": "時間階層型世界モデルで実機の操作を計画できるか",
+      "parent_id": "evidence-explorer",
+      "content_path": null,
+      "data_sets": [
+        "evidence",
+        "papers",
+        "claims",
+        "claim_evidence_relations"
+      ],
+      "widget": "evidence-detail",
+      "template": "evidence-detail"
+    },
+    {
+      "id": "ai-e027",
+      "path": "evidence/ai-e027/",
+      "title_ja": "未知環境で地図構築と移動をオンラインで統合できるか",
+      "parent_id": "evidence-explorer",
+      "content_path": null,
+      "data_sets": [
+        "evidence",
+        "papers",
+        "claims",
+        "claim_evidence_relations"
+      ],
+      "widget": "evidence-detail",
+      "template": "evidence-detail"
+    },
+    {
+      "id": "ai-e028",
+      "path": "evidence/ai-e028/",
+      "title_ja": "連続潜在モデルで目標へ再計画できるか",
+      "parent_id": "evidence-explorer",
+      "content_path": null,
+      "data_sets": [
+        "evidence",
+        "papers",
+        "claims",
+        "claim_evidence_relations"
+      ],
+      "widget": "evidence-detail",
+      "template": "evidence-detail"
+    },
+    {
+      "id": "ai-e029",
+      "path": "evidence/ai-e029/",
+      "title_ja": "相手の行動を使うモデルはVR共同課題を説明できるか",
+      "parent_id": "evidence-explorer",
+      "content_path": null,
+      "data_sets": [
+        "evidence",
+        "papers",
+        "claims",
+        "claim_evidence_relations"
+      ],
+      "widget": "evidence-detail",
+      "template": "evidence-detail"
+    },
+    {
+      "id": "ai-e030",
+      "path": "evidence/ai-e030/",
+      "title_ja": "候補規則を識別する観測を能動的に選べるか",
+      "parent_id": "evidence-explorer",
+      "content_path": null,
+      "data_sets": [
+        "evidence",
+        "papers",
+        "claims",
+        "claim_evidence_relations"
+      ],
+      "widget": "evidence-detail",
+      "template": "evidence-detail"
+    },
+    {
+      "id": "ai-e031",
+      "path": "evidence/ai-e031/",
+      "title_ja": "500回の抽出において指定一組と全種被覆の確率はどう違うか",
+      "parent_id": "evidence-explorer",
+      "content_path": null,
+      "data_sets": [
+        "evidence",
+        "papers",
+        "claims",
+        "claim_evidence_relations"
+      ],
+      "widget": "evidence-detail",
+      "template": "evidence-detail"
+    },
+    {
+      "id": "ai-e032",
+      "path": "evidence/ai-e032/",
+      "title_ja": "固定版コードの81候補は何種類の応答を作るか",
+      "parent_id": "evidence-explorer",
+      "content_path": null,
+      "data_sets": [
+        "evidence",
+        "papers",
+        "claims",
+        "claim_evidence_relations"
+      ],
+      "widget": "evidence-detail",
+      "template": "evidence-detail"
+    },
+    {
+      "id": "ai-e033",
+      "path": "evidence/ai-e033/",
+      "title_ja": "論文図注と固定版コードの試行条件は一致するか",
+      "parent_id": "evidence-explorer",
+      "content_path": null,
+      "data_sets": [
+        "evidence",
+        "papers",
+        "claims",
+        "claim_evidence_relations"
+      ],
+      "widget": "evidence-detail",
+      "template": "evidence-detail"
+    },
+    {
+      "id": "ai-e034",
+      "path": "evidence/ai-e034/",
+      "title_ja": "動画で学習したモデルは実機計画に使えるか",
+      "parent_id": "evidence-explorer",
+      "content_path": null,
+      "data_sets": [
+        "evidence",
+        "papers",
+        "claims",
+        "claim_evidence_relations"
+      ],
+      "widget": "evidence-detail",
+      "template": "evidence-detail"
+    },
+    {
+      "id": "ai-e035",
+      "path": "evidence/ai-e035/",
+      "title_ja": "質問や検索の選択を情報利得として評価できるか",
+      "parent_id": "evidence-explorer",
+      "content_path": null,
+      "data_sets": [
+        "evidence",
+        "papers",
+        "claims",
+        "claim_evidence_relations"
+      ],
+      "widget": "evidence-detail",
+      "template": "evidence-detail"
+    },
+    {
+      "id": "ai-e036",
+      "path": "evidence/ai-e036/",
+      "title_ja": "視覚・固有感覚に観測ノイズが入ると到達はどう変わるか",
+      "parent_id": "evidence-explorer",
+      "content_path": null,
+      "data_sets": [
+        "evidence",
+        "papers",
+        "claims",
+        "claim_evidence_relations"
+      ],
+      "widget": "evidence-detail",
+      "template": "evidence-detail"
+    },
+    {
+      "id": "ai-e037",
+      "path": "evidence/ai-e037/",
+      "title_ja": "脅威学習で前頭部のノルアドレナリンは何を表すか",
+      "parent_id": "evidence-explorer",
+      "content_path": null,
+      "data_sets": [
+        "evidence",
+        "papers",
+        "claims",
+        "claim_evidence_relations"
+      ],
+      "widget": "evidence-detail",
+      "template": "evidence-detail"
+    },
+    {
+      "id": "ai-e038",
+      "path": "evidence/ai-e038/",
+      "title_ja": "コリン作動系の操作は聴覚皮質の逸脱応答に影響するか",
+      "parent_id": "evidence-explorer",
+      "content_path": null,
+      "data_sets": [
+        "evidence",
+        "papers",
+        "claims",
+        "claim_evidence_relations"
+      ],
+      "widget": "evidence-detail",
+      "template": "evidence-detail"
+    },
+    {
+      "id": "ai-c001",
+      "path": "evidence/claims/ai-c001/",
+      "title_ja": "Active Inferenceは知覚と行動を同一生成モデルで扱える",
+      "parent_id": "claim-explorer",
+      "content_path": null,
+      "data_sets": [
+        "claims",
+        "papers",
+        "evidence",
+        "claim_evidence_relations"
+      ],
+      "widget": "claim-detail",
+      "template": "claim-detail"
+    },
+    {
+      "id": "ai-c002",
+      "path": "evidence/claims/ai-c002/",
+      "title_ja": "情報獲得が方策選択の目的になり得る",
+      "parent_id": "claim-explorer",
+      "content_path": null,
+      "data_sets": [
+        "claims",
+        "papers",
+        "evidence",
+        "claim_evidence_relations"
+      ],
+      "widget": "claim-detail",
+      "template": "claim-detail"
+    },
+    {
+      "id": "ai-c003",
+      "path": "evidence/claims/ai-c003/",
+      "title_ja": "VFEはnegative log evidenceの上界",
+      "parent_id": "claim-explorer",
+      "content_path": null,
+      "data_sets": [
+        "claims",
+        "papers",
+        "evidence",
+        "claim_evidence_relations"
+      ],
+      "widget": "claim-detail",
+      "template": "claim-detail"
+    },
+    {
+      "id": "ai-c004",
+      "path": "evidence/claims/ai-c004/",
+      "title_ja": "EFEを観測後VFEの未来平均と一般に同一視できる。",
+      "parent_id": "claim-explorer",
+      "content_path": null,
+      "data_sets": [
+        "claims",
+        "papers",
+        "evidence",
+        "claim_evidence_relations"
+      ],
+      "widget": "claim-detail",
+      "template": "claim-detail"
+    },
+    {
+      "id": "ai-c005",
+      "path": "evidence/claims/ai-c005/",
+      "title_ja": "FEPはすべての生命系に一般的に成立する",
+      "parent_id": "claim-explorer",
+      "content_path": null,
+      "data_sets": [
+        "claims",
+        "papers",
+        "evidence",
+        "claim_evidence_relations"
+      ],
+      "widget": "claim-detail",
+      "template": "claim-detail"
+    },
+    {
+      "id": "ai-c006",
+      "path": "evidence/claims/ai-c006/",
+      "title_ja": "Markov blanketは生物個体の物理境界を自動的に定める",
+      "parent_id": "claim-explorer",
+      "content_path": null,
+      "data_sets": [
+        "claims",
+        "papers",
+        "evidence",
+        "claim_evidence_relations"
+      ],
+      "widget": "claim-detail",
+      "template": "claim-detail"
+    },
+    {
+      "id": "ai-c007",
+      "path": "evidence/claims/ai-c007/",
+      "title_ja": "Active InferenceはRLを完全に置き換える",
+      "parent_id": "claim-explorer",
+      "content_path": null,
+      "data_sets": [
+        "claims",
+        "papers",
+        "evidence",
+        "claim_evidence_relations"
+      ],
+      "widget": "claim-detail",
+      "template": "claim-detail"
+    },
+    {
+      "id": "ai-c008",
+      "path": "evidence/claims/ai-c008/",
+      "title_ja": "Active InferenceはRLと一定条件で同等解を持つ",
+      "parent_id": "claim-explorer",
+      "content_path": null,
+      "data_sets": [
+        "claims",
+        "papers",
+        "evidence",
+        "claim_evidence_relations"
+      ],
+      "widget": "claim-detail",
+      "template": "claim-detail"
+    },
+    {
+      "id": "ai-c009",
+      "path": "evidence/claims/ai-c009/",
+      "title_ja": "epistemic valueにより探索を自然に表現できる",
+      "parent_id": "claim-explorer",
+      "content_path": null,
+      "data_sets": [
+        "claims",
+        "papers",
+        "evidence",
+        "claim_evidence_relations"
+      ],
+      "widget": "claim-detail",
+      "template": "claim-detail"
+    },
+    {
+      "id": "ai-c010",
+      "path": "evidence/claims/ai-c010/",
+      "title_ja": "Active Inferenceが既存RLより常にsample-efficient",
+      "parent_id": "claim-explorer",
+      "content_path": null,
+      "data_sets": [
+        "claims",
+        "papers",
+        "evidence",
+        "claim_evidence_relations"
+      ],
+      "widget": "claim-detail",
+      "template": "claim-detail"
+    },
+    {
+      "id": "ai-c011",
+      "path": "evidence/claims/ai-c011/",
+      "title_ja": "predictive codingはActive Inferenceと同義",
+      "parent_id": "claim-explorer",
+      "content_path": null,
+      "data_sets": [
+        "claims",
+        "papers",
+        "evidence",
+        "claim_evidence_relations"
+      ],
+      "widget": "claim-detail",
+      "template": "claim-detail"
+    },
+    {
+      "id": "ai-c012",
+      "path": "evidence/claims/ai-c012/",
+      "title_ja": "Bayesian brainはActive Inferenceを含意する",
+      "parent_id": "claim-explorer",
+      "content_path": null,
+      "data_sets": [
+        "claims",
+        "papers",
+        "evidence",
+        "claim_evidence_relations"
+      ],
+      "widget": "claim-detail",
+      "template": "claim-detail"
+    },
+    {
+      "id": "ai-c013",
+      "path": "evidence/claims/ai-c013/",
+      "title_ja": "状態・パラメータ・構造は異なる未知量として扱える",
+      "parent_id": "claim-explorer",
+      "content_path": null,
+      "data_sets": [
+        "claims",
+        "papers",
+        "evidence",
+        "claim_evidence_relations"
+      ],
+      "widget": "claim-detail",
+      "template": "claim-detail"
+    },
+    {
+      "id": "ai-c014",
+      "path": "evidence/claims/ai-c014/",
+      "title_ja": "尤度を共有する縮約モデルの証拠は、支持条件の下でフルモデル事後から評価できる。",
+      "parent_id": "claim-explorer",
+      "content_path": null,
+      "data_sets": [
+        "claims",
+        "papers",
+        "evidence",
+        "claim_evidence_relations"
+      ],
+      "widget": "claim-detail",
+      "template": "claim-detail"
+    },
+    {
+      "id": "ai-c015",
+      "path": "evidence/claims/ai-c015/",
+      "title_ja": "Active reasoningは未知規則発見に利用できる",
+      "parent_id": "claim-explorer",
+      "content_path": null,
+      "data_sets": [
+        "claims",
+        "papers",
+        "evidence",
+        "claim_evidence_relations"
+      ],
+      "widget": "claim-detail",
+      "template": "claim-detail"
+    },
+    {
+      "id": "ai-c016",
+      "path": "evidence/claims/ai-c016/",
+      "title_ja": "AI-P040はARC-AGI-3のベンチマークを解いた。",
+      "parent_id": "claim-explorer",
+      "content_path": null,
+      "data_sets": [
+        "claims",
+        "papers",
+        "evidence",
+        "claim_evidence_relations"
+      ],
+      "widget": "claim-detail",
+      "template": "claim-detail"
+    },
+    {
+      "id": "ai-c017",
+      "path": "evidence/claims/ai-c017/",
+      "title_ja": "Active Inferenceは実ロボットで動作している",
+      "parent_id": "claim-explorer",
+      "content_path": null,
+      "data_sets": [
+        "claims",
+        "papers",
+        "evidence",
+        "claim_evidence_relations"
+      ],
+      "widget": "claim-detail",
+      "template": "claim-detail"
+    },
+    {
+      "id": "ai-c018",
+      "path": "evidence/claims/ai-c018/",
+      "title_ja": "roboticsで既存制御を上回る一般的優位性がある",
+      "parent_id": "claim-explorer",
+      "content_path": null,
+      "data_sets": [
+        "claims",
+        "papers",
+        "evidence",
+        "claim_evidence_relations"
+      ],
+      "widget": "claim-detail",
+      "template": "claim-detail"
+    },
+    {
+      "id": "ai-c019",
+      "path": "evidence/claims/ai-c019/",
+      "title_ja": "Active Inferenceは脳活動の確立済み理論である",
+      "parent_id": "claim-explorer",
+      "content_path": null,
+      "data_sets": [
+        "claims",
+        "papers",
+        "evidence",
+        "claim_evidence_relations"
+      ],
+      "widget": "claim-detail",
+      "template": "claim-detail"
+    },
+    {
+      "id": "ai-c020",
+      "path": "evidence/claims/ai-c020/",
+      "title_ja": "Active Inferenceはテスト可能な神経・行動予測を作れる",
+      "parent_id": "claim-explorer",
+      "content_path": null,
+      "data_sets": [
+        "claims",
+        "papers",
+        "evidence",
+        "claim_evidence_relations"
+      ],
+      "widget": "claim-detail",
+      "template": "claim-detail"
+    },
+    {
+      "id": "ai-c021",
+      "path": "evidence/claims/ai-c021/",
+      "title_ja": "SRは海馬のpredictive map仮説と関係する",
+      "parent_id": "claim-explorer",
+      "content_path": null,
+      "data_sets": [
+        "claims",
+        "papers",
+        "evidence",
+        "claim_evidence_relations"
+      ],
+      "widget": "claim-detail",
+      "template": "claim-detail"
+    },
+    {
+      "id": "ai-c022",
+      "path": "evidence/claims/ai-c022/",
+      "title_ja": "TEMはJEPA・SR・AIFを統合する",
+      "parent_id": "claim-explorer",
+      "content_path": null,
+      "data_sets": [
+        "claims",
+        "papers",
+        "evidence",
+        "claim_evidence_relations"
+      ],
+      "widget": "claim-detail",
+      "template": "claim-detail"
+    },
+    {
+      "id": "ai-c023",
+      "path": "evidence/claims/ai-c023/",
+      "title_ja": "JEPAとAIFは同じpredictive architecture",
+      "parent_id": "claim-explorer",
+      "content_path": null,
+      "data_sets": [
+        "claims",
+        "papers",
+        "evidence",
+        "claim_evidence_relations"
+      ],
+      "widget": "claim-detail",
+      "template": "claim-detail"
+    },
+    {
+      "id": "ai-c024",
+      "path": "evidence/claims/ai-c024/",
+      "title_ja": "world model RLとAIFはlatent future predictionを共有し得る",
+      "parent_id": "claim-explorer",
+      "content_path": null,
+      "data_sets": [
+        "claims",
+        "papers",
+        "evidence",
+        "claim_evidence_relations"
+      ],
+      "widget": "claim-detail",
+      "template": "claim-detail"
+    },
+    {
+      "id": "ai-c025",
+      "path": "evidence/claims/ai-c025/",
+      "title_ja": "一定の行動数Aに対する固定長Hの開ループ方策はA^H個ある。",
+      "parent_id": "claim-explorer",
+      "content_path": null,
+      "data_sets": [
+        "claims",
+        "papers",
+        "evidence",
+        "claim_evidence_relations"
+      ],
+      "widget": "claim-detail",
+      "template": "claim-detail"
+    },
+    {
+      "id": "ai-c026",
+      "path": "evidence/claims/ai-c026/",
+      "title_ja": "tree searchでscalingを改善できる",
+      "parent_id": "claim-explorer",
+      "content_path": null,
+      "data_sets": [
+        "claims",
+        "papers",
+        "evidence",
+        "claim_evidence_relations"
+      ],
+      "widget": "claim-detail",
+      "template": "claim-detail"
+    },
+    {
+      "id": "ai-c027",
+      "path": "evidence/claims/ai-c027/",
+      "title_ja": "embodied interactionはpassive generative AIと異なる情報獲得を可能にする",
+      "parent_id": "claim-explorer",
+      "content_path": null,
+      "data_sets": [
+        "claims",
+        "papers",
+        "evidence",
+        "claim_evidence_relations"
+      ],
+      "widget": "claim-detail",
+      "template": "claim-detail"
+    },
+    {
+      "id": "ai-c028",
+      "path": "evidence/claims/ai-c028/",
+      "title_ja": "同一の予測同時分布を用いると、結果リスク＋曖昧性は負の情報利得−期待対数選好に一致する。",
+      "parent_id": "claim-explorer",
+      "content_path": null,
+      "data_sets": [
+        "claims",
+        "papers",
+        "evidence",
+        "claim_evidence_relations"
+      ],
+      "widget": "claim-detail",
+      "template": "claim-detail"
+    },
+    {
+      "id": "ai-c029",
+      "path": "evidence/claims/ai-c029/",
+      "title_ja": "起点論文の500試行の式は、108種類をすべて観測する確率の式としては成立しない。",
+      "parent_id": "claim-explorer",
+      "content_path": null,
+      "data_sets": [
+        "claims",
+        "papers",
+        "evidence",
+        "claim_evidence_relations"
+      ],
+      "widget": "claim-detail",
+      "template": "claim-detail"
+    },
+    {
+      "id": "ai-c030",
+      "path": "evidence/claims/ai-c030/",
+      "title_ja": "起点論文のコードと図注では、反復シミュレーションの試行数表記が異なる。",
+      "parent_id": "claim-explorer",
+      "content_path": null,
+      "data_sets": [
+        "claims",
+        "papers",
+        "evidence",
+        "claim_evidence_relations"
+      ],
+      "widget": "claim-detail",
+      "template": "claim-detail"
+    },
+    {
+      "id": "ai-c031",
+      "path": "evidence/claims/ai-c031/",
+      "title_ja": "Three-ballの81規則を固定版のフィードバック写像に写すと、異なる写像は75個となる。",
+      "parent_id": "claim-explorer",
+      "content_path": null,
+      "data_sets": [
+        "claims",
+        "papers",
+        "evidence",
+        "claim_evidence_relations"
+      ],
+      "widget": "claim-detail",
+      "template": "claim-detail"
+    },
+    {
+      "id": "ai-c032",
+      "path": "evidence/claims/ai-c032/",
+      "title_ja": "神経調節への介入は一部の精度関連指標を変える。",
+      "parent_id": "claim-explorer",
+      "content_path": null,
+      "data_sets": [
+        "claims",
+        "papers",
+        "evidence",
+        "claim_evidence_relations"
+      ],
+      "widget": "claim-detail",
+      "template": "claim-detail"
+    },
+    {
+      "id": "ai-c033",
+      "path": "evidence/claims/ai-c033/",
+      "title_ja": "神経伝達物質と能動推論における精度変数には一対一の対応が確立している。",
+      "parent_id": "claim-explorer",
+      "content_path": null,
+      "data_sets": [
+        "claims",
+        "papers",
+        "evidence",
+        "claim_evidence_relations"
+      ],
+      "widget": "claim-detail",
+      "template": "claim-detail"
+    },
+    {
+      "id": "ai-c034",
+      "path": "evidence/claims/ai-c034/",
+      "title_ja": "候補集合が真の規則を含まなくても、候補内の事後が一つに集中することがある。",
+      "parent_id": "claim-explorer",
+      "content_path": null,
+      "data_sets": [
+        "claims",
+        "papers",
+        "evidence",
+        "claim_evidence_relations"
+      ],
+      "widget": "claim-detail",
+      "template": "claim-detail"
+    },
+    {
+      "id": "ai-c035",
+      "path": "evidence/claims/ai-c035/",
+      "title_ja": "同じ観測行動は、能動推論と情報ボーナス付き計画の両方で生じ得る。",
+      "parent_id": "claim-explorer",
+      "content_path": null,
+      "data_sets": [
+        "claims",
+        "papers",
+        "evidence",
+        "claim_evidence_relations"
+      ],
+      "widget": "claim-detail",
+      "template": "claim-detail"
+    },
+    {
+      "id": "ai-c036",
+      "path": "evidence/claims/ai-c036/",
+      "title_ja": "VRの共同カテゴリ課題を能動推論で記述した人間対象の研究がある。",
+      "parent_id": "claim-explorer",
+      "content_path": null,
+      "data_sets": [
+        "claims",
+        "papers",
+        "evidence",
+        "claim_evidence_relations"
+      ],
+      "widget": "claim-detail",
+      "template": "claim-detail"
+    },
+    {
+      "id": "ai-q01",
+      "path": "evidence/open-questions/ai-q01/",
+      "title_ja": "神経実装を識別できるか",
+      "parent_id": "open-questions",
+      "content_path": null,
+      "data_sets": [
+        "open_questions",
+        "papers",
+        "claims",
+        "evidence"
+      ],
+      "widget": "question-detail",
+      "template": "question-detail"
+    },
+    {
+      "id": "ai-q02",
+      "path": "evidence/open-questions/ai-q02/",
+      "title_ja": "計画と学習のスケールを同時に改善できるか",
+      "parent_id": "open-questions",
+      "content_path": null,
+      "data_sets": [
+        "open_questions",
+        "papers",
+        "claims",
+        "evidence"
+      ],
+      "widget": "question-detail",
+      "template": "question-detail"
+    },
+    {
+      "id": "ai-q03",
+      "path": "evidence/open-questions/ai-q03/",
+      "title_ja": "候補集合の外の規則をどう見つけるか",
+      "parent_id": "open-questions",
+      "content_path": null,
+      "data_sets": [
+        "open_questions",
+        "papers",
+        "claims",
+        "evidence"
+      ],
+      "widget": "question-detail",
+      "template": "question-detail"
+    },
+    {
+      "id": "ai-q04",
+      "path": "evidence/open-questions/ai-q04/",
+      "title_ja": "FEPの成立条件を実データから絞れるか",
+      "parent_id": "open-questions",
+      "content_path": null,
+      "data_sets": [
+        "open_questions",
+        "papers",
+        "claims",
+        "evidence"
+      ],
+      "widget": "question-detail",
+      "template": "question-detail"
+    },
+    {
+      "id": "ai-q05",
+      "path": "evidence/open-questions/ai-q05/",
+      "title_ja": "仮説確信の閾値をどう決めるか",
+      "parent_id": "open-questions",
+      "content_path": null,
+      "data_sets": [
+        "open_questions",
+        "papers",
+        "claims",
+        "evidence"
+      ],
+      "widget": "question-detail",
+      "template": "question-detail"
+    },
+    {
+      "id": "ai-q06",
+      "path": "evidence/open-questions/ai-q06/",
+      "title_ja": "海馬の予測地図と構造学習の競合",
+      "parent_id": "open-questions",
+      "content_path": null,
+      "data_sets": [
+        "open_questions",
+        "papers",
+        "claims",
+        "evidence"
+      ],
+      "widget": "question-detail",
+      "template": "question-detail"
+    },
+    {
+      "id": "ai-q07",
+      "path": "evidence/open-questions/ai-q07/",
+      "title_ja": "集合・社会領域の実証段階",
+      "parent_id": "open-questions",
+      "content_path": null,
+      "data_sets": [
+        "open_questions",
+        "papers",
+        "claims",
+        "evidence"
+      ],
+      "widget": "question-detail",
+      "template": "question-detail"
+    },
+    {
+      "id": "ai-q08",
+      "path": "evidence/open-questions/ai-q08/",
+      "title_ja": "実機への移行と較正",
+      "parent_id": "open-questions",
+      "content_path": null,
+      "data_sets": [
+        "open_questions",
+        "papers",
+        "claims",
+        "evidence"
+      ],
+      "widget": "question-detail",
+      "template": "question-detail"
+    },
+    {
+      "id": "ai-q09",
+      "path": "evidence/open-questions/ai-q09/",
+      "title_ja": "感覚・方策・事前信念の精度を識別できるか",
+      "parent_id": "open-questions",
+      "content_path": null,
+      "data_sets": [
+        "open_questions",
+        "papers",
+        "claims",
+        "evidence"
+      ],
+      "widget": "question-detail",
+      "template": "question-detail"
+    },
+    {
+      "id": "ai-q10",
+      "path": "evidence/open-questions/ai-q10/",
+      "title_ja": "神経調節と精度変数の因果対応はどこまで特異的か",
+      "parent_id": "open-questions",
+      "content_path": null,
+      "data_sets": [
+        "open_questions",
+        "papers",
+        "claims",
+        "evidence"
+      ],
+      "widget": "question-detail",
+      "template": "question-detail"
+    },
+    {
+      "id": "ai-q11",
+      "path": "evidence/open-questions/ai-q11/",
+      "title_ja": "状態・パラメータ・構造を同時に識別できるか",
+      "parent_id": "open-questions",
+      "content_path": null,
+      "data_sets": [
+        "open_questions",
+        "papers",
+        "claims",
+        "evidence"
+      ],
+      "widget": "question-detail",
+      "template": "question-detail"
+    },
+    {
+      "id": "ai-q12",
+      "path": "evidence/open-questions/ai-q12/",
+      "title_ja": "観測と介入の選択をどう比較するか",
+      "parent_id": "open-questions",
+      "content_path": null,
+      "data_sets": [
+        "open_questions",
+        "papers",
+        "claims",
+        "evidence"
+      ],
+      "widget": "question-detail",
+      "template": "question-detail"
+    },
+    {
+      "id": "ai-q13",
+      "path": "evidence/open-questions/ai-q13/",
+      "title_ja": "学習済み世界モデルを信念空間の計画に利用できるか",
+      "parent_id": "open-questions",
+      "content_path": null,
+      "data_sets": [
+        "open_questions",
+        "papers",
+        "claims",
+        "evidence"
+      ],
+      "widget": "question-detail",
+      "template": "question-detail"
+    },
+    {
+      "id": "ai-q14",
+      "path": "evidence/open-questions/ai-q14/",
+      "title_ja": "標準課題で何を揃えるべきか",
+      "parent_id": "open-questions",
+      "content_path": null,
+      "data_sets": [
+        "open_questions",
+        "papers",
+        "claims",
+        "evidence"
+      ],
+      "widget": "question-detail",
+      "template": "question-detail"
+    },
+    {
+      "id": "ai-q15",
+      "path": "evidence/open-questions/ai-q15/",
+      "title_ja": "方策切り替えで海馬の予測表現は変わるか",
+      "parent_id": "open-questions",
+      "content_path": null,
+      "data_sets": [
+        "open_questions",
+        "papers",
+        "claims",
+        "evidence"
+      ],
+      "widget": "question-detail",
+      "template": "question-detail"
+    },
+    {
+      "id": "ai-g001",
+      "path": "glossary/ai-g001/",
+      "title_ja": "能動推論",
+      "parent_id": "glossary",
+      "content_path": null,
+      "data_sets": [
+        "glossary",
+        "equations",
+        "papers"
+      ],
+      "widget": "glossary-detail",
+      "template": "glossary-detail"
+    },
+    {
+      "id": "ai-g002",
+      "path": "glossary/ai-g002/",
+      "title_ja": "自由エネルギー原理",
+      "parent_id": "glossary",
+      "content_path": null,
+      "data_sets": [
+        "glossary",
+        "equations",
+        "papers"
+      ],
+      "widget": "glossary-detail",
+      "template": "glossary-detail"
+    },
+    {
+      "id": "ai-g003",
+      "path": "glossary/ai-g003/",
+      "title_ja": "変分自由エネルギー",
+      "parent_id": "glossary",
+      "content_path": null,
+      "data_sets": [
+        "glossary",
+        "equations",
+        "papers"
+      ],
+      "widget": "glossary-detail",
+      "template": "glossary-detail"
+    },
+    {
+      "id": "ai-g004",
+      "path": "glossary/ai-g004/",
+      "title_ja": "期待自由エネルギー",
+      "parent_id": "glossary",
+      "content_path": null,
+      "data_sets": [
+        "glossary",
+        "equations",
+        "papers"
+      ],
+      "widget": "glossary-detail",
+      "template": "glossary-detail"
+    },
+    {
+      "id": "ai-g005",
+      "path": "glossary/ai-g005/",
+      "title_ja": "一般化自由エネルギー",
+      "parent_id": "glossary",
+      "content_path": null,
+      "data_sets": [
+        "glossary",
+        "equations",
+        "papers"
+      ],
+      "widget": "glossary-detail",
+      "template": "glossary-detail"
+    },
+    {
+      "id": "ai-g006",
+      "path": "glossary/ai-g006/",
+      "title_ja": "生成モデル",
+      "parent_id": "glossary",
+      "content_path": null,
+      "data_sets": [
+        "glossary",
+        "equations",
+        "papers"
+      ],
+      "widget": "glossary-detail",
+      "template": "glossary-detail"
+    },
+    {
+      "id": "ai-g007",
+      "path": "glossary/ai-g007/",
+      "title_ja": "生成過程",
+      "parent_id": "glossary",
+      "content_path": null,
+      "data_sets": [
+        "glossary",
+        "equations",
+        "papers"
+      ],
+      "widget": "glossary-detail",
+      "template": "glossary-detail"
+    },
+    {
+      "id": "ai-g008",
+      "path": "glossary/ai-g008/",
+      "title_ja": "潜在状態",
+      "parent_id": "glossary",
+      "content_path": null,
+      "data_sets": [
+        "glossary",
+        "equations",
+        "papers"
+      ],
+      "widget": "glossary-detail",
+      "template": "glossary-detail"
+    },
+    {
+      "id": "ai-g009",
+      "path": "glossary/ai-g009/",
+      "title_ja": "観測",
+      "parent_id": "glossary",
+      "content_path": null,
+      "data_sets": [
+        "glossary",
+        "equations",
+        "papers"
+      ],
+      "widget": "glossary-detail",
+      "template": "glossary-detail"
+    },
+    {
+      "id": "ai-g010",
+      "path": "glossary/ai-g010/",
+      "title_ja": "方策",
+      "parent_id": "glossary",
+      "content_path": null,
+      "data_sets": [
+        "glossary",
+        "equations",
+        "papers"
+      ],
+      "widget": "glossary-detail",
+      "template": "glossary-detail"
+    },
+    {
+      "id": "ai-g011",
+      "path": "glossary/ai-g011/",
+      "title_ja": "事前選好",
+      "parent_id": "glossary",
+      "content_path": null,
+      "data_sets": [
+        "glossary",
+        "equations",
+        "papers"
+      ],
+      "widget": "glossary-detail",
+      "template": "glossary-detail"
+    },
+    {
+      "id": "ai-g012",
+      "path": "glossary/ai-g012/",
+      "title_ja": "認識的価値",
+      "parent_id": "glossary",
+      "content_path": null,
+      "data_sets": [
+        "glossary",
+        "equations",
+        "papers"
+      ],
+      "widget": "glossary-detail",
+      "template": "glossary-detail"
+    },
+    {
+      "id": "ai-g013",
+      "path": "glossary/ai-g013/",
+      "title_ja": "実用的価値",
+      "parent_id": "glossary",
+      "content_path": null,
+      "data_sets": [
+        "glossary",
+        "equations",
+        "papers"
+      ],
+      "widget": "glossary-detail",
+      "template": "glossary-detail"
+    },
+    {
+      "id": "ai-g014",
+      "path": "glossary/ai-g014/",
+      "title_ja": "情報利得",
+      "parent_id": "glossary",
+      "content_path": null,
+      "data_sets": [
+        "glossary",
+        "equations",
+        "papers"
+      ],
+      "widget": "glossary-detail",
+      "template": "glossary-detail"
+    },
+    {
+      "id": "ai-g015",
+      "path": "glossary/ai-g015/",
+      "title_ja": "サリエンス",
+      "parent_id": "glossary",
+      "content_path": null,
+      "data_sets": [
+        "glossary",
+        "equations",
+        "papers"
+      ],
+      "widget": "glossary-detail",
+      "template": "glossary-detail"
+    },
+    {
+      "id": "ai-g016",
+      "path": "glossary/ai-g016/",
+      "title_ja": "新奇性",
+      "parent_id": "glossary",
+      "content_path": null,
+      "data_sets": [
+        "glossary",
+        "equations",
+        "papers"
+      ],
+      "widget": "glossary-detail",
+      "template": "glossary-detail"
+    },
+    {
+      "id": "ai-g017",
+      "path": "glossary/ai-g017/",
+      "title_ja": "モデル情報利得",
+      "parent_id": "glossary",
+      "content_path": null,
+      "data_sets": [
+        "glossary",
+        "equations",
+        "papers"
+      ],
+      "widget": "glossary-detail",
+      "template": "glossary-detail"
+    },
+    {
+      "id": "ai-g018",
+      "path": "glossary/ai-g018/",
+      "title_ja": "精度",
+      "parent_id": "glossary",
+      "content_path": null,
+      "data_sets": [
+        "glossary",
+        "equations",
+        "papers"
+      ],
+      "widget": "glossary-detail",
+      "template": "glossary-detail"
+    },
+    {
+      "id": "ai-g019",
+      "path": "glossary/ai-g019/",
+      "title_ja": "予測誤差",
+      "parent_id": "glossary",
+      "content_path": null,
+      "data_sets": [
+        "glossary",
+        "equations",
+        "papers"
+      ],
+      "widget": "glossary-detail",
+      "template": "glossary-detail"
+    },
+    {
+      "id": "ai-g020",
+      "path": "glossary/ai-g020/",
+      "title_ja": "予測符号化",
+      "parent_id": "glossary",
+      "content_path": null,
+      "data_sets": [
+        "glossary",
+        "equations",
+        "papers"
+      ],
+      "widget": "glossary-detail",
+      "template": "glossary-detail"
+    },
+    {
+      "id": "ai-g021",
+      "path": "glossary/ai-g021/",
+      "title_ja": "予測処理",
+      "parent_id": "glossary",
+      "content_path": null,
+      "data_sets": [
+        "glossary",
+        "equations",
+        "papers"
+      ],
+      "widget": "glossary-detail",
+      "template": "glossary-detail"
+    },
+    {
+      "id": "ai-g022",
+      "path": "glossary/ai-g022/",
+      "title_ja": "ベイズ脳仮説",
+      "parent_id": "glossary",
+      "content_path": null,
+      "data_sets": [
+        "glossary",
+        "equations",
+        "papers"
+      ],
+      "widget": "glossary-detail",
+      "template": "glossary-detail"
+    },
+    {
+      "id": "ai-g023",
+      "path": "glossary/ai-g023/",
+      "title_ja": "変分推論",
+      "parent_id": "glossary",
+      "content_path": null,
+      "data_sets": [
+        "glossary",
+        "equations",
+        "papers"
+      ],
+      "widget": "glossary-detail",
+      "template": "glossary-detail"
+    },
+    {
+      "id": "ai-g024",
+      "path": "glossary/ai-g024/",
+      "title_ja": "Evidence Lower Bound",
+      "parent_id": "glossary",
+      "content_path": null,
+      "data_sets": [
+        "glossary",
+        "equations",
+        "papers"
+      ],
+      "widget": "glossary-detail",
+      "template": "glossary-detail"
+    },
+    {
+      "id": "ai-g025",
+      "path": "glossary/ai-g025/",
+      "title_ja": "KLダイバージェンス",
+      "parent_id": "glossary",
+      "content_path": null,
+      "data_sets": [
+        "glossary",
+        "equations",
+        "papers"
+      ],
+      "widget": "glossary-detail",
+      "template": "glossary-detail"
+    },
+    {
+      "id": "ai-g026",
+      "path": "glossary/ai-g026/",
+      "title_ja": "エントロピー",
+      "parent_id": "glossary",
+      "content_path": null,
+      "data_sets": [
+        "glossary",
+        "equations",
+        "papers"
+      ],
+      "widget": "glossary-detail",
+      "template": "glossary-detail"
+    },
+    {
+      "id": "ai-g027",
+      "path": "glossary/ai-g027/",
+      "title_ja": "相互情報量",
+      "parent_id": "glossary",
+      "content_path": null,
+      "data_sets": [
+        "glossary",
+        "equations",
+        "papers"
+      ],
+      "widget": "glossary-detail",
+      "template": "glossary-detail"
+    },
+    {
+      "id": "ai-g028",
+      "path": "glossary/ai-g028/",
+      "title_ja": "部分観測マルコフ決定過程",
+      "parent_id": "glossary",
+      "content_path": null,
+      "data_sets": [
+        "glossary",
+        "equations",
+        "papers"
+      ],
+      "widget": "glossary-detail",
+      "template": "glossary-detail"
+    },
+    {
+      "id": "ai-g029",
+      "path": "glossary/ai-g029/",
+      "title_ja": "A行列",
+      "parent_id": "glossary",
+      "content_path": null,
+      "data_sets": [
+        "glossary",
+        "equations",
+        "papers"
+      ],
+      "widget": "glossary-detail",
+      "template": "glossary-detail"
+    },
+    {
+      "id": "ai-g030",
+      "path": "glossary/ai-g030/",
+      "title_ja": "B行列",
+      "parent_id": "glossary",
+      "content_path": null,
+      "data_sets": [
+        "glossary",
+        "equations",
+        "papers"
+      ],
+      "widget": "glossary-detail",
+      "template": "glossary-detail"
+    },
+    {
+      "id": "ai-g031",
+      "path": "glossary/ai-g031/",
+      "title_ja": "Cベクトル",
+      "parent_id": "glossary",
+      "content_path": null,
+      "data_sets": [
+        "glossary",
+        "equations",
+        "papers"
+      ],
+      "widget": "glossary-detail",
+      "template": "glossary-detail"
+    },
+    {
+      "id": "ai-g032",
+      "path": "glossary/ai-g032/",
+      "title_ja": "Dベクトル",
+      "parent_id": "glossary",
+      "content_path": null,
+      "data_sets": [
+        "glossary",
+        "equations",
+        "papers"
+      ],
+      "widget": "glossary-detail",
+      "template": "glossary-detail"
+    },
+    {
+      "id": "ai-g033",
+      "path": "glossary/ai-g033/",
+      "title_ja": "Eベクトル",
+      "parent_id": "glossary",
+      "content_path": null,
+      "data_sets": [
+        "glossary",
+        "equations",
+        "papers"
+      ],
+      "widget": "glossary-detail",
+      "template": "glossary-detail"
+    },
+    {
+      "id": "ai-g034",
+      "path": "glossary/ai-g034/",
+      "title_ja": "メッセージパッシング",
+      "parent_id": "glossary",
+      "content_path": null,
+      "data_sets": [
+        "glossary",
+        "equations",
+        "papers"
+      ],
+      "widget": "glossary-detail",
+      "template": "glossary-detail"
+    },
+    {
+      "id": "ai-g035",
+      "path": "glossary/ai-g035/",
+      "title_ja": "ベイズモデル縮約",
+      "parent_id": "glossary",
+      "content_path": null,
+      "data_sets": [
+        "glossary",
+        "equations",
+        "papers"
+      ],
+      "widget": "glossary-detail",
+      "template": "glossary-detail"
+    },
+    {
+      "id": "ai-g036",
+      "path": "glossary/ai-g036/",
+      "title_ja": "ベイズモデル選択",
+      "parent_id": "glossary",
+      "content_path": null,
+      "data_sets": [
+        "glossary",
+        "equations",
+        "papers"
+      ],
+      "widget": "glossary-detail",
+      "template": "glossary-detail"
+    },
+    {
+      "id": "ai-g037",
+      "path": "glossary/ai-g037/",
+      "title_ja": "状態推論",
+      "parent_id": "glossary",
+      "content_path": null,
+      "data_sets": [
+        "glossary",
+        "equations",
+        "papers"
+      ],
+      "widget": "glossary-detail",
+      "template": "glossary-detail"
+    },
+    {
+      "id": "ai-g038",
+      "path": "glossary/ai-g038/",
+      "title_ja": "パラメータ学習",
+      "parent_id": "glossary",
+      "content_path": null,
+      "data_sets": [
+        "glossary",
+        "equations",
+        "papers"
+      ],
+      "widget": "glossary-detail",
+      "template": "glossary-detail"
+    },
+    {
+      "id": "ai-g039",
+      "path": "glossary/ai-g039/",
+      "title_ja": "構造学習",
+      "parent_id": "glossary",
+      "content_path": null,
+      "data_sets": [
+        "glossary",
+        "equations",
+        "papers"
+      ],
+      "widget": "glossary-detail",
+      "template": "glossary-detail"
+    },
+    {
+      "id": "ai-g040",
+      "path": "glossary/ai-g040/",
+      "title_ja": "能動学習",
+      "parent_id": "glossary",
+      "content_path": null,
+      "data_sets": [
+        "glossary",
+        "equations",
+        "papers"
+      ],
+      "widget": "glossary-detail",
+      "template": "glossary-detail"
+    },
+    {
+      "id": "ai-g041",
+      "path": "glossary/ai-g041/",
+      "title_ja": "ベイズ実験計画",
+      "parent_id": "glossary",
+      "content_path": null,
+      "data_sets": [
+        "glossary",
+        "equations",
+        "papers"
+      ],
+      "widget": "glossary-detail",
+      "template": "glossary-detail"
+    },
+    {
+      "id": "ai-g042",
+      "path": "glossary/ai-g042/",
+      "title_ja": "推論としての制御",
+      "parent_id": "glossary",
+      "content_path": null,
+      "data_sets": [
+        "glossary",
+        "equations",
+        "papers"
+      ],
+      "widget": "glossary-detail",
+      "template": "glossary-detail"
+    },
+    {
+      "id": "ai-g043",
+      "path": "glossary/ai-g043/",
+      "title_ja": "世界モデル",
+      "parent_id": "glossary",
+      "content_path": null,
+      "data_sets": [
+        "glossary",
+        "equations",
+        "papers"
+      ],
+      "widget": "glossary-detail",
+      "template": "glossary-detail"
+    },
+    {
+      "id": "ai-g044",
+      "path": "glossary/ai-g044/",
+      "title_ja": "深層能動推論",
+      "parent_id": "glossary",
+      "content_path": null,
+      "data_sets": [
+        "glossary",
+        "equations",
+        "papers"
+      ],
+      "widget": "glossary-detail",
+      "template": "glossary-detail"
+    },
+    {
+      "id": "ai-g045",
+      "path": "glossary/ai-g045/",
+      "title_ja": "能動センシング",
+      "parent_id": "glossary",
+      "content_path": null,
+      "data_sets": [
+        "glossary",
+        "equations",
+        "papers"
+      ],
+      "widget": "glossary-detail",
+      "template": "glossary-detail"
+    },
+    {
+      "id": "ai-g046",
+      "path": "glossary/ai-g046/",
+      "title_ja": "認知地図",
+      "parent_id": "glossary",
+      "content_path": null,
+      "data_sets": [
+        "glossary",
+        "equations",
+        "papers"
+      ],
+      "widget": "glossary-detail",
+      "template": "glossary-detail"
+    },
+    {
+      "id": "ai-g047",
+      "path": "glossary/ai-g047/",
+      "title_ja": "サクセサ表象（後継表現）",
+      "parent_id": "glossary",
+      "content_path": null,
+      "data_sets": [
+        "glossary",
+        "equations",
+        "papers"
+      ],
+      "widget": "glossary-detail",
+      "template": "glossary-detail"
+    },
+    {
+      "id": "ai-g048",
+      "path": "glossary/ai-g048/",
+      "title_ja": "予測地図",
+      "parent_id": "glossary",
+      "content_path": null,
+      "data_sets": [
+        "glossary",
+        "equations",
+        "papers"
+      ],
+      "widget": "glossary-detail",
+      "template": "glossary-detail"
+    },
+    {
+      "id": "ai-g049",
+      "path": "glossary/ai-g049/",
+      "title_ja": "Tolman-Eichenbaum Machine",
+      "parent_id": "glossary",
+      "content_path": null,
+      "data_sets": [
+        "glossary",
+        "equations",
+        "papers"
+      ],
+      "widget": "glossary-detail",
+      "template": "glossary-detail"
+    },
+    {
+      "id": "ai-g050",
+      "path": "glossary/ai-g050/",
+      "title_ja": "Joint-Embedding Predictive Architecture",
+      "parent_id": "glossary",
+      "content_path": null,
+      "data_sets": [
+        "glossary",
+        "equations",
+        "papers"
+      ],
+      "widget": "glossary-detail",
+      "template": "glossary-detail"
+    },
+    {
+      "id": "ai-g051",
+      "path": "glossary/ai-g051/",
+      "title_ja": "自己証拠化等",
+      "parent_id": "glossary",
+      "content_path": null,
+      "data_sets": [
+        "glossary",
+        "equations",
+        "papers"
+      ],
+      "widget": "glossary-detail",
+      "template": "glossary-detail"
+    },
+    {
+      "id": "ai-g052",
+      "path": "glossary/ai-g052/",
+      "title_ja": "マルコフブランケット",
+      "parent_id": "glossary",
+      "content_path": null,
+      "data_sets": [
+        "glossary",
+        "equations",
+        "papers"
+      ],
+      "widget": "glossary-detail",
+      "template": "glossary-detail"
+    },
+    {
+      "id": "ai-g053",
+      "path": "glossary/ai-g053/",
+      "title_ja": "非平衡定常状態",
+      "parent_id": "glossary",
+      "content_path": null,
+      "data_sets": [
+        "glossary",
+        "equations",
+        "papers"
+      ],
+      "widget": "glossary-detail",
+      "template": "glossary-detail"
+    },
+    {
+      "id": "ai-g054",
+      "path": "glossary/ai-g054/",
+      "title_ja": "ソレノイダル流",
+      "parent_id": "glossary",
+      "content_path": null,
+      "data_sets": [
+        "glossary",
+        "equations",
+        "papers"
+      ],
+      "widget": "glossary-detail",
+      "template": "glossary-detail"
+    },
+    {
+      "id": "ai-g055",
+      "path": "glossary/ai-g055/",
+      "title_ja": "リスク",
+      "parent_id": "glossary",
+      "content_path": null,
+      "data_sets": [
+        "glossary",
+        "equations",
+        "papers"
+      ],
+      "widget": "glossary-detail",
+      "template": "glossary-detail"
+    },
+    {
+      "id": "ai-g056",
+      "path": "glossary/ai-g056/",
+      "title_ja": "曖昧性",
+      "parent_id": "glossary",
+      "content_path": null,
+      "data_sets": [
+        "glossary",
+        "equations",
+        "papers"
+      ],
+      "widget": "glossary-detail",
+      "template": "glossary-detail"
+    },
+    {
+      "id": "ai-g057",
+      "path": "glossary/ai-g057/",
+      "title_ja": "習慣",
+      "parent_id": "glossary",
+      "content_path": null,
+      "data_sets": [
+        "glossary",
+        "equations",
+        "papers"
+      ],
+      "widget": "glossary-detail",
+      "template": "glossary-detail"
+    },
+    {
+      "id": "ai-g058",
+      "path": "glossary/ai-g058/",
+      "title_ja": "方策精度",
+      "parent_id": "glossary",
+      "content_path": null,
+      "data_sets": [
+        "glossary",
+        "equations",
+        "papers"
+      ],
+      "widget": "glossary-detail",
+      "template": "glossary-detail"
+    },
+    {
+      "id": "ai-g059",
+      "path": "glossary/ai-g059/",
+      "title_ja": "人工的推論",
+      "parent_id": "glossary",
+      "content_path": null,
+      "data_sets": [
+        "glossary",
+        "equations",
+        "papers"
+      ],
+      "widget": "glossary-detail",
+      "template": "glossary-detail"
+    },
+    {
+      "id": "ai-g060",
+      "path": "glossary/ai-g060/",
+      "title_ja": "能動的な仮説識別",
+      "parent_id": "glossary",
+      "content_path": null,
+      "data_sets": [
+        "glossary",
+        "equations",
+        "papers"
+      ],
+      "widget": "glossary-detail",
+      "template": "glossary-detail"
+    },
+    {
+      "id": "ai-g061",
+      "path": "glossary/ai-g061/",
+      "title_ja": "予測される未来の自由エネルギー",
+      "parent_id": "glossary",
+      "content_path": null,
+      "data_sets": [
+        "glossary",
+        "equations",
+        "papers"
+      ],
+      "widget": "glossary-detail",
+      "template": "glossary-detail"
+    },
+    {
+      "id": "ai-g062",
+      "path": "glossary/ai-g062/",
+      "title_ja": "サクセサ特徴",
+      "parent_id": "glossary",
+      "content_path": null,
+      "data_sets": [
+        "glossary",
+        "equations",
+        "papers"
+      ],
+      "widget": "glossary-detail",
+      "template": "glossary-detail"
+    },
+    {
+      "id": "ai-g063",
+      "path": "glossary/ai-g063/",
+      "title_ja": "事後分布の不一致",
+      "parent_id": "glossary",
+      "content_path": null,
+      "data_sets": [
+        "glossary",
+        "equations",
+        "papers"
+      ],
+      "widget": "glossary-detail",
+      "template": "glossary-detail"
+    }
+  ],
+  "aliases": {
+    "ai-p046": "ai-p033",
+    "ai-p102": "ai-p060"
+  },
+  "alias_path_pattern": "papers/{old_id}/",
+  "static_detail_rule": "each path is rendered to path/index.html"
+}

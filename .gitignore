@@ -1,0 +1,23 @@
+.DS_Store
+__pycache__/
+*.py[cod]
+node_modules/
+.venv/
+dist/
+.site-build-*/
+Active_Inference_Research_Landscape_Step4/
+Active_Inference_Research_Landscape_v*.zip
+Active_Inference_Research_Landscape_v*.zip.sha256
+/.publish-source/
+
+# Local release evidence and internal Step 4 handoff. GitHub Pages receives only dist/.
+reports/
+handover/
+validation/
+data/bibliographic_link_checks.json
+data/original_paper_audit.json
+data/paper_audit.json
+data/paper_duplicate_candidates.json
+data/paper_id_mapping.*
+data/sources.json
+labs/reference_python/experiments/environment.json

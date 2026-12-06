@@ -1,0 +1,667 @@
+[
+  {
+    "id": "DEP-001",
+    "from_equation_id": "EQ-001",
+    "to_equation_id": "EQ-002",
+    "type": "prerequisite",
+    "relation_scope": "prerequisite_or_conceptual"
+  },
+  {
+    "id": "DEP-002",
+    "from_equation_id": "EQ-001",
+    "to_equation_id": "EQ-003",
+    "type": "prerequisite",
+    "relation_scope": "prerequisite_or_conceptual"
+  },
+  {
+    "id": "DEP-003",
+    "from_equation_id": "EQ-001",
+    "to_equation_id": "EQ-004",
+    "type": "prerequisite",
+    "relation_scope": "prerequisite_or_conceptual"
+  },
+  {
+    "id": "DEP-004",
+    "from_equation_id": "EQ-003",
+    "to_equation_id": "EQ-004",
+    "type": "prerequisite",
+    "relation_scope": "prerequisite_or_conceptual"
+  },
+  {
+    "id": "DEP-005",
+    "from_equation_id": "EQ-004",
+    "to_equation_id": "EQ-005",
+    "type": "prerequisite",
+    "relation_scope": "prerequisite_or_conceptual"
+  },
+  {
+    "id": "DEP-006",
+    "from_equation_id": "EQ-002",
+    "to_equation_id": "EQ-006",
+    "type": "prerequisite",
+    "relation_scope": "prerequisite_or_conceptual"
+  },
+  {
+    "id": "DEP-007",
+    "from_equation_id": "EQ-003",
+    "to_equation_id": "EQ-006",
+    "type": "prerequisite",
+    "relation_scope": "prerequisite_or_conceptual"
+  },
+  {
+    "id": "DEP-008",
+    "from_equation_id": "EQ-004",
+    "to_equation_id": "EQ-006",
+    "type": "prerequisite",
+    "relation_scope": "prerequisite_or_conceptual"
+  },
+  {
+    "id": "DEP-009",
+    "from_equation_id": "EQ-005",
+    "to_equation_id": "EQ-006",
+    "type": "prerequisite",
+    "relation_scope": "prerequisite_or_conceptual"
+  },
+  {
+    "id": "DEP-010",
+    "from_equation_id": "EQ-002",
+    "to_equation_id": "EQ-007",
+    "type": "prerequisite",
+    "relation_scope": "prerequisite_or_conceptual"
+  },
+  {
+    "id": "DEP-011",
+    "from_equation_id": "EQ-003",
+    "to_equation_id": "EQ-007",
+    "type": "prerequisite",
+    "relation_scope": "prerequisite_or_conceptual"
+  },
+  {
+    "id": "DEP-012",
+    "from_equation_id": "EQ-002",
+    "to_equation_id": "EQ-008",
+    "type": "prerequisite",
+    "relation_scope": "prerequisite_or_conceptual"
+  },
+  {
+    "id": "DEP-013",
+    "from_equation_id": "EQ-005",
+    "to_equation_id": "EQ-008",
+    "type": "prerequisite",
+    "relation_scope": "prerequisite_or_conceptual"
+  },
+  {
+    "id": "DEP-014",
+    "from_equation_id": "EQ-007",
+    "to_equation_id": "EQ-008",
+    "type": "prerequisite",
+    "relation_scope": "prerequisite_or_conceptual"
+  },
+  {
+    "id": "DEP-015",
+    "from_equation_id": "EQ-005",
+    "to_equation_id": "EQ-009",
+    "type": "prerequisite",
+    "relation_scope": "prerequisite_or_conceptual"
+  },
+  {
+    "id": "DEP-016",
+    "from_equation_id": "EQ-007",
+    "to_equation_id": "EQ-009",
+    "type": "prerequisite",
+    "relation_scope": "prerequisite_or_conceptual"
+  },
+  {
+    "id": "DEP-017",
+    "from_equation_id": "EQ-008",
+    "to_equation_id": "EQ-009",
+    "type": "prerequisite",
+    "relation_scope": "prerequisite_or_conceptual"
+  },
+  {
+    "id": "DEP-018",
+    "from_equation_id": "EQ-005",
+    "to_equation_id": "EQ-010",
+    "type": "prerequisite",
+    "relation_scope": "prerequisite_or_conceptual"
+  },
+  {
+    "id": "DEP-019",
+    "from_equation_id": "EQ-007",
+    "to_equation_id": "EQ-010",
+    "type": "prerequisite",
+    "relation_scope": "prerequisite_or_conceptual"
+  },
+  {
+    "id": "DEP-020",
+    "from_equation_id": "EQ-009",
+    "to_equation_id": "EQ-010",
+    "type": "prerequisite",
+    "relation_scope": "prerequisite_or_conceptual"
+  },
+  {
+    "id": "DEP-021",
+    "from_equation_id": "EQ-008",
+    "to_equation_id": "EQ-011",
+    "type": "prerequisite",
+    "relation_scope": "prerequisite_or_conceptual"
+  },
+  {
+    "id": "DEP-022",
+    "from_equation_id": "EQ-009",
+    "to_equation_id": "EQ-011",
+    "type": "prerequisite",
+    "relation_scope": "prerequisite_or_conceptual"
+  },
+  {
+    "id": "DEP-023",
+    "from_equation_id": "EQ-002",
+    "to_equation_id": "EQ-012",
+    "type": "prerequisite",
+    "relation_scope": "prerequisite_or_conceptual"
+  },
+  {
+    "id": "DEP-024",
+    "from_equation_id": "EQ-003",
+    "to_equation_id": "EQ-012",
+    "type": "prerequisite",
+    "relation_scope": "prerequisite_or_conceptual"
+  },
+  {
+    "id": "DEP-025",
+    "from_equation_id": "EQ-011",
+    "to_equation_id": "EQ-012",
+    "type": "prerequisite",
+    "relation_scope": "prerequisite_or_conceptual"
+  },
+  {
+    "id": "DEP-026",
+    "from_equation_id": "EQ-003",
+    "to_equation_id": "EQ-013",
+    "type": "prerequisite",
+    "relation_scope": "prerequisite_or_conceptual"
+  },
+  {
+    "id": "DEP-027",
+    "from_equation_id": "EQ-007",
+    "to_equation_id": "EQ-013",
+    "type": "prerequisite",
+    "relation_scope": "prerequisite_or_conceptual"
+  },
+  {
+    "id": "DEP-028",
+    "from_equation_id": "EQ-007",
+    "to_equation_id": "EQ-014",
+    "type": "prerequisite",
+    "relation_scope": "prerequisite_or_conceptual"
+  },
+  {
+    "id": "DEP-029",
+    "from_equation_id": "EQ-013",
+    "to_equation_id": "EQ-014",
+    "type": "prerequisite",
+    "relation_scope": "prerequisite_or_conceptual"
+  },
+  {
+    "id": "DEP-030",
+    "from_equation_id": "EQ-013",
+    "to_equation_id": "EQ-015",
+    "type": "prerequisite",
+    "relation_scope": "prerequisite_or_conceptual"
+  },
+  {
+    "id": "DEP-031",
+    "from_equation_id": "EQ-014",
+    "to_equation_id": "EQ-015",
+    "type": "prerequisite",
+    "relation_scope": "prerequisite_or_conceptual"
+  },
+  {
+    "id": "DEP-032",
+    "from_equation_id": "EQ-014",
+    "to_equation_id": "EQ-016",
+    "type": "prerequisite",
+    "relation_scope": "prerequisite_or_conceptual"
+  },
+  {
+    "id": "DEP-033",
+    "from_equation_id": "EQ-015",
+    "to_equation_id": "EQ-016",
+    "type": "prerequisite",
+    "relation_scope": "prerequisite_or_conceptual"
+  },
+  {
+    "id": "DEP-034",
+    "from_equation_id": "EQ-002",
+    "to_equation_id": "EQ-017",
+    "type": "prerequisite",
+    "relation_scope": "prerequisite_or_conceptual"
+  },
+  {
+    "id": "DEP-035",
+    "from_equation_id": "EQ-016",
+    "to_equation_id": "EQ-017",
+    "type": "prerequisite",
+    "relation_scope": "prerequisite_or_conceptual"
+  },
+  {
+    "id": "DEP-036",
+    "from_equation_id": "EQ-003",
+    "to_equation_id": "EQ-018",
+    "type": "prerequisite",
+    "relation_scope": "prerequisite_or_conceptual"
+  },
+  {
+    "id": "DEP-037",
+    "from_equation_id": "EQ-016",
+    "to_equation_id": "EQ-018",
+    "type": "prerequisite",
+    "relation_scope": "prerequisite_or_conceptual"
+  },
+  {
+    "id": "DEP-038",
+    "from_equation_id": "EQ-017",
+    "to_equation_id": "EQ-018",
+    "type": "prerequisite",
+    "relation_scope": "prerequisite_or_conceptual"
+  },
+  {
+    "id": "DEP-039",
+    "from_equation_id": "EQ-006",
+    "to_equation_id": "EQ-019",
+    "type": "prerequisite",
+    "relation_scope": "prerequisite_or_conceptual"
+  },
+  {
+    "id": "DEP-040",
+    "from_equation_id": "EQ-010",
+    "to_equation_id": "EQ-019",
+    "type": "prerequisite",
+    "relation_scope": "prerequisite_or_conceptual"
+  },
+  {
+    "id": "DEP-041",
+    "from_equation_id": "EQ-018",
+    "to_equation_id": "EQ-019",
+    "type": "prerequisite",
+    "relation_scope": "prerequisite_or_conceptual"
+  },
+  {
+    "id": "DEP-042",
+    "from_equation_id": "EQ-004",
+    "to_equation_id": "EQ-020",
+    "type": "prerequisite",
+    "relation_scope": "prerequisite_or_conceptual"
+  },
+  {
+    "id": "DEP-043",
+    "from_equation_id": "EQ-018",
+    "to_equation_id": "EQ-020",
+    "type": "prerequisite",
+    "relation_scope": "prerequisite_or_conceptual"
+  },
+  {
+    "id": "DEP-044",
+    "from_equation_id": "EQ-019",
+    "to_equation_id": "EQ-020",
+    "type": "prerequisite",
+    "relation_scope": "prerequisite_or_conceptual"
+  },
+  {
+    "id": "DEP-045",
+    "from_equation_id": "EQ-006",
+    "to_equation_id": "EQ-021",
+    "type": "prerequisite",
+    "relation_scope": "prerequisite_or_conceptual"
+  },
+  {
+    "id": "DEP-046",
+    "from_equation_id": "EQ-018",
+    "to_equation_id": "EQ-021",
+    "type": "prerequisite",
+    "relation_scope": "prerequisite_or_conceptual"
+  },
+  {
+    "id": "DEP-047",
+    "from_equation_id": "EQ-019",
+    "to_equation_id": "EQ-021",
+    "type": "prerequisite",
+    "relation_scope": "prerequisite_or_conceptual"
+  },
+  {
+    "id": "DEP-048",
+    "from_equation_id": "EQ-005",
+    "to_equation_id": "EQ-022",
+    "type": "prerequisite",
+    "relation_scope": "prerequisite_or_conceptual"
+  },
+  {
+    "id": "DEP-049",
+    "from_equation_id": "EQ-018",
+    "to_equation_id": "EQ-022",
+    "type": "prerequisite",
+    "relation_scope": "prerequisite_or_conceptual"
+  },
+  {
+    "id": "DEP-050",
+    "from_equation_id": "EQ-020",
+    "to_equation_id": "EQ-022",
+    "type": "prerequisite",
+    "relation_scope": "prerequisite_or_conceptual"
+  },
+  {
+    "id": "DEP-051",
+    "from_equation_id": "EQ-004",
+    "to_equation_id": "EQ-023",
+    "type": "prerequisite",
+    "relation_scope": "prerequisite_or_conceptual"
+  },
+  {
+    "id": "DEP-052",
+    "from_equation_id": "EQ-021",
+    "to_equation_id": "EQ-023",
+    "type": "prerequisite",
+    "relation_scope": "prerequisite_or_conceptual"
+  },
+  {
+    "id": "DEP-053",
+    "from_equation_id": "EQ-022",
+    "to_equation_id": "EQ-023",
+    "type": "prerequisite",
+    "relation_scope": "prerequisite_or_conceptual"
+  },
+  {
+    "id": "DEP-054",
+    "from_equation_id": "EQ-019",
+    "to_equation_id": "EQ-024",
+    "type": "prerequisite",
+    "relation_scope": "prerequisite_or_conceptual"
+  },
+  {
+    "id": "DEP-055",
+    "from_equation_id": "EQ-021",
+    "to_equation_id": "EQ-024",
+    "type": "prerequisite",
+    "relation_scope": "prerequisite_or_conceptual"
+  },
+  {
+    "id": "DEP-056",
+    "from_equation_id": "EQ-023",
+    "to_equation_id": "EQ-024",
+    "type": "prerequisite",
+    "relation_scope": "prerequisite_or_conceptual"
+  },
+  {
+    "id": "DEP-057",
+    "from_equation_id": "EQ-010",
+    "to_equation_id": "EQ-025",
+    "type": "prerequisite",
+    "relation_scope": "prerequisite_or_conceptual"
+  },
+  {
+    "id": "DEP-058",
+    "from_equation_id": "EQ-016",
+    "to_equation_id": "EQ-025",
+    "type": "prerequisite",
+    "relation_scope": "prerequisite_or_conceptual"
+  },
+  {
+    "id": "DEP-059",
+    "from_equation_id": "EQ-019",
+    "to_equation_id": "EQ-025",
+    "type": "prerequisite",
+    "relation_scope": "prerequisite_or_conceptual"
+  },
+  {
+    "id": "DEP-060",
+    "from_equation_id": "EQ-016",
+    "to_equation_id": "EQ-026",
+    "type": "prerequisite",
+    "relation_scope": "prerequisite_or_conceptual"
+  },
+  {
+    "id": "DEP-061",
+    "from_equation_id": "EQ-025",
+    "to_equation_id": "EQ-026",
+    "type": "prerequisite",
+    "relation_scope": "prerequisite_or_conceptual"
+  },
+  {
+    "id": "DEP-062",
+    "from_equation_id": "EQ-003",
+    "to_equation_id": "EQ-027",
+    "type": "prerequisite",
+    "relation_scope": "prerequisite_or_conceptual"
+  },
+  {
+    "id": "DEP-063",
+    "from_equation_id": "EQ-007",
+    "to_equation_id": "EQ-027",
+    "type": "prerequisite",
+    "relation_scope": "prerequisite_or_conceptual"
+  },
+  {
+    "id": "DEP-064",
+    "from_equation_id": "EQ-006",
+    "to_equation_id": "EQ-028",
+    "type": "prerequisite",
+    "relation_scope": "prerequisite_or_conceptual"
+  },
+  {
+    "id": "DEP-065",
+    "from_equation_id": "EQ-027",
+    "to_equation_id": "EQ-028",
+    "type": "prerequisite",
+    "relation_scope": "prerequisite_or_conceptual"
+  },
+  {
+    "id": "DEP-066",
+    "from_equation_id": "EQ-002",
+    "to_equation_id": "EQ-029",
+    "type": "prerequisite",
+    "relation_scope": "prerequisite_or_conceptual"
+  },
+  {
+    "id": "DEP-067",
+    "from_equation_id": "EQ-007",
+    "to_equation_id": "EQ-029",
+    "type": "prerequisite",
+    "relation_scope": "prerequisite_or_conceptual"
+  },
+  {
+    "id": "DEP-068",
+    "from_equation_id": "EQ-007",
+    "to_equation_id": "EQ-030",
+    "type": "prerequisite",
+    "relation_scope": "prerequisite_or_conceptual"
+  },
+  {
+    "id": "DEP-069",
+    "from_equation_id": "EQ-027",
+    "to_equation_id": "EQ-030",
+    "type": "prerequisite",
+    "relation_scope": "prerequisite_or_conceptual"
+  },
+  {
+    "id": "DEP-070",
+    "from_equation_id": "EQ-029",
+    "to_equation_id": "EQ-030",
+    "type": "prerequisite",
+    "relation_scope": "prerequisite_or_conceptual"
+  },
+  {
+    "id": "DEP-071",
+    "from_equation_id": "EQ-006",
+    "to_equation_id": "EQ-031",
+    "type": "prerequisite",
+    "relation_scope": "prerequisite_or_conceptual"
+  },
+  {
+    "id": "DEP-072",
+    "from_equation_id": "EQ-021",
+    "to_equation_id": "EQ-031",
+    "type": "prerequisite",
+    "relation_scope": "prerequisite_or_conceptual"
+  },
+  {
+    "id": "DEP-073",
+    "from_equation_id": "EQ-028",
+    "to_equation_id": "EQ-031",
+    "type": "prerequisite",
+    "relation_scope": "prerequisite_or_conceptual"
+  },
+  {
+    "id": "DEP-074",
+    "from_equation_id": "EQ-029",
+    "to_equation_id": "EQ-031",
+    "type": "prerequisite",
+    "relation_scope": "prerequisite_or_conceptual"
+  },
+  {
+    "id": "DEP-075",
+    "from_equation_id": "EQ-029",
+    "to_equation_id": "EQ-032",
+    "type": "prerequisite",
+    "relation_scope": "prerequisite_or_conceptual"
+  },
+  {
+    "id": "DEP-076",
+    "from_equation_id": "EQ-030",
+    "to_equation_id": "EQ-032",
+    "type": "prerequisite",
+    "relation_scope": "prerequisite_or_conceptual"
+  },
+  {
+    "id": "DEP-077",
+    "from_equation_id": "EQ-031",
+    "to_equation_id": "EQ-032",
+    "type": "prerequisite",
+    "relation_scope": "prerequisite_or_conceptual"
+  },
+  {
+    "id": "DEP-078",
+    "from_equation_id": "EQ-010",
+    "to_equation_id": "EQ-033",
+    "type": "prerequisite",
+    "relation_scope": "prerequisite_or_conceptual"
+  },
+  {
+    "id": "DEP-079",
+    "from_equation_id": "EQ-018",
+    "to_equation_id": "EQ-033",
+    "type": "prerequisite",
+    "relation_scope": "prerequisite_or_conceptual"
+  },
+  {
+    "id": "DEP-080",
+    "from_equation_id": "EQ-023",
+    "to_equation_id": "EQ-033",
+    "type": "prerequisite",
+    "relation_scope": "prerequisite_or_conceptual"
+  },
+  {
+    "id": "DEP-081",
+    "from_equation_id": "EQ-005",
+    "to_equation_id": "EQ-034",
+    "type": "prerequisite",
+    "relation_scope": "prerequisite_or_conceptual"
+  },
+  {
+    "id": "DEP-082",
+    "from_equation_id": "EQ-018",
+    "to_equation_id": "EQ-034",
+    "type": "prerequisite",
+    "relation_scope": "prerequisite_or_conceptual"
+  },
+  {
+    "id": "DEP-083",
+    "from_equation_id": "EQ-019",
+    "to_equation_id": "EQ-034",
+    "type": "prerequisite",
+    "relation_scope": "prerequisite_or_conceptual"
+  },
+  {
+    "id": "DEP-084",
+    "from_equation_id": "EQ-024",
+    "to_equation_id": "EQ-034",
+    "type": "prerequisite",
+    "relation_scope": "prerequisite_or_conceptual"
+  },
+  {
+    "id": "DEP-085",
+    "from_equation_id": "EQ-014",
+    "to_equation_id": "EQ-035",
+    "type": "prerequisite",
+    "relation_scope": "prerequisite_or_conceptual"
+  },
+  {
+    "id": "DEP-086",
+    "from_equation_id": "EQ-017",
+    "to_equation_id": "EQ-035",
+    "type": "prerequisite",
+    "relation_scope": "prerequisite_or_conceptual"
+  },
+  {
+    "id": "DEP-087",
+    "from_equation_id": "EQ-019",
+    "to_equation_id": "EQ-035",
+    "type": "prerequisite",
+    "relation_scope": "prerequisite_or_conceptual"
+  },
+  {
+    "id": "DEP-088",
+    "from_equation_id": "EQ-019",
+    "to_equation_id": "EQ-036",
+    "type": "prerequisite",
+    "relation_scope": "prerequisite_or_conceptual"
+  },
+  {
+    "id": "DEP-089",
+    "from_equation_id": "EQ-035",
+    "to_equation_id": "EQ-036",
+    "type": "prerequisite",
+    "relation_scope": "prerequisite_or_conceptual"
+  },
+  {
+    "id": "DEP-090",
+    "from_equation_id": "EQ-010",
+    "to_equation_id": "EQ-037",
+    "type": "prerequisite",
+    "relation_scope": "prerequisite_or_conceptual"
+  },
+  {
+    "id": "DEP-091",
+    "from_equation_id": "EQ-015",
+    "to_equation_id": "EQ-037",
+    "type": "prerequisite",
+    "relation_scope": "prerequisite_or_conceptual"
+  },
+  {
+    "id": "DEP-092",
+    "from_equation_id": "EQ-009",
+    "to_equation_id": "EQ-038",
+    "type": "prerequisite",
+    "relation_scope": "prerequisite_or_conceptual"
+  },
+  {
+    "id": "DEP-093",
+    "from_equation_id": "EQ-018",
+    "to_equation_id": "EQ-038",
+    "type": "prerequisite",
+    "relation_scope": "prerequisite_or_conceptual"
+  },
+  {
+    "id": "DEP-094",
+    "from_equation_id": "EQ-019",
+    "to_equation_id": "EQ-038",
+    "type": "prerequisite",
+    "relation_scope": "prerequisite_or_conceptual"
+  },
+  {
+    "id": "DEP-095",
+    "from_equation_id": "EQ-036",
+    "to_equation_id": "EQ-038",
+    "type": "prerequisite",
+    "relation_scope": "prerequisite_or_conceptual"
+  }
+]

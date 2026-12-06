@@ -1,0 +1,18 @@
+{
+  "seed": 20261205,
+  "runs": 128,
+  "episodes": 150,
+  "cue_costs": [
+    0.05,
+    0.2,
+    0.29,
+    0.4
+  ],
+  "cue_reliability": 0.85,
+  "prior_r": 0.6,
+  "information_weight": 0.5,
+  "value_scale": 3.0,
+  "precision": 5,
+  "learning_rate": 0.14,
+  "epsilon": 0.12
+}

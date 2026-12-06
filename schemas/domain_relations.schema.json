@@ -1,0 +1,36 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "domain_relations",
+  "type": "array",
+  "items": {
+    "type": "object",
+    "required": [
+      "id",
+      "source_domain_id",
+      "target_domain_id",
+      "relation_type"
+    ],
+    "properties": {
+      "citation_verified": {
+        "type": "boolean"
+      },
+      "description_ja": {
+        "type": "string"
+      },
+      "id": {
+        "type": "string",
+        "minLength": 1
+      },
+      "relation_type": {
+        "type": "string"
+      },
+      "source_domain_id": {
+        "type": "string"
+      },
+      "target_domain_id": {
+        "type": "string"
+      }
+    },
+    "additionalProperties": false
+  }
+}

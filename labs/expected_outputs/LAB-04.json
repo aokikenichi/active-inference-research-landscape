@@ -1,0 +1,353 @@
+{
+  "lab_id": "LAB-04",
+  "abs_tolerance": 1e-09,
+  "relative_tolerance": 1e-08,
+  "cases": [
+    {
+      "name": "default",
+      "input": {
+        "reliability": 0.85,
+        "prior_r": 0.6,
+        "cost": 0.2,
+        "preference_scale": 3.0,
+        "info_weight": 0.5
+      },
+      "expected": {
+        "bayes_reward": "cue-follow",
+        "bayes_info": "cue-follow",
+        "aif": "cue-follow",
+        "info_bonus_cue_only": "cue-follow",
+        "policies": [
+          {
+            "id": "direct-L",
+            "return": 0.4,
+            "cue_ig": -0.0,
+            "total_ig": 0.6730116670092565,
+            "efe": 4.498301395480123
+          },
+          {
+            "id": "direct-R",
+            "return": 0.6,
+            "cue_ig": -0.0,
+            "total_ig": 0.6730116670092565,
+            "efe": 3.8983013954801224
+          },
+          {
+            "id": "cue-follow",
+            "return": 0.65,
+            "cue_ig": 0.2606058257681749,
+            "total_ig": 0.6730116670092564,
+            "efe": 3.748301395480123
+          },
+          {
+            "id": "cue-invert",
+            "return": -0.04999999999999999,
+            "cue_ig": 0.2606058257681749,
+            "total_ig": 0.6730116670092564,
+            "efe": 5.8483013954801235
+          },
+          {
+            "id": "cue-always-L",
+            "return": 0.2,
+            "cue_ig": 0.2606058257681749,
+            "total_ig": 0.6730116670092564,
+            "efe": 5.098301395480123
+          },
+          {
+            "id": "cue-always-R",
+            "return": 0.4,
+            "cue_ig": 0.2606058257681749,
+            "total_ig": 0.6730116670092564,
+            "efe": 4.498301395480123
+          }
+        ]
+      }
+    },
+    {
+      "name": "free_and_informative",
+      "input": {
+        "reliability": 1.0,
+        "prior_r": 0.5,
+        "cost": 0.0,
+        "preference_scale": 3.0,
+        "info_weight": 0.0
+      },
+      "expected": {
+        "bayes_reward": "cue-follow",
+        "bayes_info": "cue-follow",
+        "aif": "cue-follow",
+        "info_bonus_cue_only": "cue-follow",
+        "policies": [
+          {
+            "id": "direct-L",
+            "return": 0.5,
+            "cue_ig": -0.0,
+            "total_ig": 0.6931471805599453,
+            "efe": 4.251435743161126
+          },
+          {
+            "id": "direct-R",
+            "return": 0.5,
+            "cue_ig": -0.0,
+            "total_ig": 0.6931471805599453,
+            "efe": 4.251435743161126
+          },
+          {
+            "id": "cue-follow",
+            "return": 1.0,
+            "cue_ig": 0.6931471805599453,
+            "total_ig": 0.6931471805599453,
+            "efe": 2.7514357431611263
+          },
+          {
+            "id": "cue-invert",
+            "return": 0.0,
+            "cue_ig": 0.6931471805599453,
+            "total_ig": 0.6931471805599453,
+            "efe": 5.751435743161126
+          },
+          {
+            "id": "cue-always-L",
+            "return": 0.5,
+            "cue_ig": 0.6931471805599453,
+            "total_ig": 0.6931471805599453,
+            "efe": 4.251435743161126
+          },
+          {
+            "id": "cue-always-R",
+            "return": 0.5,
+            "cue_ig": 0.6931471805599453,
+            "total_ig": 0.6931471805599453,
+            "efe": 4.251435743161126
+          }
+        ]
+      }
+    },
+    {
+      "name": "no_information",
+      "input": {
+        "reliability": 0.5,
+        "prior_r": 0.6,
+        "cost": 0.2,
+        "preference_scale": 3.0,
+        "info_weight": 2.0
+      },
+      "expected": {
+        "bayes_reward": "direct-R",
+        "bayes_info": "direct-R",
+        "aif": "direct-R",
+        "info_bonus_cue_only": "direct-R",
+        "policies": [
+          {
+            "id": "direct-L",
+            "return": 0.4,
+            "cue_ig": -0.0,
+            "total_ig": 0.6730116670092565,
+            "efe": 4.498301395480123
+          },
+          {
+            "id": "direct-R",
+            "return": 0.6,
+            "cue_ig": -0.0,
+            "total_ig": 0.6730116670092565,
+            "efe": 3.8983013954801224
+          },
+          {
+            "id": "cue-follow",
+            "return": 0.3,
+            "cue_ig": 0.0,
+            "total_ig": 0.6730116670092565,
+            "efe": 4.798301395480122
+          },
+          {
+            "id": "cue-invert",
+            "return": 0.3,
+            "cue_ig": 0.0,
+            "total_ig": 0.6730116670092565,
+            "efe": 4.798301395480122
+          },
+          {
+            "id": "cue-always-L",
+            "return": 0.2,
+            "cue_ig": 0.0,
+            "total_ig": 0.6730116670092565,
+            "efe": 5.098301395480123
+          },
+          {
+            "id": "cue-always-R",
+            "return": 0.39999999999999997,
+            "cue_ig": 0.0,
+            "total_ig": 0.6730116670092565,
+            "efe": 4.498301395480122
+          }
+        ]
+      }
+    },
+    {
+      "name": "expensive",
+      "input": {
+        "reliability": 0.85,
+        "prior_r": 0.6,
+        "cost": 0.6,
+        "preference_scale": 3.0,
+        "info_weight": 1.5
+      },
+      "expected": {
+        "bayes_reward": "direct-R",
+        "bayes_info": "direct-R",
+        "aif": "direct-R",
+        "info_bonus_cue_only": "cue-follow",
+        "policies": [
+          {
+            "id": "direct-L",
+            "return": 0.4,
+            "cue_ig": -0.0,
+            "total_ig": 0.6730116670092565,
+            "efe": 4.4338389366591695
+          },
+          {
+            "id": "direct-R",
+            "return": 0.6,
+            "cue_ig": -0.0,
+            "total_ig": 0.6730116670092565,
+            "efe": 3.833838936659169
+          },
+          {
+            "id": "cue-follow",
+            "return": 0.25000000000000006,
+            "cue_ig": 0.2606058257681749,
+            "total_ig": 0.6730116670092564,
+            "efe": 4.88383893665917
+          },
+          {
+            "id": "cue-invert",
+            "return": -0.45,
+            "cue_ig": 0.2606058257681749,
+            "total_ig": 0.6730116670092564,
+            "efe": 6.98383893665917
+          },
+          {
+            "id": "cue-always-L",
+            "return": -0.19999999999999996,
+            "cue_ig": 0.2606058257681749,
+            "total_ig": 0.6730116670092564,
+            "efe": 6.23383893665917
+          },
+          {
+            "id": "cue-always-R",
+            "return": 0.0,
+            "cue_ig": 0.2606058257681749,
+            "total_ig": 0.6730116670092564,
+            "efe": 5.63383893665917
+          }
+        ]
+      }
+    },
+    {
+      "name": "q_after_cue",
+      "input": {
+        "q": [
+          [
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0
+          ]
+        ],
+        "actions": [
+          "cue",
+          "R"
+        ],
+        "side": 1,
+        "cue": 1,
+        "cost": 0.2,
+        "alpha": 0.14
+      },
+      "expected": {
+        "reward": 0.8,
+        "q": [
+          [
+            0.0,
+            -0.008400000000000001
+          ],
+          [
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.14
+          ]
+        ],
+        "cue_exposed": true
+      }
+    },
+    {
+      "name": "q_after_skip",
+      "input": {
+        "q": [
+          [
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0
+          ]
+        ],
+        "actions": [
+          "skip",
+          "L"
+        ],
+        "side": 1,
+        "cue": 1,
+        "cost": 0.2,
+        "alpha": 0.14
+      },
+      "expected": {
+        "reward": 0.0,
+        "q": [
+          [
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0
+          ]
+        ],
+        "cue_exposed": false
+      }
+    }
+  ]
+}

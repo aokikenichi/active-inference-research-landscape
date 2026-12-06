@@ -1,0 +1,34 @@
+[
+  {
+    "id": "mathematical",
+    "label_ja": "数学的成立"
+  },
+  {
+    "id": "conditional",
+    "label_ja": "条件付き支持"
+  },
+  {
+    "id": "empirical",
+    "label_ja": "実証的支持"
+  },
+  {
+    "id": "limited",
+    "label_ja": "限定的支持"
+  },
+  {
+    "id": "contested",
+    "label_ja": "論争中"
+  },
+  {
+    "id": "hypothesis",
+    "label_ja": "理論的仮説"
+  },
+  {
+    "id": "insufficient",
+    "label_ja": "証拠不足"
+  },
+  {
+    "id": "unsupported",
+    "label_ja": "支持されない主張"
+  }
+]

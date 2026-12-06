@@ -1,0 +1,580 @@
+{
+  "rows": [
+    {
+      "prior_r": 0.1,
+      "noise": 0.02,
+      "likelihood": [
+        0.02,
+        0.98
+      ],
+      "posterior": [
+        0.15517241379310345,
+        0.8448275862068966
+      ],
+      "entropy_prior": 0.3250829733914482,
+      "entropy_posterior": 0.43157722083182143,
+      "exact": {
+        "vfe": 2.1541650878757723,
+        "negative_elbo": 2.1541650878757723,
+        "elbo": -2.1541650878757723,
+        "negative_log_evidence": 2.1541650878757723,
+        "posterior_gap": 0.0,
+        "complexity": 1.5300592308514314,
+        "negative_accuracy": 0.6241058570243408
+      },
+      "approx": {
+        "vfe": 3.5228409756170835,
+        "negative_elbo": 3.5228409756170835,
+        "elbo": -3.5228409756170835,
+        "negative_log_evidence": 2.1541650878757723,
+        "posterior_gap": 1.3686758877413112,
+        "complexity": 0.0,
+        "negative_accuracy": 3.5228409756170835
+      }
+    },
+    {
+      "prior_r": 0.1,
+      "noise": 0.1,
+      "likelihood": [
+        0.1,
+        0.9
+      ],
+      "posterior": [
+        0.5,
+        0.5
+      ],
+      "entropy_prior": 0.3250829733914482,
+      "entropy_posterior": 0.6931471805599453,
+      "exact": {
+        "vfe": 1.7147984280919264,
+        "negative_elbo": 1.7147984280919264,
+        "elbo": -1.7147984280919264,
+        "negative_log_evidence": 1.7147984280919266,
+        "posterior_gap": 0.0,
+        "complexity": 0.5108256237659906,
+        "negative_accuracy": 1.203972804325936
+      },
+      "approx": {
+        "vfe": 2.0828626352604234,
+        "negative_elbo": 2.0828626352604243,
+        "elbo": -2.0828626352604243,
+        "negative_log_evidence": 1.7147984280919266,
+        "posterior_gap": 0.3680642071684971,
+        "complexity": 0.0,
+        "negative_accuracy": 2.0828626352604234
+      }
+    },
+    {
+      "prior_r": 0.1,
+      "noise": 0.2,
+      "likelihood": [
+        0.2,
+        0.8
+      ],
+      "posterior": [
+        0.6923076923076924,
+        0.30769230769230776
+      ],
+      "entropy_prior": 0.3250829733914482,
+      "entropy_posterior": 0.6172417697303416,
+      "exact": {
+        "vfe": 1.3470736479666097,
+        "negative_elbo": 1.3470736479666094,
+        "elbo": -1.3470736479666094,
+        "negative_log_evidence": 1.3470736479666092,
+        "posterior_gap": 0.0,
+        "complexity": 0.16418784664632163,
+        "negative_accuracy": 1.182885801320288
+      },
+      "approx": {
+        "vfe": 1.4708084763221112,
+        "negative_elbo": 1.4708084763221114,
+        "elbo": -1.4708084763221114,
+        "negative_log_evidence": 1.3470736479666092,
+        "posterior_gap": 0.12373482835550188,
+        "complexity": 0.0,
+        "negative_accuracy": 1.4708084763221112
+      }
+    },
+    {
+      "prior_r": 0.1,
+      "noise": 0.3,
+      "likelihood": [
+        0.3,
+        0.7
+      ],
+      "posterior": [
+        0.7941176470588235,
+        0.20588235294117643
+      ],
+      "entropy_prior": 0.3250829733914482,
+      "entropy_posterior": 0.5084497473954532,
+      "exact": {
+        "vfe": 1.0788096613719298,
+        "negative_elbo": 1.0788096613719298,
+        "elbo": -1.0788096613719298,
+        "negative_log_evidence": 1.0788096613719298,
+        "posterior_gap": 0.0,
+        "complexity": 0.04928053418453575,
+        "negative_accuracy": 1.029529127187394
+      },
+      "approx": {
+        "vfe": 1.1192430182872157,
+        "negative_elbo": 1.1192430182872157,
+        "elbo": -1.1192430182872157,
+        "negative_log_evidence": 1.0788096613719298,
+        "posterior_gap": 0.040433356915285726,
+        "complexity": 0.0,
+        "negative_accuracy": 1.1192430182872157
+      }
+    },
+    {
+      "prior_r": 0.1,
+      "noise": 0.5,
+      "likelihood": [
+        0.5,
+        0.5
+      ],
+      "posterior": [
+        0.9,
+        0.1
+      ],
+      "entropy_prior": 0.3250829733914482,
+      "entropy_posterior": 0.3250829733914482,
+      "exact": {
+        "vfe": 0.6931471805599453,
+        "negative_elbo": 0.6931471805599453,
+        "elbo": -0.6931471805599453,
+        "negative_log_evidence": 0.6931471805599453,
+        "posterior_gap": 0.0,
+        "complexity": 0.0,
+        "negative_accuracy": 0.6931471805599453
+      },
+      "approx": {
+        "vfe": 0.6931471805599453,
+        "negative_elbo": 0.6931471805599453,
+        "elbo": -0.6931471805599453,
+        "negative_log_evidence": 0.6931471805599453,
+        "posterior_gap": 0.0,
+        "complexity": 0.0,
+        "negative_accuracy": 0.6931471805599453
+      }
+    },
+    {
+      "prior_r": 0.1,
+      "noise": 0.8,
+      "likelihood": [
+        0.8,
+        0.19999999999999996
+      ],
+      "posterior": [
+        0.9729729729729729,
+        0.027027027027027018
+      ],
+      "entropy_prior": 0.3250829733914482,
+      "entropy_posterior": 0.12425083738963096,
+      "exact": {
+        "vfe": 0.30110509278392145,
+        "negative_elbo": 0.30110509278392145,
+        "elbo": -0.30110509278392145,
+        "negative_log_evidence": 0.3011050927839215,
+        "posterior_gap": 0.0,
+        "complexity": 0.04049412630430933,
+        "negative_accuracy": 0.2606109664796121
+      },
+      "approx": {
+        "vfe": 0.3617729874261988,
+        "negative_elbo": 0.36177298742619884,
+        "elbo": -0.36177298742619884,
+        "negative_log_evidence": 0.3011050927839215,
+        "posterior_gap": 0.060667894642277315,
+        "complexity": 0.0,
+        "negative_accuracy": 0.3617729874261988
+      }
+    },
+    {
+      "prior_r": 0.5,
+      "noise": 0.02,
+      "likelihood": [
+        0.02,
+        0.98
+      ],
+      "posterior": [
+        0.02,
+        0.98
+      ],
+      "entropy_prior": 0.6931471805599453,
+      "entropy_posterior": 0.098039113279732,
+      "exact": {
+        "vfe": 0.6931471805599453,
+        "negative_elbo": 0.6931471805599453,
+        "elbo": -0.6931471805599453,
+        "negative_log_evidence": 0.6931471805599453,
+        "posterior_gap": 0.0,
+        "complexity": 0.5951080672802133,
+        "negative_accuracy": 0.098039113279732
+      },
+      "approx": {
+        "vfe": 1.9661128563728327,
+        "negative_elbo": 1.9661128563728325,
+        "elbo": -1.9661128563728325,
+        "negative_log_evidence": 0.6931471805599453,
+        "posterior_gap": 1.2729656758128873,
+        "complexity": 0.0,
+        "negative_accuracy": 1.9661128563728327
+      }
+    },
+    {
+      "prior_r": 0.5,
+      "noise": 0.1,
+      "likelihood": [
+        0.1,
+        0.9
+      ],
+      "posterior": [
+        0.1,
+        0.9
+      ],
+      "entropy_prior": 0.6931471805599453,
+      "entropy_posterior": 0.3250829733914482,
+      "exact": {
+        "vfe": 0.6931471805599453,
+        "negative_elbo": 0.6931471805599453,
+        "elbo": -0.6931471805599453,
+        "negative_log_evidence": 0.6931471805599453,
+        "posterior_gap": 0.0,
+        "complexity": 0.3680642071684971,
+        "negative_accuracy": 0.3250829733914482
+      },
+      "approx": {
+        "vfe": 1.2039728043259361,
+        "negative_elbo": 1.203972804325936,
+        "elbo": -1.203972804325936,
+        "negative_log_evidence": 0.6931471805599453,
+        "posterior_gap": 0.5108256237659906,
+        "complexity": 0.0,
+        "negative_accuracy": 1.203972804325936
+      }
+    },
+    {
+      "prior_r": 0.5,
+      "noise": 0.2,
+      "likelihood": [
+        0.2,
+        0.8
+      ],
+      "posterior": [
+        0.2,
+        0.8
+      ],
+      "entropy_prior": 0.6931471805599453,
+      "entropy_posterior": 0.5004024235381879,
+      "exact": {
+        "vfe": 0.6931471805599453,
+        "negative_elbo": 0.6931471805599454,
+        "elbo": -0.6931471805599454,
+        "negative_log_evidence": 0.6931471805599453,
+        "posterior_gap": 0.0,
+        "complexity": 0.19274475702175747,
+        "negative_accuracy": 0.5004024235381879
+      },
+      "approx": {
+        "vfe": 0.916290731874155,
+        "negative_elbo": 0.9162907318741549,
+        "elbo": -0.9162907318741549,
+        "negative_log_evidence": 0.6931471805599453,
+        "posterior_gap": 0.22314355131420974,
+        "complexity": 0.0,
+        "negative_accuracy": 0.916290731874155
+      }
+    },
+    {
+      "prior_r": 0.5,
+      "noise": 0.3,
+      "likelihood": [
+        0.3,
+        0.7
+      ],
+      "posterior": [
+        0.3,
+        0.7
+      ],
+      "entropy_prior": 0.6931471805599453,
+      "entropy_posterior": 0.6108643020548935,
+      "exact": {
+        "vfe": 0.6931471805599453,
+        "negative_elbo": 0.6931471805599453,
+        "elbo": -0.6931471805599453,
+        "negative_log_evidence": 0.6931471805599453,
+        "posterior_gap": 0.0,
+        "complexity": 0.08228287850505175,
+        "negative_accuracy": 0.6108643020548935
+      },
+      "approx": {
+        "vfe": 0.7803238741323343,
+        "negative_elbo": 0.7803238741323342,
+        "elbo": -0.7803238741323342,
+        "negative_log_evidence": 0.6931471805599453,
+        "posterior_gap": 0.08717669357238894,
+        "complexity": 0.0,
+        "negative_accuracy": 0.7803238741323343
+      }
+    },
+    {
+      "prior_r": 0.5,
+      "noise": 0.5,
+      "likelihood": [
+        0.5,
+        0.5
+      ],
+      "posterior": [
+        0.5,
+        0.5
+      ],
+      "entropy_prior": 0.6931471805599453,
+      "entropy_posterior": 0.6931471805599453,
+      "exact": {
+        "vfe": 0.6931471805599453,
+        "negative_elbo": 0.6931471805599453,
+        "elbo": -0.6931471805599453,
+        "negative_log_evidence": 0.6931471805599453,
+        "posterior_gap": 0.0,
+        "complexity": 0.0,
+        "negative_accuracy": 0.6931471805599453
+      },
+      "approx": {
+        "vfe": 0.6931471805599453,
+        "negative_elbo": 0.6931471805599453,
+        "elbo": -0.6931471805599453,
+        "negative_log_evidence": 0.6931471805599453,
+        "posterior_gap": 0.0,
+        "complexity": 0.0,
+        "negative_accuracy": 0.6931471805599453
+      }
+    },
+    {
+      "prior_r": 0.5,
+      "noise": 0.8,
+      "likelihood": [
+        0.8,
+        0.19999999999999996
+      ],
+      "posterior": [
+        0.8,
+        0.19999999999999996
+      ],
+      "entropy_prior": 0.6931471805599453,
+      "entropy_posterior": 0.5004024235381879,
+      "exact": {
+        "vfe": 0.6931471805599452,
+        "negative_elbo": 0.6931471805599454,
+        "elbo": -0.6931471805599454,
+        "negative_log_evidence": 0.6931471805599453,
+        "posterior_gap": 0.0,
+        "complexity": 0.19274475702175745,
+        "negative_accuracy": 0.5004024235381879
+      },
+      "approx": {
+        "vfe": 0.9162907318741551,
+        "negative_elbo": 0.9162907318741551,
+        "elbo": -0.9162907318741551,
+        "negative_log_evidence": 0.6931471805599453,
+        "posterior_gap": 0.2231435513142098,
+        "complexity": 0.0,
+        "negative_accuracy": 0.9162907318741551
+      }
+    },
+    {
+      "prior_r": 0.8,
+      "noise": 0.02,
+      "likelihood": [
+        0.02,
+        0.98
+      ],
+      "posterior": [
+        0.005076142131979694,
+        0.9949238578680203
+      ],
+      "entropy_prior": 0.5004024235381879,
+      "entropy_posterior": 0.03188152970661097,
+      "exact": {
+        "vfe": 0.23825718912425786,
+        "negative_elbo": 0.23825718912425786,
+        "elbo": -0.23825718912425786,
+        "negative_log_evidence": 0.2382571891242579,
+        "posterior_gap": 0.0,
+        "complexity": 0.1982990488214053,
+        "negative_accuracy": 0.03995814030285259
+      },
+      "approx": {
+        "vfe": 0.7985667669396446,
+        "negative_elbo": 0.7985667669396446,
+        "elbo": -0.7985667669396446,
+        "negative_log_evidence": 0.2382571891242579,
+        "posterior_gap": 0.5603095778153867,
+        "complexity": 0.0,
+        "negative_accuracy": 0.7985667669396446
+      }
+    },
+    {
+      "prior_r": 0.8,
+      "noise": 0.1,
+      "likelihood": [
+        0.1,
+        0.9
+      ],
+      "posterior": [
+        0.027027027027027018,
+        0.9729729729729729
+      ],
+      "entropy_prior": 0.5004024235381879,
+      "entropy_posterior": 0.12425083738963096,
+      "exact": {
+        "vfe": 0.30110509278392145,
+        "negative_elbo": 0.30110509278392145,
+        "elbo": -0.30110509278392145,
+        "negative_log_evidence": 0.3011050927839215,
+        "posterior_gap": 0.0,
+        "complexity": 0.13636012908998119,
+        "negative_accuracy": 0.1647449636939403
+      },
+      "approx": {
+        "vfe": 0.5448054311250701,
+        "negative_elbo": 0.5448054311250701,
+        "elbo": -0.5448054311250701,
+        "negative_log_evidence": 0.3011050927839215,
+        "posterior_gap": 0.2437003383411486,
+        "complexity": 0.0,
+        "negative_accuracy": 0.5448054311250701
+      }
+    },
+    {
+      "prior_r": 0.8,
+      "noise": 0.2,
+      "likelihood": [
+        0.2,
+        0.8
+      ],
+      "posterior": [
+        0.058823529411764684,
+        0.9411764705882353
+      ],
+      "entropy_prior": 0.5004024235381879,
+      "entropy_posterior": 0.22371807606583372,
+      "exact": {
+        "vfe": 0.3856624808119844,
+        "negative_elbo": 0.3856624808119845,
+        "elbo": -0.3856624808119845,
+        "negative_log_evidence": 0.38566248081198445,
+        "posterior_gap": 0.0,
+        "complexity": 0.08097220237307542,
+        "negative_accuracy": 0.3046902784389091
+      },
+      "approx": {
+        "vfe": 0.5004024235381876,
+        "negative_elbo": 0.5004024235381876,
+        "elbo": -0.5004024235381876,
+        "negative_log_evidence": 0.38566248081198445,
+        "posterior_gap": 0.11473994272620322,
+        "complexity": 0.0,
+        "negative_accuracy": 0.5004024235381878
+      }
+    },
+    {
+      "prior_r": 0.8,
+      "noise": 0.3,
+      "likelihood": [
+        0.3,
+        0.7
+      ],
+      "posterior": [
+        0.0967741935483871,
+        0.903225806451613
+      ],
+      "entropy_prior": 0.5004024235381879,
+      "entropy_posterior": 0.3179367802622417,
+      "exact": {
+        "vfe": 0.478035800943,
+        "negative_elbo": 0.478035800943,
+        "elbo": -0.478035800943,
+        "negative_log_evidence": 0.478035800943,
+        "posterior_gap": 0.0,
+        "complexity": 0.039364289870021996,
+        "negative_accuracy": 0.43867151107297797
+      },
+      "approx": {
+        "vfe": 0.5261345160161732,
+        "negative_elbo": 0.5261345160161732,
+        "elbo": -0.5261345160161732,
+        "negative_log_evidence": 0.478035800943,
+        "posterior_gap": 0.048098715073173204,
+        "complexity": 0.0,
+        "negative_accuracy": 0.5261345160161731
+      }
+    },
+    {
+      "prior_r": 0.8,
+      "noise": 0.5,
+      "likelihood": [
+        0.5,
+        0.5
+      ],
+      "posterior": [
+        0.19999999999999996,
+        0.8
+      ],
+      "entropy_prior": 0.5004024235381879,
+      "entropy_posterior": 0.5004024235381879,
+      "exact": {
+        "vfe": 0.6931471805599452,
+        "negative_elbo": 0.6931471805599454,
+        "elbo": -0.6931471805599454,
+        "negative_log_evidence": 0.6931471805599453,
+        "posterior_gap": 0.0,
+        "complexity": 0.0,
+        "negative_accuracy": 0.6931471805599452
+      },
+      "approx": {
+        "vfe": 0.6931471805599452,
+        "negative_elbo": 0.6931471805599454,
+        "elbo": -0.6931471805599454,
+        "negative_log_evidence": 0.6931471805599453,
+        "posterior_gap": 0.0,
+        "complexity": 0.0,
+        "negative_accuracy": 0.6931471805599452
+      }
+    },
+    {
+      "prior_r": 0.8,
+      "noise": 0.8,
+      "likelihood": [
+        0.8,
+        0.19999999999999996
+      ],
+      "posterior": [
+        0.5,
+        0.5
+      ],
+      "entropy_prior": 0.5004024235381879,
+      "entropy_posterior": 0.6931471805599453,
+      "exact": {
+        "vfe": 1.139434283188365,
+        "negative_elbo": 1.1394342831883648,
+        "elbo": -1.1394342831883648,
+        "negative_log_evidence": 1.139434283188365,
+        "posterior_gap": 0.0,
+        "complexity": 0.2231435513142098,
+        "negative_accuracy": 0.9162907318741551
+      },
+      "approx": {
+        "vfe": 1.3321790402101226,
+        "negative_elbo": 1.3321790402101226,
+        "elbo": -1.3321790402101226,
+        "negative_log_evidence": 1.139434283188365,
+        "posterior_gap": 0.19274475702175745,
+        "complexity": 0.0,
+        "negative_accuracy": 1.3321790402101226
+      }
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "bibliographic_link_checks",
+  "type": "array",
+  "items": {
+    "type": "object",
+    "required": [
+      "id",
+      "paper_id",
+      "url",
+      "status"
+    ],
+    "properties": {
+      "check_method": {
+        "type": "string"
+      },
+      "checked_on": {
+        "type": "string"
+      },
+      "id": {
+        "type": "string",
+        "minLength": 1
+      },
+      "observed_title": {
+        "type": "string"
+      },
+      "origin": {
+        "type": "string"
+      },
+      "paper_id": {
+        "type": "string",
+        "minLength": 1
+      },
+      "status": {
+        "type": "string"
+      },
+      "step4_retest": {
+        "type": "boolean"
+      },
+      "type": {
+        "type": "string"
+      },
+      "url": {
+        "type": "string"
+      }
+    },
+    "additionalProperties": false
+  }
+}
