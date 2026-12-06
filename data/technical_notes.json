@@ -1,0 +1,44 @@
+[
+  {
+    "id": "TN-01",
+    "paper_ids": [
+      "AI-P040"
+    ],
+    "evidence_ids": [
+      "AI-E031"
+    ],
+    "claim_ids": [
+      "AI-C029"
+    ],
+    "status": "independently_recomputed",
+    "title_ja": "500回の全種被覆確率"
+  },
+  {
+    "id": "TN-02",
+    "paper_ids": [
+      "AI-P040"
+    ],
+    "evidence_ids": [
+      "AI-E032"
+    ],
+    "claim_ids": [
+      "AI-C031"
+    ],
+    "status": "fixed_version_enumerated_publication_unresolved",
+    "title_ja": "81規則と75写像"
+  },
+  {
+    "id": "TN-03",
+    "paper_ids": [
+      "AI-P040"
+    ],
+    "evidence_ids": [
+      "AI-E033"
+    ],
+    "claim_ids": [
+      "AI-C030"
+    ],
+    "status": "inherited_comparison_reproduction_not_tested",
+    "title_ja": "Fig. 4の反復条件"
+  }
+]

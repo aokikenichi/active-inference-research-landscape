@@ -1,0 +1,546 @@
+[
+  {
+    "id": "CE-001-030",
+    "claim_id": "AI-C001",
+    "evidence_id": "AI-E030",
+    "relation_type": "illustrates",
+    "rationale_ja": "Three-ballで構造情報利得による観測選択を報告。 候補集合と生成構造が前提。人間の推論を対象にした検証は含まない。",
+    "checked_on": "2026-12-06"
+  },
+  {
+    "id": "CE-002-030",
+    "claim_id": "AI-C002",
+    "evidence_id": "AI-E030",
+    "relation_type": "supports",
+    "rationale_ja": "Three-ballで構造情報利得による観測選択を報告。 候補集合と生成構造が前提。人間の推論を対象にした検証は含まない。",
+    "checked_on": "2026-12-06"
+  },
+  {
+    "id": "CE-009-003",
+    "claim_id": "AI-C009",
+    "evidence_id": "AI-E003",
+    "relation_type": "qualified",
+    "rationale_ja": "4データセット中2件で能動推論モデルが優勢と報告。 適合の順位は課題実装と候補モデルに依存する。",
+    "checked_on": "2026-12-06"
+  },
+  {
+    "id": "CE-009-030",
+    "claim_id": "AI-C009",
+    "evidence_id": "AI-E030",
+    "relation_type": "supports",
+    "rationale_ja": "Three-ballで構造情報利得による観測選択を報告。 候補集合と生成構造が前提。人間の推論を対象にした検証は含まない。",
+    "checked_on": "2026-12-06"
+  },
+  {
+    "id": "CE-009-035",
+    "claim_id": "AI-C009",
+    "evidence_id": "AI-E035",
+    "relation_type": "illustrates",
+    "rationale_ja": "文脈獲得の定式化とカテゴリ課題の比較をプレプリントが報告。 原ページの直接取得と独立追試は未確認。",
+    "checked_on": "2026-12-06"
+  },
+  {
+    "id": "CE-010-003",
+    "claim_id": "AI-C010",
+    "evidence_id": "AI-E003",
+    "relation_type": "limits",
+    "rationale_ja": "4データセット中2件で能動推論モデルが優勢と報告。 適合の順位は課題実装と候補モデルに依存する。",
+    "checked_on": "2026-12-06"
+  },
+  {
+    "id": "CE-011-008",
+    "claim_id": "AI-C011",
+    "evidence_id": "AI-E008",
+    "relation_type": "adjacent_context",
+    "rationale_ja": "薬理条件による感覚予測誤差応答の変化を報告。 予測符号化と整合し、方策選択の実装は測っていない。",
+    "checked_on": "2026-12-06"
+  },
+  {
+    "id": "CE-012-005",
+    "claim_id": "AI-C012",
+    "evidence_id": "AI-E005",
+    "relation_type": "adjacent_context",
+    "rationale_ja": "変動性に応じた予測的な注視の変化を報告。 広いベイズ的適応の説明と整合する。",
+    "checked_on": "2026-12-06"
+  },
+  {
+    "id": "CE-013-030",
+    "claim_id": "AI-C013",
+    "evidence_id": "AI-E030",
+    "relation_type": "illustrates",
+    "rationale_ja": "Three-ballで構造情報利得による観測選択を報告。 候補集合と生成構造が前提。人間の推論を対象にした検証は含まない。",
+    "checked_on": "2026-12-06"
+  },
+  {
+    "id": "CE-014-030",
+    "claim_id": "AI-C014",
+    "evidence_id": "AI-E030",
+    "relation_type": "illustrates",
+    "rationale_ja": "Three-ballで構造情報利得による観測選択を報告。 候補集合と生成構造が前提。人間の推論を対象にした検証は含まない。",
+    "checked_on": "2026-12-06"
+  },
+  {
+    "id": "CE-015-030",
+    "claim_id": "AI-C015",
+    "evidence_id": "AI-E030",
+    "relation_type": "supports",
+    "rationale_ja": "Three-ballで構造情報利得による観測選択を報告。 候補集合と生成構造が前提。人間の推論を対象にした検証は含まない。",
+    "checked_on": "2026-12-06"
+  },
+  {
+    "id": "CE-015-032",
+    "claim_id": "AI-C015",
+    "evidence_id": "AI-E032",
+    "relation_type": "limits",
+    "rationale_ja": "静的な列挙で75種類のフィードバック写像が得られた。 本文の79との差の原因と、掲載図を生成した構成は未確定。",
+    "checked_on": "2026-12-06"
+  },
+  {
+    "id": "CE-016-030",
+    "claim_id": "AI-C016",
+    "evidence_id": "AI-E030",
+    "relation_type": "limits",
+    "rationale_ja": "Three-ballで構造情報利得による観測選択を報告。 候補集合と生成構造が前提。人間の推論を対象にした検証は含まない。",
+    "checked_on": "2026-12-06"
+  },
+  {
+    "id": "CE-017-021",
+    "claim_id": "AI-C017",
+    "evidence_id": "AI-E021",
+    "relation_type": "supports",
+    "rationale_ja": "人型ロボットでその課題内の逐次学習を報告。 課題とアーキテクチャが限定される。",
+    "checked_on": "2026-12-06"
+  },
+  {
+    "id": "CE-017-022",
+    "claim_id": "AI-C017",
+    "evidence_id": "AI-E022",
+    "relation_type": "supports",
+    "rationale_ja": "シミュレーションと物理実験で目標指向動作を報告。 他の強力な制御手法との汎用比較は限定的。",
+    "checked_on": "2026-12-06"
+  },
+  {
+    "id": "CE-017-023",
+    "claim_id": "AI-C017",
+    "evidence_id": "AI-E023",
+    "relation_type": "supports",
+    "rationale_ja": "iCubで到達・追跡における動作を報告。 性能の一般性と独立追試を未確認。",
+    "checked_on": "2026-12-06"
+  },
+  {
+    "id": "CE-017-025",
+    "claim_id": "AI-C017",
+    "evidence_id": "AI-E025",
+    "relation_type": "supports",
+    "rationale_ja": "実機の操作課題で提案手法と比較条件の差を報告。 単一研究の課題設定に依存。率の集計と分母は保留。",
+    "checked_on": "2026-12-06"
+  },
+  {
+    "id": "CE-017-026",
+    "claim_id": "AI-C017",
+    "evidence_id": "AI-E026",
+    "relation_type": "supports",
+    "rationale_ja": "実機で選好に応じた操作と探索を報告。 対象課題の範囲での工学的実演。",
+    "checked_on": "2026-12-06"
+  },
+  {
+    "id": "CE-017-028",
+    "claim_id": "AI-C017",
+    "evidence_id": "AI-E028",
+    "relation_type": "supports",
+    "rationale_ja": "著者は動的な操作と摂動への対応を報告。 選択した課題の結果。詳細な試行数と広範な比較は未確認。",
+    "checked_on": "2026-12-06"
+  },
+  {
+    "id": "CE-017-036",
+    "claim_id": "AI-C017",
+    "evidence_id": "AI-E036",
+    "relation_type": "adjacent_context",
+    "rationale_ja": "模擬PR2で到達を評価し、固有感覚側へのノイズの影響が大きいと報告。 7自由度のシミュレーション。実機での一般化は未検証。",
+    "checked_on": "2026-12-06"
+  },
+  {
+    "id": "CE-018-024",
+    "claim_id": "AI-C018",
+    "evidence_id": "AI-E024",
+    "relation_type": "limits",
+    "rationale_ja": "未観測のターゲットに向けた探索動作を報告。 実機への転移評価はこの記録の範囲外。",
+    "checked_on": "2026-12-06"
+  },
+  {
+    "id": "CE-018-025",
+    "claim_id": "AI-C018",
+    "evidence_id": "AI-E025",
+    "relation_type": "limits",
+    "rationale_ja": "実機の操作課題で提案手法と比較条件の差を報告。 単一研究の課題設定に依存。率の集計と分母は保留。",
+    "checked_on": "2026-12-06"
+  },
+  {
+    "id": "CE-018-026",
+    "claim_id": "AI-C018",
+    "evidence_id": "AI-E026",
+    "relation_type": "limits",
+    "rationale_ja": "実機で選好に応じた操作と探索を報告。 対象課題の範囲での工学的実演。",
+    "checked_on": "2026-12-06"
+  },
+  {
+    "id": "CE-018-027",
+    "claim_id": "AI-C018",
+    "evidence_id": "AI-E027",
+    "relation_type": "limits",
+    "rationale_ja": "著者が実環境・模擬環境でのナビゲーション比較を報告。 プレプリント。独立検証は未確認。",
+    "checked_on": "2026-12-06"
+  },
+  {
+    "id": "CE-018-036",
+    "claim_id": "AI-C018",
+    "evidence_id": "AI-E036",
+    "relation_type": "limits",
+    "rationale_ja": "模擬PR2で到達を評価し、固有感覚側へのノイズの影響が大きいと報告。 7自由度のシミュレーション。実機での一般化は未検証。",
+    "checked_on": "2026-12-06"
+  },
+  {
+    "id": "CE-019-001",
+    "claim_id": "AI-C019",
+    "evidence_id": "AI-E001",
+    "relation_type": "qualified",
+    "rationale_ja": "モデルから推定した確かさと中脳BOLDの関連を報告した。 ドーパミンの直接測定や因果操作を含まない。",
+    "checked_on": "2026-12-06"
+  },
+  {
+    "id": "CE-019-002",
+    "claim_id": "AI-C019",
+    "evidence_id": "AI-E002",
+    "relation_type": "limits",
+    "rationale_ja": "PET指標が両モデルのパラメータと関連した。研究内の全体的な適合比較ではRLが優勢。 PETは一部参加者。推定パラメータの一意性と神経機構は別問題。",
+    "checked_on": "2026-12-06"
+  },
+  {
+    "id": "CE-019-007",
+    "claim_id": "AI-C019",
+    "evidence_id": "AI-E007",
+    "relation_type": "qualified",
+    "rationale_ja": "モデル変数と事象関連電位の対応を報告。 モデル選択や別課題への一般化は未確認。",
+    "checked_on": "2026-12-06"
+  },
+  {
+    "id": "CE-019-008",
+    "claim_id": "AI-C019",
+    "evidence_id": "AI-E008",
+    "relation_type": "adjacent_context",
+    "rationale_ja": "薬理条件による感覚予測誤差応答の変化を報告。 予測符号化と整合し、方策選択の実装は測っていない。",
+    "checked_on": "2026-12-06"
+  },
+  {
+    "id": "CE-019-020",
+    "claim_id": "AI-C019",
+    "evidence_id": "AI-E020",
+    "relation_type": "limits",
+    "rationale_ja": "交互走行課題と回路機能に対応するシミュレーションを報告。 直接の神経機構テストは未実施。",
+    "checked_on": "2026-12-06"
+  },
+  {
+    "id": "CE-020-001",
+    "claim_id": "AI-C020",
+    "evidence_id": "AI-E001",
+    "relation_type": "illustrates",
+    "rationale_ja": "モデルから推定した確かさと中脳BOLDの関連を報告した。 ドーパミンの直接測定や因果操作を含まない。",
+    "checked_on": "2026-12-06"
+  },
+  {
+    "id": "CE-020-002",
+    "claim_id": "AI-C020",
+    "evidence_id": "AI-E002",
+    "relation_type": "limits",
+    "rationale_ja": "PET指標が両モデルのパラメータと関連した。研究内の全体的な適合比較ではRLが優勢。 PETは一部参加者。推定パラメータの一意性と神経機構は別問題。",
+    "checked_on": "2026-12-06"
+  },
+  {
+    "id": "CE-020-004",
+    "claim_id": "AI-C020",
+    "evidence_id": "AI-E004",
+    "relation_type": "illustrates",
+    "rationale_ja": "モデルが感覚信頼性に応じた挙動を説明できると報告。 ベイズ的手がかり統合でも類似の予測が可能。",
+    "checked_on": "2026-12-06"
+  },
+  {
+    "id": "CE-020-010",
+    "claim_id": "AI-C020",
+    "evidence_id": "AI-E010",
+    "relation_type": "adjacent_context",
+    "rationale_ja": "神経調節系ごとに異なる行動・モデル推定量への影響を報告。 数理上の精度と伝達物質には多対多の関係があり得る。",
+    "checked_on": "2026-12-06"
+  },
+  {
+    "id": "CE-020-012",
+    "claim_id": "AI-C020",
+    "evidence_id": "AI-E012",
+    "relation_type": "illustrates",
+    "rationale_ja": "モデルと脳波の対応を報告。 小標本。個々の潜在変数を安定して識別できるかが課題。",
+    "checked_on": "2026-12-06"
+  },
+  {
+    "id": "CE-020-013",
+    "claim_id": "AI-C020",
+    "evidence_id": "AI-E013",
+    "relation_type": "illustrates",
+    "rationale_ja": "行動とEEG・fNIRSの異なる応答を報告。 モデル回復と独立追試を未確認。",
+    "checked_on": "2026-12-06"
+  },
+  {
+    "id": "CE-021-015",
+    "claim_id": "AI-C021",
+    "evidence_id": "AI-E015",
+    "relation_type": "supports",
+    "rationale_ja": "人間の海馬活動と将来を含む地図のモデルが整合した。 類似する予測表現や別モデルも比較対象。",
+    "checked_on": "2026-12-06"
+  },
+  {
+    "id": "CE-021-016",
+    "claim_id": "AI-C021",
+    "evidence_id": "AI-E016",
+    "relation_type": "supports",
+    "rationale_ja": "視覚野と海馬でサクセサ表象に沿う信号を報告。 fMRIの類似性から実装の一意性までは決まらない。",
+    "checked_on": "2026-12-06"
+  },
+  {
+    "id": "CE-021-017",
+    "claim_id": "AI-C021",
+    "evidence_id": "AI-E017",
+    "relation_type": "context",
+    "rationale_ja": "海馬と前頭前野で異なる予測範囲を報告。 脳活動の相関的な解析。",
+    "checked_on": "2026-12-06"
+  },
+  {
+    "id": "CE-021-018",
+    "claim_id": "AI-C021",
+    "evidence_id": "AI-E018",
+    "relation_type": "context",
+    "rationale_ja": "予測誤差に対応する表現から予測に対応する表現への変化を報告。 予測処理一般と整合し、特定の方策モデルの検証は範囲外。",
+    "checked_on": "2026-12-06"
+  },
+  {
+    "id": "CE-021-019",
+    "claim_id": "AI-C021",
+    "evidence_id": "AI-E019",
+    "relation_type": "alternative",
+    "rationale_ja": "TEMで構造一般化と記録データとの対応が報告された。 脳が同一のネットワークを実装するかは別問題。",
+    "checked_on": "2026-12-06"
+  },
+  {
+    "id": "CE-022-019",
+    "claim_id": "AI-C022",
+    "evidence_id": "AI-E019",
+    "relation_type": "limits",
+    "rationale_ja": "TEMで構造一般化と記録データとの対応が報告された。 脳が同一のネットワークを実装するかは別問題。",
+    "checked_on": "2026-12-06"
+  },
+  {
+    "id": "CE-022-020",
+    "claim_id": "AI-C022",
+    "evidence_id": "AI-E020",
+    "relation_type": "alternative",
+    "rationale_ja": "交互走行課題と回路機能に対応するシミュレーションを報告。 直接の神経機構テストは未実施。",
+    "checked_on": "2026-12-06"
+  },
+  {
+    "id": "CE-023-034",
+    "claim_id": "AI-C023",
+    "evidence_id": "AI-E034",
+    "relation_type": "contrast",
+    "rationale_ja": "行動条件付きV-JEPA 2-ACでFrankaアームの画像目標計画を実演。 世界モデルの比較例。能動推論の実証には使わない。",
+    "checked_on": "2026-12-06"
+  },
+  {
+    "id": "CE-024-026",
+    "claim_id": "AI-C024",
+    "evidence_id": "AI-E026",
+    "relation_type": "illustrates",
+    "rationale_ja": "実機で選好に応じた操作と探索を報告。 対象課題の範囲での工学的実演。",
+    "checked_on": "2026-12-06"
+  },
+  {
+    "id": "CE-024-034",
+    "claim_id": "AI-C024",
+    "evidence_id": "AI-E034",
+    "relation_type": "adjacent_context",
+    "rationale_ja": "行動条件付きV-JEPA 2-ACでFrankaアームの画像目標計画を実演。 世界モデルの比較例。能動推論の実証には使わない。",
+    "checked_on": "2026-12-06"
+  },
+  {
+    "id": "CE-027-024",
+    "claim_id": "AI-C027",
+    "evidence_id": "AI-E024",
+    "relation_type": "illustrates",
+    "rationale_ja": "未観測のターゲットに向けた探索動作を報告。 実機への転移評価はこの記録の範囲外。",
+    "checked_on": "2026-12-06"
+  },
+  {
+    "id": "CE-027-034",
+    "claim_id": "AI-C027",
+    "evidence_id": "AI-E034",
+    "relation_type": "adjacent_context",
+    "rationale_ja": "行動条件付きV-JEPA 2-ACでFrankaアームの画像目標計画を実演。 世界モデルの比較例。能動推論の実証には使わない。",
+    "checked_on": "2026-12-06"
+  },
+  {
+    "id": "CE-027-035",
+    "claim_id": "AI-C027",
+    "evidence_id": "AI-E035",
+    "relation_type": "adjacent_context",
+    "rationale_ja": "文脈獲得の定式化とカテゴリ課題の比較をプレプリントが報告。 原ページの直接取得と独立追試は未確認。",
+    "checked_on": "2026-12-06"
+  },
+  {
+    "id": "CE-029-031",
+    "claim_id": "AI-C029",
+    "evidence_id": "AI-E031",
+    "relation_type": "supports",
+    "rationale_ja": "独立一様仮定では指定一組 99.045%、全108種 34.637%。 一様抽出を前提とした独立の組合せ計算。",
+    "checked_on": "2026-12-06"
+  },
+  {
+    "id": "CE-030-033",
+    "claim_id": "AI-C030",
+    "evidence_id": "AI-E033",
+    "relation_type": "supports_scoped_comparison",
+    "rationale_ja": "Fig. 4図注とコードの反復条件を比較し、64×32と64×64を記録した。 MATLABを実行しておらず、実際の図生成条件は不明。",
+    "checked_on": "2026-12-06"
+  },
+  {
+    "id": "CE-031-032",
+    "claim_id": "AI-C031",
+    "evidence_id": "AI-E032",
+    "relation_type": "supports_scoped_comparison",
+    "rationale_ja": "静的な列挙で75種類のフィードバック写像が得られた。 本文の79との差の原因と、掲載図を生成した構成は未確定。",
+    "checked_on": "2026-12-06"
+  },
+  {
+    "id": "CE-032-008",
+    "claim_id": "AI-C032",
+    "evidence_id": "AI-E008",
+    "relation_type": "supports",
+    "rationale_ja": "薬理条件による感覚予測誤差応答の変化を報告。 予測符号化と整合し、方策選択の実装は測っていない。",
+    "checked_on": "2026-12-06"
+  },
+  {
+    "id": "CE-032-009",
+    "claim_id": "AI-C032",
+    "evidence_id": "AI-E009",
+    "relation_type": "supports",
+    "rationale_ja": "ガランタミン条件でベイズ的信念更新に関わる行動の変化を報告。 注意に関する一般的なベイズモデルも候補。",
+    "checked_on": "2026-12-06"
+  },
+  {
+    "id": "CE-032-010",
+    "claim_id": "AI-C032",
+    "evidence_id": "AI-E010",
+    "relation_type": "supports",
+    "rationale_ja": "神経調節系ごとに異なる行動・モデル推定量への影響を報告。 数理上の精度と伝達物質には多対多の関係があり得る。",
+    "checked_on": "2026-12-06"
+  },
+  {
+    "id": "CE-032-011",
+    "claim_id": "AI-C032",
+    "evidence_id": "AI-E011",
+    "relation_type": "supports",
+    "rationale_ja": "薬理操作と感覚表現の精度指標を比較し、ゲインの説明を提案。 能動推論の方策計算そのものを介入対象としていない。",
+    "checked_on": "2026-12-06"
+  },
+  {
+    "id": "CE-032-038",
+    "claim_id": "AI-C032",
+    "evidence_id": "AI-E038",
+    "relation_type": "supports",
+    "rationale_ja": "ラットの聴覚皮質で操作に応じた予測誤差指標の変化を報告。 感覚予測誤差の構成要素に関する結果。行動方策の検証は範囲外。",
+    "checked_on": "2026-12-06"
+  },
+  {
+    "id": "CE-033-001",
+    "claim_id": "AI-C033",
+    "evidence_id": "AI-E001",
+    "relation_type": "limits",
+    "rationale_ja": "モデルから推定した確かさと中脳BOLDの関連を報告した。 ドーパミンの直接測定や因果操作を含まない。",
+    "checked_on": "2026-12-06"
+  },
+  {
+    "id": "CE-033-002",
+    "claim_id": "AI-C033",
+    "evidence_id": "AI-E002",
+    "relation_type": "limits",
+    "rationale_ja": "PET指標が両モデルのパラメータと関連した。研究内の全体的な適合比較ではRLが優勢。 PETは一部参加者。推定パラメータの一意性と神経機構は別問題。",
+    "checked_on": "2026-12-06"
+  },
+  {
+    "id": "CE-033-010",
+    "claim_id": "AI-C033",
+    "evidence_id": "AI-E010",
+    "relation_type": "limits",
+    "rationale_ja": "神経調節系ごとに異なる行動・モデル推定量への影響を報告。 数理上の精度と伝達物質には多対多の関係があり得る。",
+    "checked_on": "2026-12-06"
+  },
+  {
+    "id": "CE-033-037",
+    "claim_id": "AI-C033",
+    "evidence_id": "AI-E037",
+    "relation_type": "limits",
+    "rationale_ja": "動物課題で、不確実性下の予測誤差に対応する信号を報告。 方策事後分布の精度を直接測った研究は対象外。",
+    "checked_on": "2026-12-06"
+  },
+  {
+    "id": "CE-033-038",
+    "claim_id": "AI-C033",
+    "evidence_id": "AI-E038",
+    "relation_type": "limits",
+    "rationale_ja": "ラットの聴覚皮質で操作に応じた予測誤差指標の変化を報告。 感覚予測誤差の構成要素に関する結果。行動方策の検証は範囲外。",
+    "checked_on": "2026-12-06"
+  },
+  {
+    "id": "CE-034-030",
+    "claim_id": "AI-C034",
+    "evidence_id": "AI-E030",
+    "relation_type": "limits_scope",
+    "rationale_ja": "Three-ballで構造情報利得による観測選択を報告。 候補集合と生成構造が前提。人間の推論を対象にした検証は含まない。",
+    "checked_on": "2026-12-06"
+  },
+  {
+    "id": "CE-035-002",
+    "claim_id": "AI-C035",
+    "evidence_id": "AI-E002",
+    "relation_type": "illustrates",
+    "rationale_ja": "PET指標が両モデルのパラメータと関連した。研究内の全体的な適合比較ではRLが優勢。 PETは一部参加者。推定パラメータの一意性と神経機構は別問題。",
+    "checked_on": "2026-12-06"
+  },
+  {
+    "id": "CE-035-003",
+    "claim_id": "AI-C035",
+    "evidence_id": "AI-E003",
+    "relation_type": "illustrates",
+    "rationale_ja": "4データセット中2件で能動推論モデルが優勢と報告。 適合の順位は課題実装と候補モデルに依存する。",
+    "checked_on": "2026-12-06"
+  },
+  {
+    "id": "CE-036-029",
+    "claim_id": "AI-C036",
+    "evidence_id": "AI-E029",
+    "relation_type": "supports",
+    "rationale_ja": "14名のデータに対し、共同カテゴリ判断の過程をモデル化した。 少人数で課題が限定され、社会認知一般との距離がある。",
+    "checked_on": "2026-12-06"
+  },
+  {
+    "id": "CE-012-006",
+    "claim_id": "AI-C012",
+    "evidence_id": "AI-E006",
+    "relation_type": "adjacent_context",
+    "rationale_ja": "瞳孔とモデル変数の対応はベイズ的知覚との接点を持つ。方策計算の証拠とは区別する。",
+    "checked_on": "2026-12-06"
+  },
+  {
+    "id": "CE-019-014",
+    "claim_id": "AI-C019",
+    "evidence_id": "AI-E014",
+    "relation_type": "limits",
+    "rationale_ja": "群間のモデル推定量の違いから脳の計算機構や臨床的妥当性は確定しない。",
+    "checked_on": "2026-12-06"
+  }
+]

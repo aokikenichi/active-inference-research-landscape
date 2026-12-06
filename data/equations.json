@@ -1,0 +1,1924 @@
+[
+  {
+    "id": "EQ-001",
+    "title_en": "Conditional probability",
+    "title_ja": "条件付き確率",
+    "level": 1,
+    "problem_ja": "条件を知った後に候補集合を絞る",
+    "intuition_ja": "尤度と事後の向きを区別する。同時確率0.2、p(b)=0.5なら0.4。",
+    "latex": "p(a\\mid b)=p(a,b)/p(b)",
+    "symbols_ja": "a,b=事象",
+    "derivation_ja": "積の法則をp(a｜b)について解く。",
+    "conditions_ja": "p(b)>0。",
+    "example_ja": "同時確率0.2、p(b)=0.5なら0.4。",
+    "active_inference_role_ja": "尤度と事後の向きを区別する。",
+    "ai_relationship_ja": "分類器が出すクラス確率は条件付き。",
+    "related_equation_ids": [],
+    "domain_ids": [
+      "R03"
+    ],
+    "paper_ids": [
+      "AI-P019"
+    ],
+    "sources": [
+      {
+        "paper_id": "AI-P019",
+        "location": "§2（生成モデル）",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/35340847/"
+      }
+    ],
+    "difficulty": "Entry",
+    "misconception_ja": "尤度を事後と読み替える。",
+    "verification": "derivation_or_source_review",
+    "evidence_type": "Definition / derivation",
+    "experiment_ids": [],
+    "checked_on": "2026-12-05",
+    "lab_ids": [],
+    "concept_ids": []
+  },
+  {
+    "id": "EQ-002",
+    "title_en": "Bayes' rule",
+    "title_ja": "ベイズの定理",
+    "level": 1,
+    "problem_ja": "観測後の信念を求める",
+    "intuition_ja": "状態・モデル・パラメータに同じ更新原理。p(R)=0.5、右表示の尤度0.8/0.2ならp(R｜右表示)=0.8。",
+    "latex": "p(s\\mid o)=\\frac{p(o\\mid s)p(s)}{\\sum_x p(o\\mid x)p(x)}",
+    "symbols_ja": "s,x=候補状態、o=観測",
+    "derivation_ja": "積の法則を両向きに書き、観測の確率で割る。",
+    "conditions_ja": "観測の周辺確率が正。",
+    "example_ja": "p(R)=0.5、右表示の尤度0.8/0.2ならp(R｜右表示)=0.8。",
+    "active_inference_role_ja": "状態・モデル・パラメータに同じ更新原理。",
+    "ai_relationship_ja": "ナイーブベイズ、ベイズフィルタ。",
+    "related_equation_ids": [
+      "EQ-001"
+    ],
+    "domain_ids": [
+      "R03"
+    ],
+    "paper_ids": [
+      "AI-P019",
+      "AI-P040"
+    ],
+    "sources": [
+      {
+        "paper_id": "AI-P019",
+        "location": "状態推論節",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/35340847/"
+      },
+      {
+        "paper_id": "AI-P040",
+        "location": "Eq. 9",
+        "url": "https://www.nature.com/articles/s41467-026-77209-5"
+      }
+    ],
+    "difficulty": "Entry",
+    "misconception_ja": "事前と尤度の積の総和を1にする必要がある。",
+    "verification": "numerical_check_see_experiment",
+    "evidence_type": "Definition / derivation",
+    "experiment_ids": [
+      "EXP01",
+      "EXP03",
+      "EXP05",
+      "EXP06"
+    ],
+    "checked_on": "2026-12-05",
+    "lab_ids": [
+      "LAB-01"
+    ],
+    "concept_ids": [
+      "AI-G022",
+      "AI-G035",
+      "AI-G036",
+      "AI-G041"
+    ]
+  },
+  {
+    "id": "EQ-003",
+    "title_en": "Marginalisation",
+    "title_ja": "周辺化",
+    "level": 1,
+    "problem_ja": "関心外の変数を消去する",
+    "intuition_ja": "モデル証拠と将来観測分布の計算。0.8×0.25+0.2×0.75=0.35。",
+    "latex": "p(o)=\\sum_s p(o,s)=\\sum_s p(o\\mid s)p(s)",
+    "symbols_ja": "s=離散潜在状態、o=観測",
+    "derivation_ja": "事象{o,s}を排反なsで分割し加算する。連続なら積分。",
+    "conditions_ja": "列の支持をすべて列挙。",
+    "example_ja": "0.8×0.25+0.2×0.75=0.35。",
+    "active_inference_role_ja": "モデル証拠と将来観測分布の計算。",
+    "ai_relationship_ja": "混合モデル、確率的分類。",
+    "related_equation_ids": [
+      "EQ-001"
+    ],
+    "domain_ids": [
+      "R03"
+    ],
+    "paper_ids": [
+      "AI-P055",
+      "AI-P019"
+    ],
+    "sources": [
+      {
+        "paper_id": "AI-P055",
+        "location": "§2.1",
+        "url": "https://www.tandfonline.com/doi/full/10.1080/01621459.2017.1285773"
+      },
+      {
+        "paper_id": "AI-P019",
+        "location": "生成モデル節",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/35340847/"
+      }
+    ],
+    "difficulty": "Entry",
+    "misconception_ja": "最頻状態の尤度だけで代表させる。",
+    "verification": "derivation_or_source_review",
+    "evidence_type": "Definition / derivation",
+    "experiment_ids": [],
+    "checked_on": "2026-12-05",
+    "lab_ids": [],
+    "concept_ids": []
+  },
+  {
+    "id": "EQ-004",
+    "title_en": "Entropy and surprisal",
+    "title_ja": "エントロピーと自己情報量",
+    "level": 1,
+    "problem_ja": "一つの結果の意外さと分布全体の不確実性を区別する",
+    "intuition_ja": "曖昧性、感覚驚き、モデルエントロピー。公平な2値ではどちらの自己情報量もHもln 2。",
+    "latex": "-\\ln q(o),\\qquad H(Q)=-\\sum_o q(o)\\ln q(o)",
+    "symbols_ja": "Q=分布、q(o)=その確率質量",
+    "derivation_ja": "独立な結果の確率は掛け算なので、自己情報量は負の対数により加法的。平均をとるとエントロピー。",
+    "conditions_ja": "離散分布、0 ln 0=0。自然対数でnats。",
+    "example_ja": "公平な2値ではどちらの自己情報量もHもln 2。",
+    "active_inference_role_ja": "曖昧性、感覚驚き、モデルエントロピー。",
+    "ai_relationship_ja": "情報量を特徴表現・方策の評価に利用。",
+    "related_equation_ids": [
+      "EQ-001",
+      "EQ-003"
+    ],
+    "domain_ids": [
+      "R03"
+    ],
+    "paper_ids": [
+      "AI-P018",
+      "AI-P016"
+    ],
+    "sources": [
+      {
+        "paper_id": "AI-P018",
+        "location": "背景・VFE",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/33400900/"
+      },
+      {
+        "paper_id": "AI-P016",
+        "location": "Appendix A",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7732703/"
+      }
+    ],
+    "difficulty": "Entry",
+    "misconception_ja": "単一観測で事後エントロピーが必ず減る。",
+    "verification": "numerical_check_see_experiment",
+    "evidence_type": "Definition / derivation",
+    "experiment_ids": [
+      "EXP01",
+      "EXP05",
+      "EXP06"
+    ],
+    "checked_on": "2026-12-05",
+    "lab_ids": [
+      "LAB-01"
+    ],
+    "concept_ids": [
+      "AI-G026"
+    ]
+  },
+  {
+    "id": "EQ-005",
+    "title_en": "KL divergence",
+    "title_ja": "KLダイバージェンス",
+    "level": 1,
+    "problem_ja": "基準分布に対するズレを測る",
+    "intuition_ja": "変分ギャップ・リスク・情報利得の共通部品。KL([0.5,0.5]∥[0.8,0.2])≈0.223。",
+    "latex": "D_{\\rm KL}(Q\\Vert P)=\\sum_z q(z)\\ln\\frac{q(z)}{p(z)}\\ge0",
+    "symbols_ja": "z=支持集合の要素、P=参照分布",
+    "derivation_ja": "−lnの凸性にJensenを適用。またはGibbs不等式。",
+    "conditions_ja": "有限値にはQの支持をPが覆う。対称性は一般にない。",
+    "example_ja": "KL([0.5,0.5]∥[0.8,0.2])≈0.223。",
+    "active_inference_role_ja": "変分ギャップ・リスク・情報利得の共通部品。",
+    "ai_relationship_ja": "変分推論、正則化、方策比較。",
+    "related_equation_ids": [
+      "EQ-004"
+    ],
+    "domain_ids": [
+      "R03"
+    ],
+    "paper_ids": [
+      "AI-P055",
+      "AI-P040"
+    ],
+    "sources": [
+      {
+        "paper_id": "AI-P055",
+        "location": "§2.1–2.2",
+        "url": "https://www.tandfonline.com/doi/full/10.1080/01621459.2017.1285773"
+      },
+      {
+        "paper_id": "AI-P040",
+        "location": "Eq. 1",
+        "url": "https://www.nature.com/articles/s41467-026-77209-5"
+      }
+    ],
+    "difficulty": "Entry",
+    "misconception_ja": "距離の公理を満たすと解釈する。",
+    "verification": "numerical_check_see_experiment",
+    "evidence_type": "Definition / derivation",
+    "experiment_ids": [
+      "EXP01",
+      "EXP02"
+    ],
+    "checked_on": "2026-12-05",
+    "lab_ids": [],
+    "concept_ids": [
+      "AI-G025"
+    ]
+  },
+  {
+    "id": "EQ-006",
+    "title_en": "Mutual information and expected information gain",
+    "title_ja": "相互情報量と期待情報利得",
+    "level": 1,
+    "problem_ja": "どの観測が未知量の識別に役立つか測る",
+    "intuition_ja": "状態・パラメータ・構造の探索価値。2値公平、正答率0.8のセンサーなら約0.193 nats。",
+    "latex": "I(Z;O)=\\mathbb E_{q(o)}D_{\\rm KL}(q(z\\mid o)\\Vert q(z))=H(O)-H(O\\mid Z)",
+    "symbols_ja": "Z=未知量、O=未来の観測",
+    "derivation_ja": "同時分布の比q(z,o)/(q(z)q(o))を条件付き確率に置換。",
+    "conditions_ja": "全項を同一の同時分布で計算。",
+    "example_ja": "2値公平、正答率0.8のセンサーなら約0.193 nats。",
+    "active_inference_role_ja": "状態・パラメータ・構造の探索価値。",
+    "ai_relationship_ja": "ベイズ実験計画、情報報酬。",
+    "related_equation_ids": [
+      "EQ-002",
+      "EQ-003",
+      "EQ-004",
+      "EQ-005"
+    ],
+    "domain_ids": [
+      "R03"
+    ],
+    "paper_ids": [
+      "AI-P056",
+      "AI-P040"
+    ],
+    "sources": [
+      {
+        "paper_id": "AI-P056",
+        "location": "§§2–3",
+        "url": "https://doi.org/10.1214/aoms/1177728069"
+      },
+      {
+        "paper_id": "AI-P040",
+        "location": "Eq. 2",
+        "url": "https://www.nature.com/articles/s41467-026-77209-5"
+      }
+    ],
+    "difficulty": "Entry",
+    "misconception_ja": "サンプル1個のエントロピー差を期待値と混同する。",
+    "verification": "numerical_check_see_experiment",
+    "evidence_type": "Definition / derivation",
+    "experiment_ids": [
+      "EXP02",
+      "EXP05",
+      "EXP06"
+    ],
+    "checked_on": "2026-12-05",
+    "lab_ids": [
+      "LAB-05",
+      "LAB-06"
+    ],
+    "concept_ids": [
+      "AI-G014",
+      "AI-G017"
+    ]
+  },
+  {
+    "id": "EQ-007",
+    "title_en": "Generative model and model evidence",
+    "title_ja": "確率的生成モデルとモデル証拠",
+    "level": 2,
+    "problem_ja": "観測の原因とその出やすさを記述する",
+    "intuition_ja": "知覚・学習・構造比較の共通モデル。成功率θの事前がUniformなら1成功の証拠は1/2。",
+    "latex": "p(o,z\\mid m)=p(o\\mid z,m)p(z\\mid m),\\quad p(o\\mid m)=\\int p(o,z\\mid m)\\,dz",
+    "symbols_ja": "z=潜在量、m=モデル、o=観測",
+    "derivation_ja": "同時密度を尤度と事前に因数分解し、潜在量を積分。",
+    "conditions_ja": "確率モデルとして正規化済み。",
+    "example_ja": "成功率θの事前がUniformなら1成功の証拠は1/2。",
+    "active_inference_role_ja": "知覚・学習・構造比較の共通モデル。",
+    "ai_relationship_ja": "潜在変数モデル、VAE、モデル比較。",
+    "related_equation_ids": [
+      "EQ-002",
+      "EQ-003"
+    ],
+    "domain_ids": [
+      "R03"
+    ],
+    "paper_ids": [
+      "AI-P055",
+      "AI-P040"
+    ],
+    "sources": [
+      {
+        "paper_id": "AI-P055",
+        "location": "§2.1",
+        "url": "https://www.tandfonline.com/doi/full/10.1080/01621459.2017.1285773"
+      },
+      {
+        "paper_id": "AI-P040",
+        "location": "Eqs. 1,7",
+        "url": "https://www.nature.com/articles/s41467-026-77209-5"
+      }
+    ],
+    "difficulty": "Entry",
+    "misconception_ja": "モデル証拠を最尤値に置き換える。",
+    "verification": "numerical_check_see_experiment",
+    "evidence_type": "Definition / derivation",
+    "experiment_ids": [
+      "EXP01",
+      "EXP06"
+    ],
+    "checked_on": "2026-12-05",
+    "lab_ids": [],
+    "concept_ids": [
+      "AI-G006"
+    ]
+  },
+  {
+    "id": "EQ-008",
+    "title_en": "Posterior and variational distribution",
+    "title_ja": "事後分布と変分分布",
+    "level": 2,
+    "problem_ja": "難しい事後を計算しやすい族で近似する",
+    "intuition_ja": "大きな因子グラフのモデル反転。事後が[0.8,0.2]、族が公平分布のみなら差は0.223 nats。",
+    "latex": "q^*=\\arg\\min_{q\\in\\mathcal Q}D_{\\rm KL}(q(z)\\Vert p(z\\mid o))",
+    "symbols_ja": "Q=候補族、p(z｜o)=対象事後",
+    "derivation_ja": "log evidenceはqに依存しないのでEQ-010と同じ最小化。",
+    "conditions_ja": "変分族の表現力と正則性。",
+    "example_ja": "事後が[0.8,0.2]、族が公平分布のみなら差は0.223 nats。",
+    "active_inference_role_ja": "大きな因子グラフのモデル反転。",
+    "ai_relationship_ja": "VAE、平均場推論、amortization。",
+    "related_equation_ids": [
+      "EQ-002",
+      "EQ-005",
+      "EQ-007"
+    ],
+    "domain_ids": [
+      "R03"
+    ],
+    "paper_ids": [
+      "AI-P055",
+      "AI-P040"
+    ],
+    "sources": [
+      {
+        "paper_id": "AI-P055",
+        "location": "§§2.1–2.3",
+        "url": "https://www.tandfonline.com/doi/full/10.1080/01621459.2017.1285773"
+      },
+      {
+        "paper_id": "AI-P040",
+        "location": "Eq. 1",
+        "url": "https://www.nature.com/articles/s41467-026-77209-5"
+      }
+    ],
+    "difficulty": "Entry",
+    "misconception_ja": "事後の全モードが常に保存される。",
+    "verification": "derivation_or_source_review",
+    "evidence_type": "Definition / derivation",
+    "experiment_ids": [],
+    "checked_on": "2026-12-05",
+    "lab_ids": [],
+    "concept_ids": []
+  },
+  {
+    "id": "EQ-009",
+    "title_en": "Evidence lower bound",
+    "title_ja": "証拠下界（ELBO）",
+    "level": 2,
+    "problem_ja": "証拠の計算を期待値の最適化へ置き換える",
+    "intuition_ja": "VFEを最小化する意味を与える。p(o)=0.5かつ正確な事後ならELBO=−0.693。",
+    "latex": "\\mathcal L(q)=\\mathbb E_q[\\ln p(o,z)-\\ln q(z)]\\le\\ln p(o)",
+    "symbols_ja": "L=ELBO、p=生成密度、q=変分分布",
+    "derivation_ja": "Bayesで差をKLとして書く。支持が適切ならJensenでも導出。",
+    "conditions_ja": "p(o)>0、有限の対数・支持条件。",
+    "example_ja": "p(o)=0.5かつ正確な事後ならELBO=−0.693。",
+    "active_inference_role_ja": "VFEを最小化する意味を与える。",
+    "ai_relationship_ja": "VAEの再構成項とKL正則化。",
+    "related_equation_ids": [
+      "EQ-005",
+      "EQ-007",
+      "EQ-008"
+    ],
+    "domain_ids": [
+      "R03"
+    ],
+    "paper_ids": [
+      "AI-P055",
+      "AI-P040"
+    ],
+    "sources": [
+      {
+        "paper_id": "AI-P055",
+        "location": "§2.2",
+        "url": "https://www.tandfonline.com/doi/full/10.1080/01621459.2017.1285773"
+      },
+      {
+        "paper_id": "AI-P040",
+        "location": "Eq. 1",
+        "url": "https://www.nature.com/articles/s41467-026-77209-5"
+      }
+    ],
+    "difficulty": "Entry",
+    "misconception_ja": "ELBOを最小化する。",
+    "verification": "numerical_check_see_experiment",
+    "evidence_type": "Definition / derivation",
+    "experiment_ids": [
+      "EXP01"
+    ],
+    "checked_on": "2026-12-05",
+    "lab_ids": [
+      "LAB-02"
+    ],
+    "concept_ids": [
+      "AI-G024"
+    ]
+  },
+  {
+    "id": "EQ-010",
+    "title_en": "Variational free energy",
+    "title_ja": "変分自由エネルギー（VFE）",
+    "level": 2,
+    "problem_ja": "観測を固定して信念の適合を評価する",
+    "intuition_ja": "現在の知覚・学習を評価。p(o)=0.5、KL=0.223ならF=0.916。",
+    "latex": "F[q;o]=-\\mathcal L(q)=-\\ln p(o)+D_{\\rm KL}(q\\Vert p(z\\mid o))=D_{\\rm KL}(q\\Vert p(z))-\\mathbb E_q\\ln p(o\\mid z)",
+    "symbols_ja": "F=VFE、o=固定観測、z=潜在量",
+    "derivation_ja": "同じ結合密度を事後×証拠、または尤度×事前に因数分解。",
+    "conditions_ja": "厳密事後が族にあれば下限達成。",
+    "example_ja": "p(o)=0.5、KL=0.223ならF=0.916。",
+    "active_inference_role_ja": "現在の知覚・学習を評価。",
+    "ai_relationship_ja": "変分推論の最小化形。",
+    "related_equation_ids": [
+      "EQ-005",
+      "EQ-007",
+      "EQ-009"
+    ],
+    "domain_ids": [
+      "R03"
+    ],
+    "paper_ids": [
+      "AI-P055",
+      "AI-P040"
+    ],
+    "sources": [
+      {
+        "paper_id": "AI-P055",
+        "location": "§2.2",
+        "url": "https://www.tandfonline.com/doi/full/10.1080/01621459.2017.1285773"
+      },
+      {
+        "paper_id": "AI-P040",
+        "location": "Eq. 1",
+        "url": "https://www.nature.com/articles/s41467-026-77209-5"
+      }
+    ],
+    "difficulty": "Entry",
+    "misconception_ja": "固定モデルのq更新が直接p(o)を増やすと考える。",
+    "verification": "numerical_check_see_experiment",
+    "evidence_type": "Definition / derivation",
+    "experiment_ids": [
+      "EXP01",
+      "EXP02"
+    ],
+    "checked_on": "2026-12-05",
+    "lab_ids": [
+      "LAB-01",
+      "LAB-02"
+    ],
+    "concept_ids": [
+      "AI-G003"
+    ]
+  },
+  {
+    "id": "EQ-011",
+    "title_en": "Mean-field approximation",
+    "title_ja": "平均場近似",
+    "level": 2,
+    "problem_ja": "依存関係が多い事後を因子別に更新する",
+    "intuition_ja": "SPM型反転で時間・因子を分解。平均場族では二値ペアの相関が常に0。",
+    "latex": "q(z)=\\prod_i q_i(z_i),\\quad q_i^*(z_i)\\propto\\exp\\mathbb E_{q_{-i}}[\\ln p(o,z)]",
+    "symbols_ja": "z_i=潜在因子、q_{−i}=他因子の積",
+    "derivation_ja": "EQ-009をq_iだけの関数にして正規化制約付き停留条件を求める。",
+    "conditions_ja": "座標更新。相関・局所最適化に注意。",
+    "example_ja": "非退化の独立な二値ペアでは相関が0。",
+    "active_inference_role_ja": "SPM型反転で時間・因子を分解。",
+    "ai_relationship_ja": "CAVI、変分メッセージ伝播。",
+    "related_equation_ids": [
+      "EQ-008",
+      "EQ-009"
+    ],
+    "domain_ids": [
+      "R03"
+    ],
+    "paper_ids": [
+      "AI-P055",
+      "AI-P015"
+    ],
+    "sources": [
+      {
+        "paper_id": "AI-P055",
+        "location": "§2.4",
+        "url": "https://www.tandfonline.com/doi/full/10.1080/01621459.2017.1285773"
+      },
+      {
+        "paper_id": "AI-P015",
+        "location": "§2.1 Eq. 2",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6848054/"
+      }
+    ],
+    "difficulty": "Entry",
+    "misconception_ja": "真の生成モデルまで独立と仮定する。",
+    "verification": "derivation_or_source_review",
+    "evidence_type": "Definition / derivation",
+    "experiment_ids": [],
+    "checked_on": "2026-12-05",
+    "lab_ids": [],
+    "concept_ids": []
+  },
+  {
+    "id": "EQ-012",
+    "title_en": "Message passing",
+    "title_ja": "メッセージパッシング",
+    "level": 2,
+    "problem_ja": "局所的な計算を合成して周辺事後を求める",
+    "intuition_ja": "前向き・後向き更新の理解。二値ノードの尤度[0.2,0.8]と公平事前から事後[0.2,0.8]。",
+    "latex": "m_{f\\to i}(x_i)=\\sum_{x_{\\partial f\\setminus i}}f(x_{\\partial f})\\prod_{j\\ne i}m_{j\\to f}(x_j)",
+    "symbols_ja": "f=因子、i,j=変数ノード、m=メッセージ",
+    "derivation_ja": "積の形の結合を、末端から分配法則で消去する。",
+    "conditions_ja": "Sum-productは木で厳密。ループや変分更新では別条件。",
+    "example_ja": "二値ノードの尤度[0.2,0.8]と公平事前から事後[0.2,0.8]。",
+    "active_inference_role_ja": "前向き・後向き更新の理解。",
+    "ai_relationship_ja": "HMM、因子グラフ、ベイジアンネット。",
+    "related_equation_ids": [
+      "EQ-002",
+      "EQ-003",
+      "EQ-011"
+    ],
+    "domain_ids": [
+      "R03"
+    ],
+    "paper_ids": [
+      "AI-P016",
+      "AI-P040"
+    ],
+    "sources": [
+      {
+        "paper_id": "AI-P016",
+        "location": "状態推論節",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7732703/"
+      },
+      {
+        "paper_id": "AI-P040",
+        "location": "Methods Eq. 4と直後",
+        "url": "https://www.nature.com/articles/s41467-026-77209-5"
+      }
+    ],
+    "difficulty": "Entry",
+    "misconception_ja": "VMPとsum-productを同じ更新として扱う。",
+    "verification": "derivation_or_source_review",
+    "evidence_type": "Definition / derivation",
+    "experiment_ids": [],
+    "checked_on": "2026-12-05",
+    "lab_ids": [],
+    "concept_ids": []
+  },
+  {
+    "id": "EQ-013",
+    "title_en": "Markov model and HMM",
+    "title_ja": "マルコフモデルと隠れマルコフモデル",
+    "level": 3,
+    "problem_ja": "時間依存を隣接時点へ整理する",
+    "intuition_ja": "行動を固定した状態予測の基本形。初期右0.5、左右維持率0.9なら右→右の確率は0.45。",
+    "latex": "p(s_{1:T},o_{1:T})=p(s_1)\\prod_{t=2}^T p(s_t\\mid s_{t-1})\\prod_{t=1}^T p(o_t\\mid s_t)",
+    "symbols_ja": "s_t=潜在状態、o_t=観測、T=時点数",
+    "derivation_ja": "連鎖律に一次Markov性と局所観測の条件付き独立を適用。",
+    "conditions_ja": "状態の取り方と遷移・観測条件に依存。",
+    "example_ja": "初期右0.5、左右維持率0.9なら右→右の確率は0.45。",
+    "active_inference_role_ja": "行動を固定した状態予測の基本形。",
+    "ai_relationship_ja": "HMM、時系列モデル。",
+    "related_equation_ids": [
+      "EQ-003",
+      "EQ-007"
+    ],
+    "domain_ids": [
+      "R03"
+    ],
+    "paper_ids": [
+      "AI-P033",
+      "AI-P016"
+    ],
+    "sources": [
+      {
+        "paper_id": "AI-P033",
+        "location": "系列モデルの節",
+        "url": "https://link.springer.com/article/10.1007/s11571-023-09963-x"
+      },
+      {
+        "paper_id": "AI-P016",
+        "location": "生成モデル節",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7732703/"
+      }
+    ],
+    "difficulty": "Middle",
+    "misconception_ja": "観測そのものが一次Markovだと考える。",
+    "verification": "derivation_or_source_review",
+    "evidence_type": "Definition / derivation",
+    "experiment_ids": [],
+    "checked_on": "2026-12-05",
+    "lab_ids": [],
+    "concept_ids": []
+  },
+  {
+    "id": "EQ-014",
+    "title_en": "MDP and POMDP",
+    "title_ja": "マルコフ決定過程と部分観測版",
+    "level": 3,
+    "problem_ja": "行動で未来を変える逐次意思決定を記述する",
+    "intuition_ja": "EFEとの比較ができる共通環境。信念R=0.6で二択成功確率はRが0.6、Lが0.4。",
+    "latex": "p(s',o'\\mid s,a)=B_a(s',s)A(o',s'),\\quad V(b)=\\max_a[\\bar r(b,a)+\\gamma_R\\sum_o p(o\\mid b,a)V(b_{a,o})]",
+    "symbols_ja": "a=行動、b=信念、γ_R=報酬割引、r̄=期待報酬",
+    "derivation_ja": "行動条件付きMarkov性を仮定。beliefが履歴の十分統計ならBellman式をbelief上に立てる。",
+    "conditions_ja": "既知モデルの報酬最大化POMDP。MDPでは状態を観測。",
+    "example_ja": "信念R=0.6で二択成功確率はRが0.6、Lが0.4。",
+    "active_inference_role_ja": "EFEとの比較ができる共通環境。",
+    "ai_relationship_ja": "計画、制御、ロボット。",
+    "related_equation_ids": [
+      "EQ-007",
+      "EQ-013"
+    ],
+    "domain_ids": [
+      "R03"
+    ],
+    "paper_ids": [
+      "AI-P063",
+      "AI-P016"
+    ],
+    "sources": [
+      {
+        "paper_id": "AI-P063",
+        "location": "belief MDP",
+        "url": "https://www.sciencedirect.com/science/article/abs/pii/S000437029800023X"
+      },
+      {
+        "paper_id": "AI-P016",
+        "location": "生成モデル節",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7732703/"
+      }
+    ],
+    "difficulty": "Middle",
+    "misconception_ja": "POMDPを使うだけで目的がEFEになる。",
+    "verification": "derivation_or_source_review",
+    "evidence_type": "Definition / derivation",
+    "experiment_ids": [],
+    "checked_on": "2026-12-05",
+    "lab_ids": [
+      "LAB-04"
+    ],
+    "concept_ids": []
+  },
+  {
+    "id": "EQ-015",
+    "title_en": "State-space model, process and model",
+    "title_ja": "状態空間モデル・生成過程と生成モデル",
+    "level": 3,
+    "problem_ja": "環境とエージェントの内部仮説を分離する",
+    "intuition_ja": "教室モデルのコード分離。環境の手がかり精度0.90、内部モデル0.88。",
+    "latex": "s'\\sim B^{\\rm env}_a(\\cdot\\mid s),\\ o'\\sim A^{\\rm env}(\\cdot\\mid s'),\\quad b'\\propto A(o',\\cdot)\\odot(B_ab)",
+    "symbols_ja": "env=実際のデータ生成、A/B=内部モデル、⊙=要素積",
+    "derivation_ja": "実験側で標本を生成し、推論側では自分の尤度を用いて更新。",
+    "conditions_ja": "モデルの誤指定を許す。想定外観測には支持の処理が必要。",
+    "example_ja": "環境の手がかり精度0.90、内部モデル0.88。",
+    "active_inference_role_ja": "教室モデルのコード分離。",
+    "ai_relationship_ja": "sim-to-real、状態推定。",
+    "related_equation_ids": [
+      "EQ-013",
+      "EQ-014"
+    ],
+    "domain_ids": [
+      "R03"
+    ],
+    "paper_ids": [
+      "AI-P019",
+      "AI-P033"
+    ],
+    "sources": [
+      {
+        "paper_id": "AI-P019",
+        "location": "generative model / process",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/35340847/"
+      },
+      {
+        "paper_id": "AI-P033",
+        "location": "系列モデル",
+        "url": "https://link.springer.com/article/10.1007/s11571-023-09963-x"
+      }
+    ],
+    "difficulty": "Middle",
+    "misconception_ja": "エージェントが実際の潜在状態を参照できると思う。",
+    "verification": "numerical_check_see_experiment",
+    "evidence_type": "Definition / derivation",
+    "experiment_ids": [
+      "EXP03"
+    ],
+    "checked_on": "2026-12-05",
+    "lab_ids": [],
+    "concept_ids": [
+      "AI-G028"
+    ]
+  },
+  {
+    "id": "EQ-016",
+    "title_en": "A/B/C/D/E in discrete AIF",
+    "title_ja": "離散能動推論のA/B/C/D/E",
+    "level": 3,
+    "problem_ja": "モデルの入出力と設計変数を固定する",
+    "intuition_ja": "モデル・選好・方策事前を独立に操作。実験3でAは6×10、Bは4×10×10、Dは10要素、Eは6要素。",
+    "latex": "A_{os}=p(o\\mid s),\\ B_{a,s',s}=p(s'\\mid s,a),\\ C^*=\\mathrm{softmax}(C),\\ D_s=p(s_1=s),\\ E_\\pi=p_0(\\pi)",
+    "symbols_ja": "C=選好logit、D=初期状態事前、E=習慣事前",
+    "derivation_ja": "A/Bの列正規化とD/Eの単体制約をそれぞれ適用する。",
+    "conditions_ja": "Cはすでに確率の実装もある。Bの軸順は実装依存。",
+    "example_ja": "実験3でAは6×10、Bは4×10×10、Dは10要素、Eは6要素。",
+    "active_inference_role_ja": "モデル・選好・方策事前を独立に操作。",
+    "ai_relationship_ja": "POMDPとsoftmax制御の接続。",
+    "related_equation_ids": [
+      "EQ-014",
+      "EQ-015"
+    ],
+    "domain_ids": [
+      "R03"
+    ],
+    "paper_ids": [
+      "AI-P019",
+      "AI-P015"
+    ],
+    "sources": [
+      {
+        "paper_id": "AI-P019",
+        "location": "生成モデル節",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/35340847/"
+      },
+      {
+        "paper_id": "AI-P015",
+        "location": "Fig. 1, §2.4",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6848054/"
+      }
+    ],
+    "difficulty": "Middle",
+    "misconception_ja": "Cを環境の真の結果分布に使う。",
+    "verification": "numerical_check_see_experiment",
+    "evidence_type": "Definition / derivation",
+    "experiment_ids": [
+      "EXP03"
+    ],
+    "checked_on": "2026-12-05",
+    "lab_ids": [
+      "LAB-03"
+    ],
+    "concept_ids": []
+  },
+  {
+    "id": "EQ-017",
+    "title_en": "Exact categorical filtering",
+    "title_ja": "カテゴリ状態の厳密フィルタリング",
+    "level": 3,
+    "problem_ja": "新観測が来るたび信念を更新する",
+    "intuition_ja": "実験3で状態推論を厳密化。事前R=0.65、尤度L表示で[0.88,0.12]ならRの事後約0.202。",
+    "latex": "b_t=\\frac{A_{o_t,:}\\odot\\hat b_t}{A_{o_t,:}\\hat b_t},\\quad \\hat b_t=B_{a_{t-1}}b_{t-1}",
+    "symbols_ja": "b_t=事後、b̂_t=予測事前、A行は尤度",
+    "derivation_ja": "出発時はD。遷移で予測、観測でBayes更新。",
+    "conditions_ja": "既知パラメータ・有限状態・分母正。平滑化とは区別。",
+    "example_ja": "事前R=0.65、尤度L表示で[0.88,0.12]ならRの事後約0.202。",
+    "active_inference_role_ja": "実験3で状態推論を厳密化。",
+    "ai_relationship_ja": "Bayes filter、HMM forward。",
+    "related_equation_ids": [
+      "EQ-002",
+      "EQ-016"
+    ],
+    "domain_ids": [
+      "R03"
+    ],
+    "paper_ids": [
+      "AI-P019",
+      "AI-P040"
+    ],
+    "sources": [
+      {
+        "paper_id": "AI-P019",
+        "location": "状態推論節",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/35340847/"
+      },
+      {
+        "paper_id": "AI-P040",
+        "location": "Methods Eq. 4直後",
+        "url": "https://www.nature.com/articles/s41467-026-77209-5"
+      }
+    ],
+    "difficulty": "Middle",
+    "misconception_ja": "現在の観測を二度掛ける。",
+    "verification": "numerical_check_see_experiment",
+    "evidence_type": "Definition / derivation",
+    "experiment_ids": [
+      "EXP03"
+    ],
+    "checked_on": "2026-12-05",
+    "lab_ids": [
+      "LAB-03"
+    ],
+    "concept_ids": []
+  },
+  {
+    "id": "EQ-018",
+    "title_en": "Predictive beliefs",
+    "title_ja": "予測信念",
+    "level": 3,
+    "problem_ja": "候補行動の先で何を観測しそうか計算する",
+    "intuition_ja": "EFEを評価する期待値の測度を指定。公平な状態と対称ノイズなら結果も公平。",
+    "latex": "\\hat b_{t+1}=B_ab_t,\\qquad \\hat q(o_{t+1})=A\\hat b_{t+1}",
+    "symbols_ja": "b_t=現在の信念、A/B=モデル行列",
+    "derivation_ja": "各状態をその遷移・観測確率で重みづけして周辺化。",
+    "conditions_ja": "パラメータ既知。未知なら事後も積分。",
+    "example_ja": "公平な状態と対称ノイズなら結果も公平。",
+    "active_inference_role_ja": "EFEを評価する期待値の測度を指定。",
+    "ai_relationship_ja": "世界モデルのロールアウト。",
+    "related_equation_ids": [
+      "EQ-003",
+      "EQ-016",
+      "EQ-017"
+    ],
+    "domain_ids": [
+      "R03"
+    ],
+    "paper_ids": [
+      "AI-P016",
+      "AI-P040"
+    ],
+    "sources": [
+      {
+        "paper_id": "AI-P016",
+        "location": "Appendix A",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7732703/"
+      },
+      {
+        "paper_id": "AI-P040",
+        "location": "Eq. 5",
+        "url": "https://www.nature.com/articles/s41467-026-77209-5"
+      }
+    ],
+    "difficulty": "Middle",
+    "misconception_ja": "予測分布を選好と取り違える。",
+    "verification": "numerical_check_see_experiment",
+    "evidence_type": "Definition / derivation",
+    "experiment_ids": [
+      "EXP03"
+    ],
+    "checked_on": "2026-12-05",
+    "lab_ids": [
+      "LAB-03",
+      "LAB-07"
+    ],
+    "concept_ids": []
+  },
+  {
+    "id": "EQ-019",
+    "title_en": "Expected free energy",
+    "title_ja": "期待自由エネルギー（EFE）",
+    "level": 4,
+    "problem_ja": "未来の方策を情報と選好で評価する",
+    "intuition_ja": "低いGの方策を重視。一様2値選好、完全観測、対称な予測ではG=0。",
+    "latex": "G(\\pi)=\\mathbb E_{q(s,o\\mid\\pi)}[\\ln q(s\\mid\\pi)-\\ln\\tilde p(s,o\\mid\\pi)]",
+    "symbols_ja": "q=予測同時、p̃=選好を含むターゲット同時分布",
+    "derivation_ja": "ターゲットをC*(o)r(s｜o,π)に分解し、予測事後を足し引きする。",
+    "conditions_ja": "単段、または明示的に総和。r=q(s｜o,π)ならEQ-022–023と一致。",
+    "example_ja": "一様2値選好、完全観測、対称な予測ではG=0。",
+    "active_inference_role_ja": "低いGの方策を重視。",
+    "ai_relationship_ja": "情報ボーナス付き制御と関係。",
+    "related_equation_ids": [
+      "EQ-006",
+      "EQ-010",
+      "EQ-018"
+    ],
+    "domain_ids": [
+      "R03"
+    ],
+    "paper_ids": [
+      "AI-P016",
+      "AI-P018",
+      "AI-P040"
+    ],
+    "sources": [
+      {
+        "paper_id": "AI-P016",
+        "location": "Appendix A",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7732703/"
+      },
+      {
+        "paper_id": "AI-P018",
+        "location": "EFE section",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/33400900/"
+      },
+      {
+        "paper_id": "AI-P040",
+        "location": "Eq. 2",
+        "url": "https://www.nature.com/articles/s41467-026-77209-5"
+      }
+    ],
+    "difficulty": "Middle",
+    "misconception_ja": "p̃を選好なしの予測同時分布と同一視する。",
+    "verification": "numerical_check_see_experiment",
+    "evidence_type": "Definition / derivation",
+    "experiment_ids": [
+      "EXP02",
+      "EXP03",
+      "EXP04",
+      "EXP07"
+    ],
+    "checked_on": "2026-12-05",
+    "lab_ids": [
+      "LAB-02",
+      "LAB-03",
+      "LAB-04",
+      "LAB-07"
+    ],
+    "concept_ids": []
+  },
+  {
+    "id": "EQ-020",
+    "title_en": "Prior preference and pragmatic value",
+    "title_ja": "事前選好と実用的価値",
+    "level": 4,
+    "problem_ja": "どういう結果を望むかを予測から独立に符号化する",
+    "intuition_ja": "−V_pragがEFEの費用。logit[0,1]→C*=[0.269,0.731]。",
+    "latex": "C^*(o)=e^{\\beta r(o)}/Z,\\qquad V_{\\rm prag}=\\mathbb E_q\\ln C^*(O)=\\beta\\mathbb E_q r(O)-\\ln Z",
+    "symbols_ja": "r=結果効用、β=価値の尺度、Z=正規化定数",
+    "derivation_ja": "softmaxを対数化して期待値をとる。",
+    "conditions_ja": "有限のZ。方策によってZが変わる場合は定数として落とせない。",
+    "example_ja": "logit[0,1]→C*=[0.269,0.731]。",
+    "active_inference_role_ja": "−V_pragがEFEの費用。",
+    "ai_relationship_ja": "報酬との写像、制御としての推論。",
+    "related_equation_ids": [
+      "EQ-004",
+      "EQ-018",
+      "EQ-019"
+    ],
+    "domain_ids": [
+      "R03"
+    ],
+    "paper_ids": [
+      "AI-P040",
+      "AI-P024"
+    ],
+    "sources": [
+      {
+        "paper_id": "AI-P040",
+        "location": "Eq. 2",
+        "url": "https://www.nature.com/articles/s41467-026-77209-5"
+      },
+      {
+        "paper_id": "AI-P024",
+        "location": "Section on value incorporation",
+        "url": "https://arxiv.org/abs/2006.12964"
+      }
+    ],
+    "difficulty": "Middle",
+    "misconception_ja": "価値スケールと方策逆温度を同じ変数にする。",
+    "verification": "numerical_check_see_experiment",
+    "evidence_type": "Definition / derivation",
+    "experiment_ids": [
+      "EXP02",
+      "EXP03",
+      "EXP04"
+    ],
+    "checked_on": "2026-12-05",
+    "lab_ids": [
+      "LAB-04"
+    ],
+    "concept_ids": [
+      "AI-G058"
+    ]
+  },
+  {
+    "id": "EQ-021",
+    "title_en": "Epistemic value",
+    "title_ja": "認識的価値",
+    "level": 4,
+    "problem_ja": "観測すること自体で得られる価値を数える",
+    "intuition_ja": "未観測の状態を知る動機。観測が状態と独立なら0。",
+    "latex": "V_{\\rm epi}(\\pi)=I_q(S;O\\mid\\pi)=\\mathbb E_{q(o\\mid\\pi)}D_{\\rm KL}(q(s\\mid o,\\pi)\\Vert q(s\\mid\\pi))",
+    "symbols_ja": "S=潜在状態、Π=固定した方策、O=未来観測",
+    "derivation_ja": "情報利得の期待値を条件付きBayes分布で計算。",
+    "conditions_ja": "固定パラメータの状態情報利得。パラメータ未知はEQ-031へ。",
+    "example_ja": "観測が状態と独立なら0。",
+    "active_inference_role_ja": "未観測の状態を知る動機。",
+    "ai_relationship_ja": "能動センシング、情報探索。",
+    "related_equation_ids": [
+      "EQ-006",
+      "EQ-018",
+      "EQ-019"
+    ],
+    "domain_ids": [
+      "R03"
+    ],
+    "paper_ids": [
+      "AI-P008",
+      "AI-P040"
+    ],
+    "sources": [
+      {
+        "paper_id": "AI-P008",
+        "location": "epistemic value section",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/25689102/"
+      },
+      {
+        "paper_id": "AI-P040",
+        "location": "Eq. 2",
+        "url": "https://www.nature.com/articles/s41467-026-77209-5"
+      }
+    ],
+    "difficulty": "Middle",
+    "misconception_ja": "観測のエントロピー自体を情報価値とする。",
+    "verification": "numerical_check_see_experiment",
+    "evidence_type": "Definition / derivation",
+    "experiment_ids": [
+      "EXP02",
+      "EXP03"
+    ],
+    "checked_on": "2026-12-05",
+    "lab_ids": [
+      "LAB-04"
+    ],
+    "concept_ids": []
+  },
+  {
+    "id": "EQ-022",
+    "title_en": "Outcome risk and state risk",
+    "title_ja": "結果リスクと状態リスク",
+    "level": 4,
+    "problem_ja": "選好へのズレを測る支持変数を明示する",
+    "intuition_ja": "EFEのriskの定義域を判別。完全観測の恒等写像ならR_s=R_o'。",
+    "latex": "R_o=D_{\\rm KL}(q(o)\\Vert C^*(o)),\\qquad R_s=D_{\\rm KL}(q(s)\\Vert P^*(s))",
+    "symbols_ja": "C*=観測上の選好、P*=状態上の選好",
+    "derivation_ja": "結果リスクを展開すると−H(O)−E ln C*。共通Aから誘導した結果事前でもR_s−R_o'=E KL(事後差)。",
+    "conditions_ja": "R_o'でC*=AP*。事後差ゼロの時だけ両リスク一致。",
+    "example_ja": "完全観測の恒等写像ならR_s=R_o'。",
+    "active_inference_role_ja": "EFEのriskの定義域を判別。",
+    "ai_relationship_ja": "分布制約付き計画。",
+    "related_equation_ids": [
+      "EQ-005",
+      "EQ-018",
+      "EQ-020"
+    ],
+    "domain_ids": [
+      "R03"
+    ],
+    "paper_ids": [
+      "AI-P016",
+      "AI-P040"
+    ],
+    "sources": [
+      {
+        "paper_id": "AI-P016",
+        "location": "Appendix A",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7732703/"
+      },
+      {
+        "paper_id": "AI-P040",
+        "location": "Eq. 2",
+        "url": "https://www.nature.com/articles/s41467-026-77209-5"
+      }
+    ],
+    "difficulty": "Middle",
+    "misconception_ja": "状態と観測のKLを常に同じとみなす。",
+    "verification": "numerical_check_see_experiment",
+    "evidence_type": "Definition / derivation",
+    "experiment_ids": [
+      "EXP02"
+    ],
+    "checked_on": "2026-12-05",
+    "lab_ids": [
+      "LAB-02"
+    ],
+    "concept_ids": [
+      "AI-G004"
+    ]
+  },
+  {
+    "id": "EQ-023",
+    "title_en": "Ambiguity and matched EFE decomposition",
+    "title_ja": "曖昧性と整合したEFE分解",
+    "level": 4,
+    "problem_ja": "センサーのノイズを予測されたばらつきから区別する",
+    "intuition_ja": "同じ方策スコアを異なる意味から読める。公平な二値予測と20%ノイズでG≈0.500（一様選好）。",
+    "latex": "G_0=R_o+H_q(O\\mid S)=-V_{\\rm epi}-V_{\\rm prag}",
+    "symbols_ja": "R_o=結果リスク、H(O｜S)=期待条件付きエントロピー",
+    "derivation_ja": "I=H(O)−H(O｜S)を使いH(O)を相殺する。",
+    "conditions_ja": "同一の正規化された予測joint、結果選好、条件付き事後の整合。",
+    "example_ja": "公平な二値予測と20%ノイズでG≈0.500（一様選好）。",
+    "active_inference_role_ja": "同じ方策スコアを異なる意味から読める。",
+    "ai_relationship_ja": "情報利得、知覚の曖昧さ。",
+    "related_equation_ids": [
+      "EQ-004",
+      "EQ-021",
+      "EQ-022"
+    ],
+    "domain_ids": [
+      "R03"
+    ],
+    "paper_ids": [
+      "AI-P016",
+      "AI-P040"
+    ],
+    "sources": [
+      {
+        "paper_id": "AI-P016",
+        "location": "Appendix A",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7732703/"
+      },
+      {
+        "paper_id": "AI-P040",
+        "location": "Eq. 2",
+        "url": "https://www.nature.com/articles/s41467-026-77209-5"
+      }
+    ],
+    "difficulty": "Middle",
+    "misconception_ja": "正則化項の符号を逆にする。",
+    "verification": "numerical_check_see_experiment",
+    "evidence_type": "Definition / derivation",
+    "experiment_ids": [
+      "EXP02",
+      "EXP03"
+    ],
+    "checked_on": "2026-12-05",
+    "lab_ids": [
+      "LAB-02"
+    ],
+    "concept_ids": []
+  },
+  {
+    "id": "EQ-024",
+    "title_en": "Posterior mismatch correction",
+    "title_ja": "事後分布不一致の補正",
+    "level": 4,
+    "problem_ja": "異なる論文の条件付き分布を使った時の差を説明する",
+    "intuition_ja": "等式と近似を見分ける監査項目。r=qなら補正0。実験2で不一致rを再計算。",
+    "latex": "G=G_0+\\mathbb E_{q(o\\mid\\pi)}D_{\\rm KL}(q(s\\mid o,\\pi)\\Vert r(s\\mid o,\\pi))",
+    "symbols_ja": "r=ターゲット条件付き、q=予測Bayes事後",
+    "derivation_ja": "対数比にln q(s｜o)を足し引きして期待KLを取り出す。",
+    "conditions_ja": "q(o)>0の各oでrがqを覆う。",
+    "example_ja": "r=qなら補正0。実験2で不一致rを再計算。",
+    "active_inference_role_ja": "等式と近似を見分ける監査項目。",
+    "ai_relationship_ja": "分布ミス指定の影響。",
+    "related_equation_ids": [
+      "EQ-019",
+      "EQ-021",
+      "EQ-023"
+    ],
+    "domain_ids": [
+      "R03"
+    ],
+    "paper_ids": [
+      "AI-P018",
+      "AI-P016"
+    ],
+    "sources": [
+      {
+        "paper_id": "AI-P018",
+        "location": "EFE derivation",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/33400900/"
+      },
+      {
+        "paper_id": "AI-P016",
+        "location": "Appendix A（記法を統一した導出）",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7732703/"
+      }
+    ],
+    "difficulty": "Middle",
+    "misconception_ja": "近似したrでも補正を常に捨てられると仮定する。",
+    "verification": "numerical_check_see_experiment",
+    "evidence_type": "Definition / derivation",
+    "experiment_ids": [
+      "EXP02"
+    ],
+    "checked_on": "2026-12-05",
+    "lab_ids": [
+      "LAB-02"
+    ],
+    "concept_ids": []
+  },
+  {
+    "id": "EQ-025",
+    "title_en": "Policy posterior, precision and habit",
+    "title_ja": "方策事後・精度・習慣",
+    "level": 4,
+    "problem_ja": "評価・過去の説明・習慣を一つの選択分布にする",
+    "intuition_ja": "計画と習慣のバランス。E一様、G差1、γ_π=2なら低G方策の確率0.881。",
+    "latex": "Q(\\pi)=\\mathrm{softmax}_\\pi(\\ln E_\\pi-F_\\pi-\\gamma_\\pi G_\\pi)",
+    "symbols_ja": "E=基礎方策事前、F=既観測の方策別VFE、γ_π=共通逆温度",
+    "derivation_ja": "πの変分目的で正規化制約を使う。E exp(−γ_πG)が計画事前。",
+    "conditions_ja": "固定精度。実験3でFは全候補共通として消去。",
+    "example_ja": "E一様、G差1、γ_π=2なら低G方策の確率0.881。",
+    "active_inference_role_ja": "計画と習慣のバランス。",
+    "ai_relationship_ja": "Boltzmann方策、KL制御。",
+    "related_equation_ids": [
+      "EQ-010",
+      "EQ-016",
+      "EQ-019"
+    ],
+    "domain_ids": [
+      "R03"
+    ],
+    "paper_ids": [
+      "AI-P015",
+      "AI-P016"
+    ],
+    "sources": [
+      {
+        "paper_id": "AI-P015",
+        "location": "§2.4",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6848054/"
+      },
+      {
+        "paper_id": "AI-P016",
+        "location": "方策推論節",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7732703/"
+      }
+    ],
+    "difficulty": "Middle",
+    "misconception_ja": "Gaussian分散の逆数と方策逆温度を同一視する。",
+    "verification": "numerical_check_see_experiment",
+    "evidence_type": "Definition / derivation",
+    "experiment_ids": [
+      "EXP03"
+    ],
+    "checked_on": "2026-12-05",
+    "lab_ids": [
+      "LAB-03",
+      "LAB-04"
+    ],
+    "concept_ids": []
+  },
+  {
+    "id": "EQ-026",
+    "title_en": "Action selection",
+    "title_ja": "行動選択",
+    "level": 4,
+    "problem_ja": "方策分布を環境の次の操作に変換する",
+    "intuition_ja": "実際の観測収集を始める段階。二つのcue方策の確率0.3と0.4は行動cueを0.7にする。",
+    "latex": "Q(a_t=a)=\\sum_\\pi Q(\\pi)\\mathbf 1[\\pi(h_t)=a]",
+    "symbols_ja": "h_t=履歴、π(h_t)=方策が指定する行動",
+    "derivation_ja": "同一行動を指定する方策の確率を足し合わせる。",
+    "conditions_ja": "方策を一度サンプルし実行する方法と次手ごとの再計画は別。",
+    "example_ja": "二つのcue方策の確率0.3と0.4は行動cueを0.7にする。",
+    "active_inference_role_ja": "実際の観測収集を始める段階。",
+    "ai_relationship_ja": "確率的方策、MPC。",
+    "related_equation_ids": [
+      "EQ-016",
+      "EQ-025"
+    ],
+    "domain_ids": [
+      "R03"
+    ],
+    "paper_ids": [
+      "AI-P016",
+      "AI-P019"
+    ],
+    "sources": [
+      {
+        "paper_id": "AI-P016",
+        "location": "action selection",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7732703/"
+      },
+      {
+        "paper_id": "AI-P019",
+        "location": "行動選択節",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/35340847/"
+      }
+    ],
+    "difficulty": "Middle",
+    "misconception_ja": "MAP方策の先頭行動と最頻の周辺行動は常に同じ。",
+    "verification": "numerical_check_see_experiment",
+    "evidence_type": "Definition / derivation",
+    "experiment_ids": [
+      "EXP03"
+    ],
+    "checked_on": "2026-12-05",
+    "lab_ids": [
+      "LAB-03"
+    ],
+    "concept_ids": []
+  },
+  {
+    "id": "EQ-027",
+    "title_en": "Dirichlet distribution",
+    "title_ja": "ディリクレ分布",
+    "level": 5,
+    "problem_ja": "カテゴリ確率の未知性を分布で表す",
+    "intuition_ja": "A/Bの列に不確実性を置く。Beta(2,2)の予測平均は1/2。",
+    "latex": "\\mathrm{Dir}(\\theta\\mid\\alpha)=\\frac{\\prod_i\\theta_i^{\\alpha_i-1}}{\\mathrm B(\\alpha)},\\quad E[\\theta_i]=\\alpha_i/\\alpha_0",
+    "symbols_ja": "θ=単体上のカテゴリ確率、α₀=Σα_i",
+    "derivation_ja": "Beta積分で正規化し、一次モーメントのBeta関数比を求める。",
+    "conditions_ja": "α_i>0。ゼロは通常のproper Dirichletで扱えない。",
+    "example_ja": "Beta(2,2)の予測平均は1/2。",
+    "active_inference_role_ja": "A/Bの列に不確実性を置く。",
+    "ai_relationship_ja": "ベイズカテゴリ推定、平滑化。",
+    "related_equation_ids": [
+      "EQ-003",
+      "EQ-007"
+    ],
+    "domain_ids": [
+      "R03"
+    ],
+    "paper_ids": [
+      "AI-P040",
+      "AI-P010"
+    ],
+    "sources": [
+      {
+        "paper_id": "AI-P040",
+        "location": "Methods Eqs. 5–7",
+        "url": "https://www.nature.com/articles/s41467-026-77209-5"
+      },
+      {
+        "paper_id": "AI-P010",
+        "location": "learning",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/27375276/"
+      }
+    ],
+    "difficulty": "Advanced",
+    "misconception_ja": "平均が同じなら確信度も同じ。",
+    "verification": "numerical_check_see_experiment",
+    "evidence_type": "Definition / derivation",
+    "experiment_ids": [
+      "EXP05"
+    ],
+    "checked_on": "2026-12-05",
+    "lab_ids": [
+      "LAB-05"
+    ],
+    "concept_ids": []
+  },
+  {
+    "id": "EQ-028",
+    "title_en": "Parameter learning and information gain",
+    "title_ja": "パラメータ学習と情報利得",
+    "level": 5,
+    "problem_ja": "次の観測で遷移や尤度について何を学べるか測る",
+    "intuition_ja": "noveltyを定式化。Beta(0.5,0.5)で1成功後はBeta(1.5,0.5)、IG≈0.307 nats。",
+    "latex": "\\alpha'=\\alpha+n,\\qquad I(\\Theta;O)=H(O)-\\mathbb E_{\\Theta}H(O\\mid\\Theta)",
+    "symbols_ja": "n=カテゴリ計数、θ=未知の尤度パラメータ",
+    "derivation_ja": "Dirichlet×多項尤度で指数を足し、予測分布を積分して情報利得を比較。",
+    "conditions_ja": "潜在状態のsoft countsは一般に近似。実験5は観測された二値計数。",
+    "example_ja": "Beta(0.5,0.5)で1成功後はBeta(1.5,0.5)、IG≈0.307 nats。",
+    "active_inference_role_ja": "noveltyを定式化。",
+    "ai_relationship_ja": "Bayesian RL、不確実性を使う探索。",
+    "related_equation_ids": [
+      "EQ-006",
+      "EQ-027"
+    ],
+    "domain_ids": [
+      "R03"
+    ],
+    "paper_ids": [
+      "AI-P040"
+    ],
+    "sources": [
+      {
+        "paper_id": "AI-P040",
+        "location": "Eqs. 2,5–6",
+        "url": "https://www.nature.com/articles/s41467-026-77209-5"
+      }
+    ],
+    "difficulty": "Advanced",
+    "misconception_ja": "パラメータの現在のエントロピーがそのまま一観測の価値。",
+    "verification": "numerical_check_see_experiment",
+    "evidence_type": "Definition / derivation",
+    "experiment_ids": [
+      "EXP05"
+    ],
+    "checked_on": "2026-12-05",
+    "lab_ids": [
+      "LAB-05"
+    ],
+    "concept_ids": [
+      "AI-G035"
+    ]
+  },
+  {
+    "id": "EQ-029",
+    "title_en": "Bayesian model selection",
+    "title_ja": "ベイズモデル選択",
+    "level": 5,
+    "problem_ja": "候補規則を全データに基づいて比較する",
+    "intuition_ja": "構造推論の基本を与える。公平な2仮説の尤度0.9/0.1なら事後0.9/0.1。",
+    "latex": "p(m\\mid d)\\propto p(m)p(d\\mid m),\\qquad p(d\\mid m)=\\int p(d\\mid\\theta,m)p(\\theta\\mid m)d\\theta",
+    "symbols_ja": "m=構造候補、d=データ、θ=モデル内パラメータ",
+    "derivation_ja": "EQ-002をモデルIDに適用し、モデル内のパラメータは周辺化。",
+    "conditions_ja": "候補集合と事前の指定。実験6では固定尤度。",
+    "example_ja": "公平な2仮説の尤度0.9/0.1なら事後0.9/0.1。",
+    "active_inference_role_ja": "構造推論の基本を与える。",
+    "ai_relationship_ja": "モデル比較、有限仮説の能動学習。",
+    "related_equation_ids": [
+      "EQ-002",
+      "EQ-007"
+    ],
+    "domain_ids": [
+      "R03",
+      "R08"
+    ],
+    "paper_ids": [
+      "AI-P040",
+      "AI-P057"
+    ],
+    "sources": [
+      {
+        "paper_id": "AI-P040",
+        "location": "Eq. 9",
+        "url": "https://www.nature.com/articles/s41467-026-77209-5"
+      },
+      {
+        "paper_id": "AI-P057",
+        "location": "Theory",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/26569570/"
+      }
+    ],
+    "difficulty": "Advanced",
+    "misconception_ja": "事前の候補集合の外を発見できると考える。",
+    "verification": "numerical_check_see_experiment",
+    "evidence_type": "Definition / derivation",
+    "experiment_ids": [
+      "EXP06"
+    ],
+    "checked_on": "2026-12-05",
+    "lab_ids": [
+      "LAB-05",
+      "LAB-06"
+    ],
+    "concept_ids": []
+  },
+  {
+    "id": "EQ-030",
+    "title_en": "Bayesian Model Reduction",
+    "title_ja": "ベイズモデル縮約（BMR）",
+    "level": 5,
+    "problem_ja": "フルモデルの事後を再利用して縮約候補を採点する",
+    "intuition_ja": "縮約の候補を再フィットなしで評価。Bernoulli 1成功、Beta(1,1)→Beta(3,1)の証拠比=0.75/0.5=1.5。",
+    "latex": "\\frac{p(d\\mid m)}{p(d\\mid f)}=\\mathbb E_{p(\\theta\\mid d,f)}\\!\\left[\\frac{p(\\theta\\mid m)}{p(\\theta\\mid f)}\\right]",
+    "symbols_ja": "f=フルモデル、m=縮約モデル、θ=共通座標",
+    "derivation_ja": "フル事後に事前密度比を掛けて積分。DirichletならBeta関数の比。",
+    "conditions_ja": "共通尤度・支配関係・正確なフル事後。実装のsoft countsや境界近似は別。",
+    "example_ja": "Bernoulli 1成功、Beta(1,1)→Beta(3,1)の証拠比=0.75/0.5=1.5。",
+    "active_inference_role_ja": "縮約の候補を再フィットなしで評価。",
+    "ai_relationship_ja": "事前感度分析・モデル証拠計算。",
+    "related_equation_ids": [
+      "EQ-007",
+      "EQ-027",
+      "EQ-029"
+    ],
+    "domain_ids": [
+      "R03",
+      "R08"
+    ],
+    "paper_ids": [
+      "AI-P040",
+      "AI-P057"
+    ],
+    "sources": [
+      {
+        "paper_id": "AI-P040",
+        "location": "Eqs. 7–9",
+        "url": "https://www.nature.com/articles/s41467-026-77209-5"
+      },
+      {
+        "paper_id": "AI-P057",
+        "location": "Theoretical background",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/26569570/"
+      }
+    ],
+    "difficulty": "Advanced",
+    "misconception_ja": "固定仮説のBayes更新をBMRと呼ぶ。",
+    "verification": "derivation_or_source_review",
+    "evidence_type": "Definition / derivation",
+    "experiment_ids": [],
+    "checked_on": "2026-12-05",
+    "lab_ids": [
+      "LAB-06"
+    ],
+    "concept_ids": []
+  },
+  {
+    "id": "EQ-031",
+    "title_en": "Information gain over states, parameters and models",
+    "title_ja": "状態・パラメータ・構造の情報利得",
+    "level": 5,
+    "problem_ja": "何を知らないかに応じて観測を選ぶ",
+    "intuition_ja": "サリエンス・新奇性・構造情報の区別。O=M=Sなら公平ビットの情報はln2。二重に足すと2ln2で過大。",
+    "latex": "I(S,\\Theta,M;O\\mid a)=I(S;O\\mid a)+I(\\Theta;O\\mid S,a)+I(M;O\\mid\\Theta,S,a)",
+    "symbols_ja": "S=状態、Θ=パラメータ、M=モデルID、a=行動",
+    "derivation_ja": "条件付き相互情報量の連鎖律。座標の順を変えると帰属も変わる。",
+    "conditions_ja": "共通jointと条件付き分布の整合。独立な比較実験を足す用途ではない。",
+    "example_ja": "O=M=Sなら公平ビットの情報はln2。二重に足すと2ln2で過大。",
+    "active_inference_role_ja": "サリエンス・新奇性・構造情報の区別。",
+    "ai_relationship_ja": "Bayes adaptive control、実験計画。",
+    "related_equation_ids": [
+      "EQ-006",
+      "EQ-021",
+      "EQ-028",
+      "EQ-029"
+    ],
+    "domain_ids": [
+      "R03",
+      "R08"
+    ],
+    "paper_ids": [
+      "AI-P040",
+      "AI-P056"
+    ],
+    "sources": [
+      {
+        "paper_id": "AI-P040",
+        "location": "Eq. 10",
+        "url": "https://www.nature.com/articles/s41467-026-77209-5"
+      },
+      {
+        "paper_id": "AI-P056",
+        "location": "実験の情報尺度",
+        "url": "https://doi.org/10.1214/aoms/1177728069"
+      }
+    ],
+    "difficulty": "Advanced",
+    "misconception_ja": "三つの無条件MIの総和がjoint MIと考える。",
+    "verification": "numerical_check_see_experiment",
+    "evidence_type": "Definition / derivation",
+    "experiment_ids": [
+      "EXP05"
+    ],
+    "checked_on": "2026-12-05",
+    "lab_ids": [
+      "LAB-05",
+      "LAB-06"
+    ],
+    "concept_ids": []
+  },
+  {
+    "id": "EQ-032",
+    "title_en": "Active reasoning and Bayesian design",
+    "title_ja": "能動的な仮説識別とベイズ実験計画",
+    "level": 5,
+    "problem_ja": "次の操作で候補規則の区別を最大化する",
+    "intuition_ja": "結果を待つ以外に見に行く選択を扱う。2仮説を誤り4%で分けるqueryは公平事前で約0.525 nats。",
+    "latex": "a^*=\\arg\\max_a\\left[I(M;Y\\mid a,d)-\\lambda c(a)\\right]",
+    "symbols_ja": "Y=将来結果、d=履歴、λc=測定費用",
+    "derivation_ja": "予測結果ごとのモデル事後を求め、事後KLを平均。費用を引いて比較。",
+    "conditions_ja": "実験6は一手・有限候補・等費用。原論文の条件付きモデル情報利得とは粒度が異なる。",
+    "example_ja": "2仮説を誤り4%で分けるqueryは公平事前で約0.525 nats。",
+    "active_inference_role_ja": "結果を待つ以外に見に行く選択を扱う。",
+    "ai_relationship_ja": "能動学習、最適実験計画。",
+    "related_equation_ids": [
+      "EQ-029",
+      "EQ-030",
+      "EQ-031"
+    ],
+    "domain_ids": [
+      "R03",
+      "R08"
+    ],
+    "paper_ids": [
+      "AI-P040",
+      "AI-P056"
+    ],
+    "sources": [
+      {
+        "paper_id": "AI-P040",
+        "location": "Eqs. 10–12",
+        "url": "https://www.nature.com/articles/s41467-026-77209-5"
+      },
+      {
+        "paper_id": "AI-P056",
+        "location": "設計への適用",
+        "url": "https://doi.org/10.1214/aoms/1177728069"
+      }
+    ],
+    "difficulty": "Advanced",
+    "misconception_ja": "p(M｜d)の最大化に向けるだけで因果DAG発見になる。",
+    "verification": "numerical_check_see_experiment",
+    "evidence_type": "Definition / derivation",
+    "experiment_ids": [
+      "EXP06"
+    ],
+    "checked_on": "2026-12-05",
+    "lab_ids": [
+      "LAB-06"
+    ],
+    "concept_ids": []
+  },
+  {
+    "id": "EQ-033",
+    "title_en": "Generalised free energy",
+    "title_ja": "一般化自由エネルギー（GFE）",
+    "level": 6,
+    "problem_ja": "将来結果も潜在変数として信念更新へ入れる",
+    "intuition_ja": "将来選好が状態推論にも伝播。一様2値選好ではln Z=−ln 2で方策に共通。",
+    "latex": "\\mathcal F_\\pi=\\sum_{\\tau\\le t}F_{\\pi\\tau}+\\sum_{\\tau>t}\\mathcal G_{\\pi\\tau},\\quad \\mathcal G=G_0+D_{\\rm KL}(q_s\\Vert\\rho)+\\mathbb E_{q_s}\\ln Z(S)",
+    "symbols_ja": "ρ=固定された一段遷移事前、Z(s)=Σ_o A(o｜s)C*(o)、右辺は正規化ありの一段版",
+    "derivation_ja": "jointはAq_s、エントロピーは周辺q_s, q_oの和。A·C*/Zをターゲット尤度へ入れて展開。",
+    "conditions_ja": "右辺は一段でρを固定した検算。原典Eq. 17は定数を省略した形。Zは一般にs依存。",
+    "example_ja": "一様2値選好ではln Z=−ln 2で方策に共通。",
+    "active_inference_role_ja": "将来選好が状態推論にも伝播。",
+    "ai_relationship_ja": "将来観測を潜在変数として扱う推論。",
+    "related_equation_ids": [
+      "EQ-010",
+      "EQ-018",
+      "EQ-023"
+    ],
+    "domain_ids": [
+      "R03"
+    ],
+    "paper_ids": [
+      "AI-P015"
+    ],
+    "sources": [
+      {
+        "paper_id": "AI-P015",
+        "location": "§3 Eqs. 14–19",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6848054/"
+      }
+    ],
+    "difficulty": "Advanced",
+    "misconception_ja": "周辺エントロピーの和からq(s,o)=q(s)q(o)と推論する。",
+    "verification": "numerical_check_see_experiment",
+    "evidence_type": "Source formulation / educational reduction",
+    "experiment_ids": [
+      "EXP02"
+    ],
+    "checked_on": "2026-12-05",
+    "lab_ids": [
+      "LAB-02"
+    ],
+    "concept_ids": []
+  },
+  {
+    "id": "EQ-034",
+    "title_en": "Free Energy of the Expected Future",
+    "title_ja": "予測される未来の自由エネルギー（FEEF）",
+    "level": 6,
+    "problem_ja": "予測未来と選好を組み込んだ未来のjointを比較する",
+    "intuition_ja": "EFEの代替目的を検討できる。同じセンサー尤度をp̃に使えばFEEF=状態KLのみ。",
+    "latex": "\\mathrm{FEEF}(\\pi)=D_{\\rm KL}(q(o,s\\mid\\pi)\\Vert\\tilde p(o,s\\mid\\pi))",
+    "symbols_ja": "q=予測同時分布、p̃=選好付き同時分布",
+    "derivation_ja": "状態側のKL連鎖律ではE_{q(s)} KL(A∥p̃(o｜s))+KL(q(s)∥p̃(s))。結果側の順でも分解可。",
+    "conditions_ja": "p̃は正規化し支持を覆う。どの条件分布を固定するかで探索項の見え方が異なる。",
+    "example_ja": "同じセンサー尤度をp̃に使えばFEEF=状態KLのみ。",
+    "active_inference_role_ja": "EFEの代替目的を検討できる。",
+    "ai_relationship_ja": "予測分布のターゲット適合。",
+    "related_equation_ids": [
+      "EQ-005",
+      "EQ-018",
+      "EQ-019",
+      "EQ-024"
+    ],
+    "domain_ids": [
+      "R03"
+    ],
+    "paper_ids": [
+      "AI-P018"
+    ],
+    "sources": [
+      {
+        "paper_id": "AI-P018",
+        "location": "FEEF section",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/33400900/"
+      }
+    ],
+    "difficulty": "Advanced",
+    "misconception_ja": "常にEFEに定数を加えただけと考える。",
+    "verification": "numerical_check_see_experiment",
+    "evidence_type": "Source formulation / educational reduction",
+    "experiment_ids": [
+      "EXP02"
+    ],
+    "checked_on": "2026-12-05",
+    "lab_ids": [
+      "LAB-02"
+    ],
+    "concept_ids": []
+  },
+  {
+    "id": "EQ-035",
+    "title_en": "Sophisticated inference",
+    "title_ja": "精緻な推論",
+    "level": 6,
+    "problem_ja": "観測後に方策が変わることを今の計画に含める",
+    "intuition_ja": "固定行動列では表せない先読み。左右を完全識別できるcue後は状態に合わせた腕を選べる。",
+    "latex": "V_h(b)=\\min_a\\{g(b,a)+\\sum_o p(o\\mid b,a)V_{h-1}(b_{a,o})\\},\\quad V_0=0",
+    "symbols_ja": "h=残り深さ、b_{a,o}=観測後信念、g=一段EFE",
+    "derivation_ja": "観測分岐の将来費用を条件付きで再帰評価。式は教育用のハードmin版。",
+    "conditions_ja": "既知小規模モデル。原典の確率的方策更新とは区別。",
+    "example_ja": "左右を完全識別できるcue後は状態に合わせた腕を選べる。",
+    "active_inference_role_ja": "固定行動列では表せない先読み。",
+    "ai_relationship_ja": "belief-tree POMDP、再計画。",
+    "related_equation_ids": [
+      "EQ-014",
+      "EQ-017",
+      "EQ-019"
+    ],
+    "domain_ids": [
+      "R03",
+      "R05"
+    ],
+    "paper_ids": [
+      "AI-P017",
+      "AI-P063"
+    ],
+    "sources": [
+      {
+        "paper_id": "AI-P017",
+        "location": "Recursive expected free energy",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/33626312/"
+      },
+      {
+        "paper_id": "AI-P063",
+        "location": "belief MDP",
+        "url": "https://www.sciencedirect.com/science/article/abs/pii/S000437029800023X"
+      }
+    ],
+    "difficulty": "Advanced",
+    "misconception_ja": "開ループ行動列を列挙すれば閉ループ計画と同じになる。",
+    "verification": "derivation_or_source_review",
+    "evidence_type": "Source formulation / educational reduction",
+    "experiment_ids": [],
+    "checked_on": "2026-12-05",
+    "lab_ids": [
+      "LAB-07"
+    ],
+    "concept_ids": []
+  },
+  {
+    "id": "EQ-036",
+    "title_en": "Active inference tree search",
+    "title_ja": "能動推論の木探索",
+    "level": 6,
+    "problem_ja": "探索予算に応じて計画の評価数を抑える",
+    "intuition_ja": "探索の品質と時間のトレードオフ。K=4,H=6で4096葉・5460段階評価。",
+    "latex": "N_{\\rm leaves}=K^H,\\quad N_{\\rm prefix}=\\sum_{h=1}^H K^h",
+    "symbols_ja": "K=各段の行動数、H=深さ",
+    "derivation_ja": "固定長列・前置列をそれぞれ数える。幅wなら各深さ最大Kw展開。",
+    "conditions_ja": "式は開ループ。観測分岐や枝刈りを含む実際のAcTには直接適用しない。",
+    "example_ja": "K=4,H=6で4096葉・5460段階評価。",
+    "active_inference_role_ja": "探索の品質と時間のトレードオフ。",
+    "ai_relationship_ja": "ビーム探索、MCTS。",
+    "related_equation_ids": [
+      "EQ-019",
+      "EQ-035"
+    ],
+    "domain_ids": [
+      "R03",
+      "R05"
+    ],
+    "paper_ids": [
+      "AI-P054",
+      "AI-P075"
+    ],
+    "sources": [
+      {
+        "paper_id": "AI-P054",
+        "location": "Algorithm & Numerical results",
+        "url": "https://www.sciencedirect.com/science/article/pii/S0925231224020903"
+      },
+      {
+        "paper_id": "AI-P075",
+        "location": "Algorithm",
+        "url": "https://proceedings.neurips.cc/paper/2010/hash/edfbe1afcf9246bb0d40eb4d8027d90f-Abstract.html"
+      }
+    ],
+    "difficulty": "Advanced",
+    "misconception_ja": "枝刈り後も最適性が保証される。",
+    "verification": "numerical_check_see_experiment",
+    "evidence_type": "Source formulation / educational reduction",
+    "experiment_ids": [
+      "EXP07"
+    ],
+    "checked_on": "2026-12-05",
+    "lab_ids": [
+      "LAB-07"
+    ],
+    "concept_ids": []
+  },
+  {
+    "id": "EQ-037",
+    "title_en": "Continuous active inference and generalised coordinates",
+    "title_ja": "連続能動推論と一般化座標",
+    "level": 6,
+    "problem_ja": "連続な状態とその変化を推定しながら制御する",
+    "intuition_ja": "連続知覚や運動制御の候補定式化。0次の二次費用F=μ²/2をD=0、κ=1で更新するとμ(t)=μ(0)e^(−t)。",
+    "latex": "\\tilde\\mu=(\\mu,\\dot\\mu,\\ddot\\mu,\\ldots),\\quad \\dot{\\tilde\\mu}=D\\tilde\\mu-\\kappa\\nabla_{\\tilde\\mu}F",
+    "symbols_ja": "D=一般化座標のシフト、κ=更新率、μ=事後の代表値",
+    "derivation_ja": "微分座標での運動に精度重み付きのVFE勾配による補正を加えるモデル。",
+    "conditions_ja": "局所Laplace近似、微分可能なモデル、ノイズの時間的滑らかさ・有限打切り等が必要。",
+    "example_ja": "0次の二次費用F=μ²/2をD=0、κ=1で更新するとμ(t)=μ(0)e^(−t)。",
+    "active_inference_role_ja": "連続知覚や運動制御の候補定式化。",
+    "ai_relationship_ja": "非線形フィルタ、勾配制御。",
+    "related_equation_ids": [
+      "EQ-010",
+      "EQ-015"
+    ],
+    "domain_ids": [
+      "R03",
+      "R05"
+    ],
+    "paper_ids": [
+      "AI-P005",
+      "AI-P014",
+      "AI-P026"
+    ],
+    "sources": [
+      {
+        "paper_id": "AI-P005",
+        "location": "generalised motion",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/20148260/"
+      },
+      {
+        "paper_id": "AI-P014",
+        "location": "continuous states",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/29894658/"
+      },
+      {
+        "paper_id": "AI-P026",
+        "location": "generalised coordinates critique",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/33673663/"
+      }
+    ],
+    "difficulty": "Advanced",
+    "misconception_ja": "白色雑音経路をそのまま無限回微分する。",
+    "verification": "derivation_or_source_review",
+    "evidence_type": "Source formulation / educational reduction",
+    "experiment_ids": [],
+    "checked_on": "2026-12-05",
+    "lab_ids": [],
+    "concept_ids": []
+  },
+  {
+    "id": "EQ-038",
+    "title_en": "Deep and hierarchical active inference",
+    "title_ja": "深層・階層的能動推論",
+    "level": 6,
+    "problem_ja": "高次元観測と長期の計画に対処する",
+    "intuition_ja": "潜在世界モデルと計画の統合。抽象行動1回で下位行動4ステップを進めるとH=8は抽象2ステップ。",
+    "latex": "\\mathcal L=\\mathbb E_{q_\\phi(z\\mid o)}\\ln p_\\theta(o\\mid z)-D_{\\rm KL}(q_\\phi(z\\mid o)\\Vert p_\\theta(z)),\\quad a\\leftarrow\\arg\\min G_{\\theta,\\phi}",
+    "symbols_ja": "φ=認識ネット、θ=生成ネット、z=潜在状態",
+    "derivation_ja": "学習はELBO等、行動は学習済みモデル上の予測目的。階層では時間尺度ごとに状態・行動を持つ。",
+    "conditions_ja": "網羅的な目的ではなく代表的な形。深層近似と較正が性能を左右。",
+    "example_ja": "抽象行動1回で下位行動4ステップを進めるとH=8は抽象2ステップ。",
+    "active_inference_role_ja": "潜在世界モデルと計画の統合。",
+    "ai_relationship_ja": "VAE、世界モデル、時間抽象化。",
+    "related_equation_ids": [
+      "EQ-009",
+      "EQ-018",
+      "EQ-019",
+      "EQ-036"
+    ],
+    "domain_ids": [
+      "R03",
+      "R05"
+    ],
+    "paper_ids": [
+      "AI-P023",
+      "AI-P039"
+    ],
+    "sources": [
+      {
+        "paper_id": "AI-P023",
+        "location": "generative model and planning",
+        "url": "https://arxiv.org/abs/2002.12636"
+      },
+      {
+        "paper_id": "AI-P039",
+        "location": "hierarchical world model",
+        "url": "https://keio.elsevierpure.com/en/publications/real-world-robot-control-by-deep-active-inference-with-a-temporal/"
+      }
+    ],
+    "difficulty": "Advanced",
+    "misconception_ja": "VAEのELBOを学習しただけで能動探索が成立する。",
+    "verification": "derivation_or_source_review",
+    "evidence_type": "Source formulation / educational reduction",
+    "experiment_ids": [],
+    "checked_on": "2026-12-05",
+    "lab_ids": [],
+    "concept_ids": []
+  }
+]

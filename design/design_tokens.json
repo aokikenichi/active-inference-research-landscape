@@ -1,0 +1,67 @@
+{
+  "color": {
+    "canvas": "#F6F8F7",
+    "surface": "#FFFFFF",
+    "ink": "#172738",
+    "muted": "#42576A",
+    "border": "#BAC9D0",
+    "navy": "#142A39",
+    "accent": "#075C56",
+    "link": "#144B96",
+    "focus": "#8A4200",
+    "notice_bg": "#FFF1D8",
+    "notice_ink": "#643800",
+    "math": "#244C8C",
+    "computational": "#5D3D86",
+    "empirical": "#176352",
+    "engineering": "#784700",
+    "hypothesis": "#4F5963",
+    "sky": "#E6EEF9",
+    "mint": "#E2F2EB",
+    "lavender": "#EEE8F8",
+    "amber": "#FFF1D8"
+  },
+  "type": {
+    "sans": "system-ui, -apple-system, \"Hiragino Sans\", \"Yu Gothic\", \"Meiryo\", sans-serif",
+    "title": "Georgia, \"Hiragino Mincho ProN\", \"Yu Mincho\", serif",
+    "mono": "ui-monospace, Menlo, monospace",
+    "body": "1rem",
+    "small": ".875rem",
+    "h1": "clamp(2rem, 5vw, 3.5rem)",
+    "h2": "clamp(1.38rem, 3vw, 2.15rem)",
+    "h3": "1.2rem",
+    "body_line_height": 1.74,
+    "measure": "41em"
+  },
+  "space_px": [
+    4,
+    8,
+    12,
+    16,
+    24,
+    32,
+    48,
+    64,
+    96
+  ],
+  "layout": {
+    "mobile_gutter_px": 16,
+    "desktop_gutter_px": 36,
+    "max_px": 1280,
+    "columns_desktop": 12,
+    "columns_tablet": 6,
+    "columns_mobile": 4,
+    "breakpoints_px": [
+      640,
+      960,
+      1200
+    ]
+  },
+  "ui": {
+    "radius_px": 10,
+    "touch_target_px": 44,
+    "focus_outline_px": 3,
+    "table_min_columns": 2,
+    "transition_ms": 150
+  }
+}

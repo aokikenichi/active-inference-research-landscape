@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760" role="img" aria-labelledby="title"><title id="title">Lab詳細のワイヤーフレーム</title>
+<rect width="1200" height="760" fill="#eff3f5"/>
+<g font-family="system-ui,sans-serif" fill="#142a39">
+<text x="40" y="42" font-size="24" font-weight="700">Lab詳細</text>
+<text x="40" y="82" font-size="16">デスクトップ</text>
+<rect x="40" y="95" width="746" height="628" rx="8" fill="white" stroke="#8a9bab"/>
+<rect x="58" y="111" width="710" height="36" rx="7" fill="#e9f1f7" stroke="#8a9bab"/>
+<text x="70" y="135" font-size="15">パンくず / Lab名</text>
+<rect x="58" y="160" width="710" height="79" rx="7" fill="#e9f1f7" stroke="#8a9bab"/>
+<text x="70" y="184" font-size="15">学ぶこと / 入力プリセット / リセット</text>
+<rect x="58" y="255" width="218" height="304" rx="7" fill="#e9f1f7" stroke="#8a9bab"/>
+<text x="70" y="279" font-size="15">操作と状態</text>
+<rect x="292" y="255" width="476" height="203" rx="7" fill="#e9f1f7" stroke="#8a9bab"/>
+<text x="304" y="279" font-size="15">図 / 確率と動き</text>
+<rect x="292" y="463" width="476" height="96" rx="7" fill="#e9f1f7" stroke="#8a9bab"/>
+<text x="304" y="487" font-size="15">数値表 / 結果と条件</text>
+<rect x="58" y="577" width="710" height="105" rx="7" fill="#e9f1f7" stroke="#8a9bab"/>
+<text x="70" y="601" font-size="15">モデルと実装範囲 / 関連式・文献</text>
+<text x="824" y="82" font-size="16">モバイル</text>
+<rect x="824" y="95" width="338" height="628" rx="8" fill="white" stroke="#8a9bab"/>
+<rect x="838" y="112" width="310" height="65" rx="7" fill="#e9f1f7" stroke="#8a9bab"/>
+<text x="850" y="136" font-size="15">パンくず / Lab名</text>
+<rect x="838" y="196" width="310" height="65" rx="7" fill="#e9f1f7" stroke="#8a9bab"/>
+<text x="850" y="220" font-size="15">問いと操作の説明</text>
+<rect x="838" y="280" width="310" height="65" rx="7" fill="#e9f1f7" stroke="#8a9bab"/>
+<text x="850" y="304" font-size="15">プリセット・入力</text>
+<rect x="838" y="364" width="310" height="65" rx="7" fill="#e9f1f7" stroke="#8a9bab"/>
+<text x="850" y="388" font-size="15">開始 / 次へ / リセット</text>
+<rect x="838" y="448" width="310" height="65" rx="7" fill="#e9f1f7" stroke="#8a9bab"/>
+<text x="850" y="472" font-size="15">図と数表へのジャンプ</text>
+<rect x="838" y="532" width="310" height="65" rx="7" fill="#e9f1f7" stroke="#8a9bab"/>
+<text x="850" y="556" font-size="15">結果・注意</text>
+<rect x="838" y="616" width="310" height="65" rx="7" fill="#e9f1f7" stroke="#8a9bab"/>
+<text x="850" y="640" font-size="15">関連式・文献</text>
+</g></svg>

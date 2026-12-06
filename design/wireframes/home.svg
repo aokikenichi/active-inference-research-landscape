@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760" role="img" aria-labelledby="title"><title id="title">トップのワイヤーフレーム</title>
+<rect width="1200" height="760" fill="#eff3f5"/>
+<g font-family="system-ui,sans-serif" fill="#142a39">
+<text x="40" y="42" font-size="24" font-weight="700">トップ</text>
+<text x="40" y="82" font-size="16">デスクトップ</text>
+<rect x="40" y="95" width="746" height="628" rx="8" fill="white" stroke="#8a9bab"/>
+<rect x="58" y="111" width="710" height="36" rx="7" fill="#e9f1f7" stroke="#8a9bab"/>
+<text x="70" y="135" font-size="15">Vol.03 / ナビゲーション</text>
+<rect x="58" y="164" width="362" height="150" rx="7" fill="#e9f1f7" stroke="#8a9bab"/>
+<text x="70" y="188" font-size="15">問い / 30秒で読む / Lab</text>
+<rect x="437" y="164" width="331" height="150" rx="7" fill="#e9f1f7" stroke="#8a9bab"/>
+<text x="449" y="188" font-size="15">観測と行動の循環</text>
+<rect x="58" y="329" width="710" height="48" rx="7" fill="#e9f1f7" stroke="#8a9bab"/>
+<text x="70" y="353" font-size="15">データから集計した件数</text>
+<rect x="58" y="399" width="710" height="80" rx="7" fill="#e9f1f7" stroke="#8a9bab"/>
+<text x="70" y="423" font-size="15">読者別の学習経路</text>
+<rect x="58" y="499" width="710" height="90" rx="7" fill="#e9f1f7" stroke="#8a9bab"/>
+<text x="70" y="523" font-size="15">10研究領域 / 3つのLab</text>
+<rect x="58" y="607" width="710" height="89" rx="7" fill="#e9f1f7" stroke="#8a9bab"/>
+<text x="70" y="631" font-size="15">起点論文 / 研究更新 / シリーズ</text>
+<text x="824" y="82" font-size="16">モバイル</text>
+<rect x="824" y="95" width="338" height="628" rx="8" fill="white" stroke="#8a9bab"/>
+<rect x="838" y="112" width="310" height="65" rx="7" fill="#e9f1f7" stroke="#8a9bab"/>
+<text x="850" y="136" font-size="15">Vol.03 / メニュー</text>
+<rect x="838" y="196" width="310" height="65" rx="7" fill="#e9f1f7" stroke="#8a9bab"/>
+<text x="850" y="220" font-size="15">問い / 30秒で読む</text>
+<rect x="838" y="280" width="310" height="65" rx="7" fill="#e9f1f7" stroke="#8a9bab"/>
+<text x="850" y="304" font-size="15">観測と行動の循環</text>
+<rect x="838" y="364" width="310" height="65" rx="7" fill="#e9f1f7" stroke="#8a9bab"/>
+<text x="850" y="388" font-size="15">データから集計した件数</text>
+<rect x="838" y="448" width="310" height="65" rx="7" fill="#e9f1f7" stroke="#8a9bab"/>
+<text x="850" y="472" font-size="15">読者別の学習経路</text>
+<rect x="838" y="532" width="310" height="65" rx="7" fill="#e9f1f7" stroke="#8a9bab"/>
+<text x="850" y="556" font-size="15">研究領域 / Lab</text>
+<rect x="838" y="616" width="310" height="65" rx="7" fill="#e9f1f7" stroke="#8a9bab"/>
+<text x="850" y="640" font-size="15">起点論文 / シリーズ</text>
+</g></svg>

@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760" role="img" aria-labelledby="title"><title id="title">Artificial Reasoningのワイヤーフレーム</title>
+<rect width="1200" height="760" fill="#eff3f5"/>
+<g font-family="system-ui,sans-serif" fill="#142a39">
+<text x="40" y="42" font-size="24" font-weight="700">Artificial Reasoning</text>
+<text x="40" y="82" font-size="16">デスクトップ</text>
+<rect x="40" y="95" width="746" height="628" rx="8" fill="white" stroke="#8a9bab"/>
+<rect x="58" y="111" width="710" height="36" rx="7" fill="#e9f1f7" stroke="#8a9bab"/>
+<text x="70" y="135" font-size="15">ナビ / パンくず</text>
+<rect x="58" y="165" width="710" height="78" rx="7" fill="#e9f1f7" stroke="#8a9bab"/>
+<text x="70" y="189" font-size="15">中心の問いと起点論文</text>
+<rect x="58" y="260" width="710" height="106" rx="7" fill="#e9f1f7" stroke="#8a9bab"/>
+<text x="70" y="284" font-size="15">状態・パラメータ・構造の関係</text>
+<rect x="58" y="380" width="465" height="199" rx="7" fill="#e9f1f7" stroke="#8a9bab"/>
+<text x="70" y="404" font-size="15">Three-ball、BMR、情報利得</text>
+<rect x="540" y="380" width="228" height="199" rx="7" fill="#e9f1f7" stroke="#8a9bab"/>
+<text x="552" y="404" font-size="15">対応LabとTechnical Notes</text>
+<rect x="58" y="596" width="710" height="82" rx="7" fill="#e9f1f7" stroke="#8a9bab"/>
+<text x="70" y="620" font-size="15">候補外・因果探索・ベンチマーク</text>
+<text x="824" y="82" font-size="16">モバイル</text>
+<rect x="824" y="95" width="338" height="628" rx="8" fill="white" stroke="#8a9bab"/>
+<rect x="838" y="112" width="310" height="65" rx="7" fill="#e9f1f7" stroke="#8a9bab"/>
+<text x="850" y="136" font-size="15">パンくず</text>
+<rect x="838" y="196" width="310" height="65" rx="7" fill="#e9f1f7" stroke="#8a9bab"/>
+<text x="850" y="220" font-size="15">中心の問い</text>
+<rect x="838" y="280" width="310" height="65" rx="7" fill="#e9f1f7" stroke="#8a9bab"/>
+<text x="850" y="304" font-size="15">三つの未知量</text>
+<rect x="838" y="364" width="310" height="65" rx="7" fill="#e9f1f7" stroke="#8a9bab"/>
+<text x="850" y="388" font-size="15">Three-ball / BMR</text>
+<rect x="838" y="448" width="310" height="65" rx="7" fill="#e9f1f7" stroke="#8a9bab"/>
+<text x="850" y="472" font-size="15">対応Lab</text>
+<rect x="838" y="532" width="310" height="65" rx="7" fill="#e9f1f7" stroke="#8a9bab"/>
+<text x="850" y="556" font-size="15">Technical Notes</text>
+<rect x="838" y="616" width="310" height="65" rx="7" fill="#e9f1f7" stroke="#8a9bab"/>
+<text x="850" y="640" font-size="15">候補外と因果探索</text>
+</g></svg>

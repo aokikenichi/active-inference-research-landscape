@@ -1,0 +1,258 @@
+[
+  {
+    "id": "AI-RP01",
+    "title_en": "Entry",
+    "title_ja": "入門",
+    "domain_ids": [
+      "R03",
+      "R05"
+    ],
+    "paper_ids": [
+      "AI-P019",
+      "AI-P016"
+    ],
+    "source_urls": [
+      "https://pubmed.ncbi.nlm.nih.gov/38182015/",
+      "https://pubmed.ncbi.nlm.nih.gov/35340847/",
+      "https://pubmed.ncbi.nlm.nih.gov/20068583/"
+    ],
+    "evidence_type": "Reading path",
+    "verification": "editorial_review",
+    "checked_on": "2026-12-05",
+    "difficulty": "Entry",
+    "sequence_ja": [
+      "まず知覚・行動の負荷をイメージする",
+      "Tutorialの生成モデル・状態推論だけ読む",
+      "FEPの総説は研究史として再読"
+    ],
+    "equation_ids": [
+      "EQ-002",
+      "EQ-010",
+      "EQ-016",
+      "EQ-019"
+    ],
+    "prerequisites_ja": "確率の事前知識は不要。",
+    "page_ids": [
+      "getting-started-30s",
+      "getting-started-5m",
+      "lab-01",
+      "getting-started-30m"
+    ],
+    "lab_ids": [
+      "LAB-01",
+      "LAB-03"
+    ]
+  },
+  {
+    "id": "AI-RP02",
+    "title_en": "Middle",
+    "title_ja": "数理コア",
+    "domain_ids": [
+      "R03",
+      "R05"
+    ],
+    "paper_ids": [
+      "AI-P016",
+      "AI-P018",
+      "AI-P019"
+    ],
+    "source_urls": [
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC7732703/",
+      "https://pubmed.ncbi.nlm.nih.gov/25689102/",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC6848054/",
+      "https://pubmed.ncbi.nlm.nih.gov/33400900/"
+    ],
+    "evidence_type": "Reading path",
+    "verification": "editorial_review",
+    "checked_on": "2026-12-05",
+    "difficulty": "Middle",
+    "sequence_ja": [
+      "離散SynthesisのAppendix AとEXP02",
+      "情報価値の原型",
+      "一般化自由エネルギーの§3",
+      "WhenceのFEEF節と対照"
+    ],
+    "equation_ids": [
+      "EQ-019",
+      "EQ-021",
+      "EQ-023",
+      "EQ-024",
+      "EQ-033",
+      "EQ-034"
+    ],
+    "prerequisites_ja": "条件付き確率と線形代数の初歩。",
+    "page_ids": [
+      "mathematics",
+      "free-energy",
+      "lab-02",
+      "lab-03",
+      "lab-05"
+    ],
+    "lab_ids": [
+      "LAB-02",
+      "LAB-03",
+      "LAB-05"
+    ]
+  },
+  {
+    "id": "AI-RP03",
+    "title_en": "AI Engineering",
+    "title_ja": "AI・実装",
+    "domain_ids": [
+      "R03",
+      "R05"
+    ],
+    "paper_ids": [
+      "AI-P038",
+      "AI-P039",
+      "AI-P054",
+      "AI-P060",
+      "AI-P072"
+    ],
+    "source_urls": [
+      "https://joss.theoj.org/papers/10.21105/joss.04098",
+      "https://arxiv.org/abs/2002.12636",
+      "https://arxiv.org/abs/2006.12964",
+      "https://www.sciencedirect.com/science/article/pii/S0925231224020903",
+      "https://keio.elsevierpure.com/en/publications/real-world-robot-control-by-deep-active-inference-with-a-temporal/",
+      "https://www.nature.com/articles/s41467-026-77209-5"
+    ],
+    "evidence_type": "Reading path",
+    "verification": "editorial_review",
+    "checked_on": "2026-12-05",
+    "difficulty": "Middle",
+    "sequence_ja": [
+      "ライブラリの記法を確認",
+      "深層モデルとCAIを比較",
+      "計画の予算と階層化",
+      "モデル情報利得へ進む"
+    ],
+    "equation_ids": [
+      "EQ-014",
+      "EQ-025",
+      "EQ-031",
+      "EQ-035",
+      "EQ-036",
+      "EQ-038"
+    ],
+    "prerequisites_ja": "機械学習とMDPの初歩。",
+    "page_ids": [
+      "ai-robotics",
+      "robotics-evidence",
+      "lab-04",
+      "lab-07",
+      "artificial-reasoning"
+    ],
+    "lab_ids": [
+      "LAB-03",
+      "LAB-04",
+      "LAB-07"
+    ]
+  },
+  {
+    "id": "AI-RP04",
+    "title_en": "Brain & Mind",
+    "title_ja": "脳と認知",
+    "domain_ids": [
+      "R06"
+    ],
+    "paper_ids": [
+      "AI-P001",
+      "AI-P031",
+      "AI-P034",
+      "AI-P042",
+      "AI-P085",
+      "AI-P090",
+      "AI-P091"
+    ],
+    "source_urls": [
+      "https://www.nature.com/articles/nn0199_79",
+      "https://pubmed.ncbi.nlm.nih.gov/15541511/",
+      "https://pubmed.ncbi.nlm.nih.gov/20068583/",
+      "https://pubmed.ncbi.nlm.nih.gov/38030100/",
+      "https://pubmed.ncbi.nlm.nih.gov/42285188/",
+      "https://pubmed.ncbi.nlm.nih.gov/33181068/",
+      "https://pubmed.ncbi.nlm.nih.gov/28967910/"
+    ],
+    "evidence_type": "Reading path",
+    "verification": "editorial_review",
+    "checked_on": "2026-12-05",
+    "difficulty": "Middle",
+    "sequence_ja": [
+      "予測符号化とベイズ脳の起源",
+      "広い原理と実証を比較",
+      "海馬をサクセサ表象とTEMから読む"
+    ],
+    "equation_ids": [
+      "EQ-006",
+      "EQ-010",
+      "EQ-037"
+    ],
+    "prerequisites_ja": "知覚・認知への関心。行列は入門の後に読む。",
+    "page_ids": [
+      "brain-mind",
+      "precision",
+      "n05",
+      "evidence-explorer",
+      "critiques"
+    ],
+    "lab_ids": [
+      "LAB-01",
+      "LAB-05"
+    ]
+  },
+  {
+    "id": "AI-RP05",
+    "title_en": "Research Frontiers",
+    "title_ja": "研究フロンティア",
+    "domain_ids": [
+      "R03",
+      "R05"
+    ],
+    "paper_ids": [
+      "AI-P031",
+      "AI-P040",
+      "AI-P042",
+      "AI-P054",
+      "AI-P099",
+      "AI-P103"
+    ],
+    "source_urls": [
+      "https://www.sciencedirect.com/science/article/pii/S0925231224020903",
+      "https://keio.elsevierpure.com/en/publications/real-world-robot-control-by-deep-active-inference-with-a-temporal/",
+      "https://www.nature.com/articles/s41467-026-77209-5",
+      "https://pubmed.ncbi.nlm.nih.gov/34895862/",
+      "https://pubmed.ncbi.nlm.nih.gov/33673663/",
+      "https://doi.org/10.1098/rspa.2021.0518"
+    ],
+    "evidence_type": "Reading path",
+    "verification": "editorial_review",
+    "checked_on": "2026-12-05",
+    "difficulty": "Advanced",
+    "sequence_ja": [
+      "AcTと階層世界モデル",
+      "規則発見でモデル事後",
+      "確率力学の仮定と反例"
+    ],
+    "equation_ids": [
+      "EQ-030",
+      "EQ-031",
+      "EQ-032",
+      "EQ-036",
+      "EQ-037",
+      "EQ-038"
+    ],
+    "prerequisites_ja": "ベイズ推論と論文の読解。",
+    "page_ids": [
+      "timeline",
+      "artificial-reasoning",
+      "technical-notes",
+      "open-questions",
+      "beyond-llms"
+    ],
+    "lab_ids": [
+      "LAB-06",
+      "LAB-07"
+    ]
+  }
+]

@@ -1,0 +1,630 @@
+[
+  {
+    "name_en": "Model-Free RL",
+    "name_ja": "モデルフリー強化学習",
+    "problem_ja": "環境モデルを学ばず制御したい",
+    "objective_latex": "\\max_\\pi\\mathbb E_\\pi\\sum_t\\gamma_R^t r_t",
+    "state_representation_ja": "観測状態または履歴の特徴。Qは価値",
+    "generative_model_ja": "不要",
+    "future_prediction_ja": "遷移の明示予測は不要",
+    "uncertainty_ja": "探索戦略に依存",
+    "information_gain_ja": "ε-greedyでの探索にMIは不要",
+    "policy_selection_ja": "Q最大または学習済み方策",
+    "learning_ja": "Q-learningのTD更新",
+    "complexity_ja": "表形式なら保存O(SA)、貪欲更新は最大化O(A)",
+    "evidence_ja": "AI-P062が有限MDPの収束条件を証明。EXP04は別の小規模条件",
+    "similarity_ja": "逐次方策を選択",
+    "difference_ja": "通常は報酬が目的。信念やC*の設計が異なる",
+    "equivalence_conditions_ja": "十分観測され、情報項が方策間一定、選好と報酬が比例し、同一の地平・方策集合なら順位一致",
+    "paper_ids": [
+      "AI-P062",
+      "AI-P045"
+    ],
+    "id": "AI-M01",
+    "domain_ids": [
+      "R05"
+    ],
+    "checked_on": "2026-12-05",
+    "difficulty": "Middle",
+    "verification": "literature_based_comparison",
+    "evidence_type": "Theory / representative evidence",
+    "source_urls": [
+      "https://link.springer.com/article/10.1023/A:1022676722315",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC12697526/"
+    ]
+  },
+  {
+    "name_en": "Model-Based RL",
+    "name_ja": "モデルベース強化学習",
+    "problem_ja": "ダイナミクスを予測し実データの利用効率を上げる",
+    "objective_latex": "\\max_\\pi\\mathbb E_{\\hat P,\\pi}\\sum_t\\gamma_R^t r_t",
+    "state_representation_ja": "状態や潜在状態",
+    "generative_model_ja": "ダイナミクス・報酬を固定または学習",
+    "future_prediction_ja": "予測ロールアウト",
+    "uncertainty_ja": "アンサンブル等は任意",
+    "information_gain_ja": "探索報酬として追加可能",
+    "policy_selection_ja": "MPC、計画、学習方策",
+    "learning_ja": "PETSは確率的アンサンブルと軌道サンプリング",
+    "complexity_ja": "H段・N軌道の1反復はO(NH)モデル評価",
+    "evidence_ja": "PETSはHalfCheetahで特定比較に対し少ない実サンプルを報告",
+    "similarity_ja": "生成ダイナミクスで未来を予測",
+    "difference_ja": "EFEは結果選好と情報利得を明示",
+    "equivalence_conditions_ja": "情報利得が一定か省略され、同じ予測と効用なら有限地平で順位一致",
+    "paper_ids": [
+      "AI-P074",
+      "AI-P045"
+    ],
+    "id": "AI-M02",
+    "domain_ids": [
+      "R05"
+    ],
+    "checked_on": "2026-12-05",
+    "difficulty": "Middle",
+    "verification": "literature_based_comparison",
+    "evidence_type": "Theory / representative evidence",
+    "source_urls": [
+      "https://proceedings.neurips.cc/paper/2018/hash/3de568f8597b94bda53149c7d7f5958c-Abstract.html",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC12697526/"
+    ]
+  },
+  {
+    "name_en": "Bayesian RL",
+    "name_ja": "ベイズ強化学習",
+    "problem_ja": "未知の遷移も含め将来報酬のために探索する",
+    "objective_latex": "\\max_\\pi\\mathbb E_{p(\\theta\\mid d),\\pi}\\sum_t\\gamma_R^t r_t",
+    "state_representation_ja": "状態×モデル事後のhyperstate",
+    "generative_model_ja": "モデルの事前分布と遷移族",
+    "future_prediction_ja": "事後予測と将来の学習を含む",
+    "uncertainty_ja": "モデル不確実性を明示",
+    "information_gain_ja": "期待報酬のための価値。明示ボーナスを併用も可",
+    "policy_selection_ja": "Bayes-adaptive planning、posterior sampling",
+    "learning_ja": "事後更新、近似信念計画",
+    "complexity_ja": "事後の表現と探索木に依存。厳密解は難しい",
+    "evidence_ja": "AI-P067は理論・近似のサーベイ",
+    "similarity_ja": "何を探索すれば学べるか表現",
+    "difference_ja": "報酬の価値としての学習と、内発的情報価値を区別",
+    "equivalence_conditions_ja": "同じ生成・費用・更新・目的に合わせた場合に限る",
+    "paper_ids": [
+      "AI-P067",
+      "AI-P040"
+    ],
+    "id": "AI-M03",
+    "domain_ids": [
+      "R05"
+    ],
+    "checked_on": "2026-12-05",
+    "difficulty": "Middle",
+    "verification": "literature_based_comparison",
+    "evidence_type": "Theory / representative evidence",
+    "source_urls": [
+      "https://doi.org/10.1561/2200000049",
+      "https://www.nature.com/articles/s41467-026-77209-5"
+    ]
+  },
+  {
+    "name_en": "Maximum Entropy RL",
+    "name_ja": "最大エントロピー強化学習",
+    "problem_ja": "多様な高報酬行動を得る",
+    "objective_latex": "\\max_\\pi\\mathbb E\\sum_t\\gamma_R^t[r_t+\\alpha H(\\pi(\\cdot\\mid s_t))]",
+    "state_representation_ja": "状態または埋め込み",
+    "generative_model_ja": "SACはモデルフリー",
+    "future_prediction_ja": "criticと価値を学習",
+    "uncertainty_ja": "方策は確率的。モデル事後は任意",
+    "information_gain_ja": "方策エントロピーと観測IGは別",
+    "policy_selection_ja": "soft Bellman、actor",
+    "learning_ja": "off-policy actor/critic",
+    "complexity_ja": "学習コストはネット規模とサンプルに依存",
+    "evidence_ja": "SACは連続制御で報告",
+    "similarity_ja": "確率的な行動選択と正則化",
+    "difference_ja": "エントロピーの変数が行動。EFEでは未知量と観測の相互情報",
+    "equivalence_conditions_ja": "一段で情報項が一定、E一様、同じ温度でsoftmax一致し得る",
+    "paper_ids": [
+      "AI-P064",
+      "AI-P058"
+    ],
+    "id": "AI-M04",
+    "domain_ids": [
+      "R05"
+    ],
+    "checked_on": "2026-12-05",
+    "difficulty": "Middle",
+    "verification": "literature_based_comparison",
+    "evidence_type": "Theory / representative evidence",
+    "source_urls": [
+      "https://proceedings.mlr.press/v80/haarnoja18b.html",
+      "https://arxiv.org/abs/1805.00909"
+    ]
+  },
+  {
+    "name_en": "Control as Inference",
+    "name_ja": "推論としての制御",
+    "problem_ja": "最適行動系列を確率モデルの条件付き推論に変換する",
+    "objective_latex": "p(\\mathcal O_t=1\\mid s_t,a_t)\\propto e^{r(s_t,a_t)/\\alpha}",
+    "state_representation_ja": "状態・行動・最適性変数",
+    "generative_model_ja": "遷移、初期分布、行動事前、擬似尤度",
+    "future_prediction_ja": "軌道分布を推論",
+    "uncertainty_ja": "確率遷移の扱いが変分族に依存",
+    "information_gain_ja": "通常は明示MIを要求しない",
+    "policy_selection_ja": "事後または変分分布を制御に利用",
+    "learning_ja": "メッセージ伝播、VI、soft RL",
+    "complexity_ja": "状態と行動の積、軌道の長さ、近似方式に依存",
+    "evidence_ja": "比較論文は理論と例、汎用ベンチマークを示さない",
+    "similarity_ja": "政策の推論化と指数型価値",
+    "difference_ja": "価値を最適性変数に置く点と、結果選好＋IGの違い",
+    "equivalence_conditions_ja": "指数型結果報酬、同一遷移制約、情報項一定、同じ政策正則化を要する",
+    "paper_ids": [
+      "AI-P024",
+      "AI-P058",
+      "AI-P045"
+    ],
+    "id": "AI-M05",
+    "domain_ids": [
+      "R05"
+    ],
+    "checked_on": "2026-12-05",
+    "difficulty": "Middle",
+    "verification": "literature_based_comparison",
+    "evidence_type": "Theory / representative evidence",
+    "source_urls": [
+      "https://arxiv.org/abs/2006.12964",
+      "https://arxiv.org/abs/1805.00909",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC12697526/"
+    ]
+  },
+  {
+    "name_en": "POMDP Planning",
+    "name_ja": "POMDP計画",
+    "problem_ja": "部分観測で履歴に応じて制御する",
+    "objective_latex": "V(b)=\\max_a[\\bar r+\\gamma_R\\mathbb E_oV(b_{a,o})]",
+    "state_representation_ja": "beliefが履歴の十分統計",
+    "generative_model_ja": "A、B、報酬",
+    "future_prediction_ja": "信念木の予測",
+    "uncertainty_ja": "状態の不確実性を明示",
+    "information_gain_ja": "観測が将来報酬を改善する価値は計画で考慮可",
+    "policy_selection_ja": "信念に対する行動",
+    "learning_ja": "αベクトルやオンライン探索",
+    "complexity_ja": "分岐は行動と観測。計画法で削減",
+    "evidence_ja": "POMCPはRocksample等で報告",
+    "similarity_ja": "同じ生成・信念・情報収集を扱える",
+    "difference_ja": "標準設定は加法報酬でEFEは選好と認識価値",
+    "equivalence_conditions_ja": "belief報酬として−EFEを定義し同じ信念木を解けば計画問題が一致",
+    "paper_ids": [
+      "AI-P063",
+      "AI-P075",
+      "AI-P017"
+    ],
+    "id": "AI-M06",
+    "domain_ids": [
+      "R05"
+    ],
+    "checked_on": "2026-12-05",
+    "difficulty": "Middle",
+    "verification": "literature_based_comparison",
+    "evidence_type": "Theory / representative evidence",
+    "source_urls": [
+      "https://www.sciencedirect.com/science/article/abs/pii/S000437029800023X",
+      "https://proceedings.neurips.cc/paper/2010/hash/edfbe1afcf9246bb0d40eb4d8027d90f-Abstract.html",
+      "https://pubmed.ncbi.nlm.nih.gov/33626312/"
+    ]
+  },
+  {
+    "name_en": "Intrinsic Motivation",
+    "name_ja": "内発的動機づけ",
+    "problem_ja": "外部報酬の疎さを情報・進捗等で補う",
+    "objective_latex": "\\max\\,E\\sum_t\\gamma_R^t(r_t+\\lambda b_t)",
+    "state_representation_ja": "探索対象による",
+    "generative_model_ja": "任意",
+    "future_prediction_ja": "情報予測・訪問回数等",
+    "uncertainty_ja": "ボーナスの定義に依存",
+    "information_gain_ja": "候補の一つであり必須ではない",
+    "policy_selection_ja": "RLまたは計画で合成報酬を選ぶ",
+    "learning_ja": "価値学習、情報推定",
+    "complexity_ja": "追加ボーナス計算に依存",
+    "evidence_ja": "ICM等の個別環境で実証。一般的優位性なし",
+    "similarity_ja": "情報を目的へ明示できる",
+    "difference_ja": "分布変形・VFEは要件でない",
+    "equivalence_conditions_ja": "b=IG、同じ予測と費用なら一段の順位一致",
+    "paper_ids": [
+      "AI-P065",
+      "AI-P056",
+      "AI-P016"
+    ],
+    "id": "AI-M07",
+    "domain_ids": [
+      "R05"
+    ],
+    "checked_on": "2026-12-05",
+    "difficulty": "Middle",
+    "verification": "literature_based_comparison",
+    "evidence_type": "Theory / representative evidence",
+    "source_urls": [
+      "https://proceedings.mlr.press/v70/pathak17a.html",
+      "https://doi.org/10.1214/aoms/1177728069",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC7732703/"
+    ]
+  },
+  {
+    "name_en": "Curiosity-driven Exploration",
+    "name_ja": "好奇心駆動探索",
+    "problem_ja": "観測予測による内発的な学習を行う",
+    "objective_latex": "b_t\\propto\\lVert \\hat\\phi(o_{t+1})-\\phi(o_{t+1})\\rVert^2",
+    "state_representation_ja": "学習済み特徴",
+    "generative_model_ja": "特徴の遷移予測器",
+    "future_prediction_ja": "次特徴予測",
+    "uncertainty_ja": "確率的ノイズを含み得る",
+    "information_gain_ja": "予測誤差はBayes IGとは一般に異なる",
+    "policy_selection_ja": "報酬と探索ボーナスを合成",
+    "learning_ja": "forward/inverse dynamics＋RL",
+    "complexity_ja": "ニューラル予測の訓練とRL",
+    "evidence_ja": "Pathakらはゲーム環境等で探索を評価",
+    "similarity_ja": "学べる場所を探索",
+    "difference_ja": "観測ノイズを誤差が高い箇所として好む可能性",
+    "equivalence_conditions_ja": "ボーナスが同じIGを推定する場合に限り目的が近づく",
+    "paper_ids": [
+      "AI-P065",
+      "AI-P008"
+    ],
+    "id": "AI-M08",
+    "domain_ids": [
+      "R05"
+    ],
+    "checked_on": "2026-12-05",
+    "difficulty": "Middle",
+    "verification": "literature_based_comparison",
+    "evidence_type": "Theory / representative evidence",
+    "source_urls": [
+      "https://proceedings.mlr.press/v70/pathak17a.html",
+      "https://pubmed.ncbi.nlm.nih.gov/25689102/"
+    ]
+  },
+  {
+    "name_en": "Active Learning",
+    "name_ja": "能動学習",
+    "problem_ja": "最も役立つラベル・データを選ぶ",
+    "objective_latex": "q^*=\\arg\\max_q\\,\\text{acquisition}(q)",
+    "state_representation_ja": "データ、ラベル、予測モデル",
+    "generative_model_ja": "Bayesian版は尤度と事後を使う",
+    "future_prediction_ja": "未取得ラベルを予測",
+    "uncertainty_ja": "不確実性標本化・委員会等",
+    "information_gain_ja": "候補選定法の一つ",
+    "policy_selection_ja": "問い合わせを取得",
+    "learning_ja": "選択→応答→再学習",
+    "complexity_ja": "候補数×獲得関数。再学習費用が増える",
+    "evidence_ja": "方式・データ集合ごとに比較",
+    "similarity_ja": "仮説を分ける観測を求める",
+    "difference_ja": "物理行動の状態変化・長期選好は必須でない",
+    "equivalence_conditions_ja": "一段・等費用ならEXP06のBayes IG問い合わせと一致",
+    "paper_ids": [
+      "AI-P066",
+      "AI-P040"
+    ],
+    "id": "AI-M09",
+    "domain_ids": [
+      "R05"
+    ],
+    "checked_on": "2026-12-05",
+    "difficulty": "Middle",
+    "verification": "literature_based_comparison",
+    "evidence_type": "Theory / representative evidence",
+    "source_urls": [
+      "https://minds.wisconsin.edu/handle/1793/60660",
+      "https://www.nature.com/articles/s41467-026-77209-5"
+    ]
+  },
+  {
+    "name_en": "Bayesian Experimental Design",
+    "name_ja": "ベイズ実験計画",
+    "problem_ja": "費用対効果の高い実験を設計する",
+    "objective_latex": "a^*=\\arg\\max_a E_{p(y\\mid a,d)}U(y,a,d)",
+    "state_representation_ja": "パラメータ・モデル・実験条件",
+    "generative_model_ja": "尤度と事前",
+    "future_prediction_ja": "実験ごとの予測分布",
+    "uncertainty_ja": "事後の不確実性を評価",
+    "information_gain_ja": "utilityにKLを取るとIG",
+    "policy_selection_ja": "実験条件の選択",
+    "learning_ja": "積分、Monte Carlo、設計の最適化",
+    "complexity_ja": "候補×予測サンプル×事後更新",
+    "evidence_ja": "Lindleyは尺度と例。EXP06は限定的な教育例",
+    "similarity_ja": "同じBayes IGを目的にできる",
+    "difference_ja": "費用や階層の扱いは設定次第",
+    "equivalence_conditions_ja": "IG−費用と同じ予測・候補・スケールを用いれば一段で一致",
+    "paper_ids": [
+      "AI-P056",
+      "AI-P040"
+    ],
+    "id": "AI-M10",
+    "domain_ids": [
+      "R05"
+    ],
+    "checked_on": "2026-12-05",
+    "difficulty": "Middle",
+    "verification": "literature_based_comparison",
+    "evidence_type": "Theory / representative evidence",
+    "source_urls": [
+      "https://doi.org/10.1214/aoms/1177728069",
+      "https://www.nature.com/articles/s41467-026-77209-5"
+    ]
+  },
+  {
+    "name_en": "World Models",
+    "name_ja": "世界モデル",
+    "problem_ja": "予測できる潜在空間内で方策を訓練・計画する",
+    "objective_latex": "\\min\\mathbb E[-\\ln p_\\theta(o_{1:T},r_{1:T}\\mid a_{1:T})]\\;\\text{（例）}",
+    "state_representation_ja": "観測の潜在埋め込みと記憶",
+    "generative_model_ja": "学習済み確率モデルまたは決定論的予測",
+    "future_prediction_ja": "潜在ロールアウト",
+    "uncertainty_ja": "確率表現による。一部は決定論的",
+    "information_gain_ja": "目的への導入は任意",
+    "policy_selection_ja": "学習した世界で行動最適化",
+    "learning_ja": "自己教師あり／尤度、潜在計画",
+    "complexity_ja": "モデル学習＋ロールアウト",
+    "evidence_ja": "Haらはゲームシミュレータなどで評価",
+    "similarity_ja": "未来予測の共通部品",
+    "difference_ja": "行動の目的は世界モデル単独では決まらない",
+    "equivalence_conditions_ja": "同じモデルをAIF部分に使える場合に部品レベルで対応",
+    "paper_ids": [
+      "AI-P068",
+      "AI-P038",
+      "AI-P039"
+    ],
+    "id": "AI-M11",
+    "domain_ids": [
+      "R05"
+    ],
+    "checked_on": "2026-12-05",
+    "difficulty": "Middle",
+    "verification": "literature_based_comparison",
+    "evidence_type": "Theory / representative evidence",
+    "source_urls": [
+      "https://research.google/pubs/recurrent-world-models-facilitate-policy-evolution/",
+      "https://pubmed.ncbi.nlm.nih.gov/40175544/",
+      "https://keio.elsevierpure.com/en/publications/real-world-robot-control-by-deep-active-inference-with-a-temporal/"
+    ]
+  },
+  {
+    "name_en": "Dreamer",
+    "name_ja": "Dreamer",
+    "problem_ja": "潜在想像内で方策と価値を訓練する",
+    "objective_latex": "\\max_\\pi E[\\text{return in latent imagination}]",
+    "state_representation_ja": "潜在RSSMの確率・決定論的状態",
+    "generative_model_ja": "観測・報酬・継続・潜在遷移",
+    "future_prediction_ja": "想像した潜在軌道",
+    "uncertainty_ja": "確率潜在変数。構造事後は標準目的外",
+    "information_gain_ja": "明示IGは中核目的に不要",
+    "policy_selection_ja": "latent actor",
+    "learning_ja": "モデル＋critic＋actor",
+    "complexity_ja": "想像地平×バッチ×NN演算",
+    "evidence_ja": "DreamerV3は150超のタスクで単一設定を評価",
+    "similarity_ja": "潜在生成モデルと将来行動",
+    "difference_ja": "報酬・価値に基づくactor。選好とIGの設計が違う",
+    "equivalence_conditions_ja": "学習済み潜在モデル共有は可能。既定目的の等価性は未確立",
+    "paper_ids": [
+      "AI-P038",
+      "AI-P039"
+    ],
+    "id": "AI-M12",
+    "domain_ids": [
+      "R05"
+    ],
+    "checked_on": "2026-12-05",
+    "difficulty": "Middle",
+    "verification": "literature_based_comparison",
+    "evidence_type": "Theory / representative evidence",
+    "source_urls": [
+      "https://pubmed.ncbi.nlm.nih.gov/40175544/",
+      "https://keio.elsevierpure.com/en/publications/real-world-robot-control-by-deep-active-inference-with-a-temporal/"
+    ]
+  },
+  {
+    "name_en": "JEPA",
+    "name_ja": "共同埋め込み予測アーキテクチャ",
+    "problem_ja": "欠損した領域・未来の潜在特徴を予測する",
+    "objective_latex": "\\min\\mathbb E\\,d(f(z_c,a),\\operatorname{sg}(z_{target}))",
+    "state_representation_ja": "文脈とターゲットの埋め込み",
+    "generative_model_ja": "標準I-JEPAは明示確率生成器を要求しない",
+    "future_prediction_ja": "画像、動画、行動条件付き動画特徴",
+    "uncertainty_ja": "予測表現に含み得るが事後とは限らない",
+    "information_gain_ja": "定義に含まれない",
+    "policy_selection_ja": "I-JEPAは無し。V-JEPA 2-ACは潜在計画",
+    "learning_ja": "自己教師あり学習＋下流の制御",
+    "complexity_ja": "Transformer学習、計画候補×地平",
+    "evidence_ja": "I-JEPA下流評価、V-JEPA 2で制御の例",
+    "similarity_ja": "潜在予測を共通部品にできる",
+    "difference_ja": "埋め込み距離と予測確率・IGを区別",
+    "equivalence_conditions_ja": "確率遷移と観測尤度を別途定めてAIFと結合する仮説",
+    "paper_ids": [
+      "AI-P037",
+      "AI-P059",
+      "AI-P060"
+    ],
+    "id": "AI-M13",
+    "domain_ids": [
+      "R05"
+    ],
+    "checked_on": "2026-12-05",
+    "difficulty": "Middle",
+    "verification": "literature_based_comparison",
+    "evidence_type": "Theory / representative evidence",
+    "source_urls": [
+      "https://openaccess.thecvf.com/content/CVPR2023/html/Assran_Self-Supervised_Learning_From_Images_With_a_Joint-Embedding_Predictive_Architecture_CVPR_2023_paper.html",
+      "https://arxiv.org/abs/2404.08471",
+      "https://arxiv.org/abs/2506.09985"
+    ]
+  },
+  {
+    "name_en": "Successor Representation",
+    "name_ja": "サクセサ表象",
+    "problem_ja": "方策下の割引訪問と報酬を分離する",
+    "objective_latex": "M_\\pi=(I-\\gamma_R P_\\pi)^{-1}",
+    "state_representation_ja": "状態占有またはサクセサ特徴",
+    "generative_model_ja": "モデルは明示でもTDで暗黙でもよい",
+    "future_prediction_ja": "割引占有・特徴期待",
+    "uncertainty_ja": "通常は平均占有。分布推定は拡張",
+    "information_gain_ja": "目的に必須でない",
+    "policy_selection_ja": "SF＋GPI等で方策改善",
+    "learning_ja": "TDまたはダイナミクスから解く",
+    "complexity_ja": "密解法は典型O(S³)、表はO(S²)",
+    "evidence_ja": "Dayanは理論と小型例。Barretoらは報酬変更の転移を実験",
+    "similarity_ja": "未来の予測構造を使う",
+    "difference_ja": "観測後事後、選好、認識的価値を保持しない",
+    "equivalence_conditions_ja": "既知モデルと固定方策における期待報酬の部品として対応",
+    "paper_ids": [
+      "AI-P036",
+      "AI-P061"
+    ],
+    "id": "AI-M14",
+    "domain_ids": [
+      "R05"
+    ],
+    "checked_on": "2026-12-05",
+    "difficulty": "Middle",
+    "verification": "literature_based_comparison",
+    "evidence_type": "Theory / representative evidence",
+    "source_urls": [
+      "https://ieeexplore.ieee.org/document/6795455/",
+      "https://proceedings.neurips.cc/paper/2017/hash/350db081a661525235354dd3e19b8c05-Abstract.html"
+    ]
+  },
+  {
+    "name_en": "Causal Representation Learning",
+    "name_ja": "因果表現学習",
+    "problem_ja": "観測の背後にある介入可能な因子を得る",
+    "objective_latex": "\\min\\,\\mathcal L_{pred}+\\lambda\\mathcal L_{invariance}\\;\\text{（例）}",
+    "state_representation_ja": "潜在因果変数",
+    "generative_model_ja": "SCM、モジュール化された機構",
+    "future_prediction_ja": "介入／ドメイン移動後の予測",
+    "uncertainty_ja": "同定仮定、事後、複数環境",
+    "information_gain_ja": "設計で追加可能",
+    "policy_selection_ja": "通常は下流で設計",
+    "learning_ja": "環境差、介入、制約による学習",
+    "complexity_ja": "仮説族・深層モデルの推定に依存",
+    "evidence_ja": "レビューは識別条件と例を整理",
+    "similarity_ja": "因子構造が生成モデルの候補になる",
+    "difference_ja": "予測相関と介入分布は区別。目的の軸が異なる",
+    "equivalence_conditions_ja": "因子化・介入・尤度が一致すればAIFのモデル側へ使用可",
+    "paper_ids": [
+      "AI-P069",
+      "AI-P040"
+    ],
+    "id": "AI-M15",
+    "domain_ids": [
+      "R05"
+    ],
+    "checked_on": "2026-12-05",
+    "difficulty": "Middle",
+    "verification": "literature_based_comparison",
+    "evidence_type": "Theory / representative evidence",
+    "source_urls": [
+      "https://arxiv.org/abs/2102.11107",
+      "https://www.nature.com/articles/s41467-026-77209-5"
+    ]
+  },
+  {
+    "name_en": "Causal Discovery",
+    "name_ja": "因果探索",
+    "problem_ja": "因果グラフ・機構の候補を推定する",
+    "objective_latex": "\\min_{W}\\,\\ell(W)+\\lambda\\lVert W\\rVert_1\\quad\\text{s.t. }h(W)=0",
+    "state_representation_ja": "観測変数・潜在因子、因果グラフ",
+    "generative_model_ja": "SCMまたは同等の独立性仮定",
+    "future_prediction_ja": "介入の反応をモデル化できる条件が必要",
+    "uncertainty_ja": "マルコフ同値類、サンプル、隠れ交絡",
+    "information_gain_ja": "能動的介入設計で利用可",
+    "policy_selection_ja": "介入先を選ぶ拡張あり",
+    "learning_ja": "スコア、制約、連続最適化",
+    "complexity_ja": "候補DAGは組合せ的。NOTEARSは連続制約",
+    "evidence_ja": "NOTEARSは合成・実データでグラフ推定を評価",
+    "similarity_ja": "モデル構造の識別に接点",
+    "difference_ja": "AI-P040の変更は既知因子によるフィードバック尤度",
+    "equivalence_conditions_ja": "候補を因果モデルとし介入尤度・識別条件を別途定めた場合のみ接続",
+    "paper_ids": [
+      "AI-P070",
+      "AI-P069",
+      "AI-P040"
+    ],
+    "id": "AI-M16",
+    "domain_ids": [
+      "R05"
+    ],
+    "checked_on": "2026-12-05",
+    "difficulty": "Middle",
+    "verification": "literature_based_comparison",
+    "evidence_type": "Theory / representative evidence",
+    "source_urls": [
+      "https://arxiv.org/abs/1803.01422",
+      "https://arxiv.org/abs/2102.11107",
+      "https://www.nature.com/articles/s41467-026-77209-5"
+    ]
+  },
+  {
+    "name_en": "Deep Active Inference",
+    "name_ja": "深層能動推論",
+    "problem_ja": "高次元の確率モデルで情報獲得と制御を行う",
+    "objective_latex": "\\min_{\\theta,\\phi}-\\mathcal L,\\quad\\min_\\pi G_{\\theta,\\phi}(\\pi)",
+    "state_representation_ja": "認識ネットの潜在確率変数",
+    "generative_model_ja": "学習されたモデル・階層遷移",
+    "future_prediction_ja": "潜在予測、深層軌道モデル",
+    "uncertainty_ja": "潜在、モデル、構造の扱いは実装に依存",
+    "information_gain_ja": "近似された状態・パラメータIG",
+    "policy_selection_ja": "計画またはamortized policy",
+    "learning_ja": "変分学習、モデル予測制御",
+    "complexity_ja": "ネットと計画の双方。近似で削減",
+    "evidence_ja": "AI-P039は実ロボットの限定課題で報告",
+    "similarity_ja": "能動推論の目的を学習生成モデルへ",
+    "difference_ja": "固定モデルの離散更新をそのまま適用できない",
+    "equivalence_conditions_ja": "小さいカテゴリ近似・既知モデルに制限した場合は部分対応",
+    "paper_ids": [
+      "AI-P023",
+      "AI-P039",
+      "AI-P053"
+    ],
+    "id": "AI-M17",
+    "domain_ids": [
+      "R05"
+    ],
+    "checked_on": "2026-12-05",
+    "difficulty": "Middle",
+    "verification": "literature_based_comparison",
+    "evidence_type": "Theory / representative evidence",
+    "source_urls": [
+      "https://arxiv.org/abs/2002.12636",
+      "https://keio.elsevierpure.com/en/publications/real-world-robot-control-by-deep-active-inference-with-a-temporal/",
+      "https://arxiv.org/abs/2510.23258"
+    ]
+  },
+  {
+    "name_en": "Embodied AI",
+    "name_ja": "身体化AI",
+    "problem_ja": "観測・行動ループで現実／仮想環境の課題を解く",
+    "objective_latex": "\\max E[\\mathrm{success}-\\lambda\\,\\mathrm{cost}]\\;\\text{（例）}",
+    "state_representation_ja": "画像、深度、地図、身体状態、履歴",
+    "generative_model_ja": "学習済み／既知／モデルフリーのすべてあり得る",
+    "future_prediction_ja": "課題依存",
+    "uncertainty_ja": "センサー・身体の不確実性",
+    "information_gain_ja": "能動センシングで導入可",
+    "policy_selection_ja": "ナビゲーション・操作・対話など",
+    "learning_ja": "模倣、RL、計画など",
+    "complexity_ja": "シミュレーション・センサー処理・制御が支配",
+    "evidence_ja": "Habitatは環境とナビゲーション比較を提供",
+    "similarity_ja": "行動でデータの取り方を変える",
+    "difference_ja": "身体化は設定で、能動推論はアルゴリズム族",
+    "equivalence_conditions_ja": "身体化課題で内部モデルとEFE等を使えば具体的インスタンスになる",
+    "paper_ids": [
+      "AI-P071",
+      "AI-P021",
+      "AI-P022"
+    ],
+    "id": "AI-M18",
+    "domain_ids": [
+      "R05"
+    ],
+    "checked_on": "2026-12-05",
+    "difficulty": "Middle",
+    "verification": "literature_based_comparison",
+    "evidence_type": "Theory / representative evidence",
+    "source_urls": [
+      "https://openaccess.thecvf.com/content_ICCV_2019/html/Savva_Habitat_A_Platform_for_Embodied_AI_Research_ICCV_2019_paper.html",
+      "https://arxiv.org/abs/2112.01871",
+      "https://pubmed.ncbi.nlm.nih.gov/35327872/"
+    ]
+  }
+]

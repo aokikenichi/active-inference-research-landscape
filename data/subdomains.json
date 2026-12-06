@@ -1,0 +1,197 @@
+[
+  {
+    "id": "N01",
+    "title_en": "Bayesian Brain & Predictive Processing",
+    "title_ja": "ベイズ脳と予測処理",
+    "domain_ids": [
+      "R06"
+    ],
+    "paper_ids": [
+      "AI-P001",
+      "AI-P002",
+      "AI-P031",
+      "AI-P080",
+      "AI-P093"
+    ],
+    "evidence_ids": [
+      "AI-E005",
+      "AI-E018"
+    ]
+  },
+  {
+    "id": "N02",
+    "title_en": "Neural Implementation",
+    "title_ja": "神経実装",
+    "domain_ids": [
+      "R06"
+    ],
+    "paper_ids": [
+      "AI-P011",
+      "AI-P031",
+      "AI-P042",
+      "AI-P049",
+      "AI-P076",
+      "AI-P077",
+      "AI-P087",
+      "AI-P088"
+    ],
+    "evidence_ids": [
+      "AI-E001",
+      "AI-E002",
+      "AI-E012",
+      "AI-E013"
+    ]
+  },
+  {
+    "id": "N03",
+    "title_en": "Perception & Attention",
+    "title_ja": "知覚と注意",
+    "domain_ids": [
+      "R06"
+    ],
+    "paper_ids": [
+      "AI-P079",
+      "AI-P080",
+      "AI-P081",
+      "AI-P083",
+      "AI-P084",
+      "AI-P085",
+      "AI-P086",
+      "AI-P104",
+      "AI-P105"
+    ],
+    "evidence_ids": [
+      "AI-E004",
+      "AI-E005",
+      "AI-E006",
+      "AI-E008",
+      "AI-E009",
+      "AI-E010",
+      "AI-E011",
+      "AI-E037",
+      "AI-E038"
+    ]
+  },
+  {
+    "id": "N04",
+    "title_en": "Decision Making & Learning",
+    "title_ja": "意思決定と学習",
+    "domain_ids": [
+      "R06"
+    ],
+    "paper_ids": [
+      "AI-P008",
+      "AI-P019",
+      "AI-P042",
+      "AI-P076",
+      "AI-P077",
+      "AI-P078",
+      "AI-P087",
+      "AI-P088"
+    ],
+    "evidence_ids": [
+      "AI-E001",
+      "AI-E002",
+      "AI-E003",
+      "AI-E012",
+      "AI-E013"
+    ]
+  },
+  {
+    "id": "N05",
+    "title_en": "Hippocampus & Cognitive Maps",
+    "title_ja": "海馬と認知地図",
+    "domain_ids": [
+      "R06"
+    ],
+    "paper_ids": [
+      "AI-P034",
+      "AI-P035",
+      "AI-P036",
+      "AI-P044",
+      "AI-P061",
+      "AI-P090",
+      "AI-P091",
+      "AI-P092",
+      "AI-P093"
+    ],
+    "evidence_ids": [
+      "AI-E015",
+      "AI-E016",
+      "AI-E017",
+      "AI-E018",
+      "AI-E019",
+      "AI-E020"
+    ]
+  },
+  {
+    "id": "N06",
+    "title_en": "Motor Control & Embodied Cognition",
+    "title_ja": "運動制御と身体性",
+    "domain_ids": [
+      "R06"
+    ],
+    "paper_ids": [
+      "AI-P014",
+      "AI-P042",
+      "AI-P079",
+      "AI-P097",
+      "AI-P106"
+    ],
+    "evidence_ids": [
+      "AI-E004",
+      "AI-E024",
+      "AI-E036"
+    ]
+  },
+  {
+    "id": "N07",
+    "title_en": "Interoception, Emotion & Clinical Models",
+    "title_ja": "内受容感覚・感情・臨床モデル",
+    "domain_ids": [
+      "R06"
+    ],
+    "paper_ids": [
+      "AI-P009",
+      "AI-P019",
+      "AI-P029",
+      "AI-P082",
+      "AI-P089"
+    ],
+    "evidence_ids": [
+      "AI-E007",
+      "AI-E014"
+    ]
+  },
+  {
+    "id": "N08",
+    "title_en": "Consciousness & Self",
+    "title_ja": "意識と自己",
+    "domain_ids": [
+      "R06"
+    ],
+    "paper_ids": [
+      "AI-P029",
+      "AI-P030",
+      "AI-P050",
+      "AI-P049"
+    ],
+    "evidence_ids": []
+  },
+  {
+    "id": "N09",
+    "title_en": "Social & Collective Cognition",
+    "title_ja": "社会認知と集団認知",
+    "domain_ids": [
+      "R06",
+      "R09"
+    ],
+    "paper_ids": [
+      "AI-P051",
+      "AI-P101"
+    ],
+    "evidence_ids": [
+      "AI-E029"
+    ]
+  }
+]

@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760" role="img" aria-labelledby="title"><title id="title">数式詳細のワイヤーフレーム</title>
+<rect width="1200" height="760" fill="#eff3f5"/>
+<g font-family="system-ui,sans-serif" fill="#142a39">
+<text x="40" y="42" font-size="24" font-weight="700">数式詳細</text>
+<text x="40" y="82" font-size="16">デスクトップ</text>
+<rect x="40" y="95" width="746" height="628" rx="8" fill="white" stroke="#8a9bab"/>
+<rect x="58" y="111" width="710" height="36" rx="7" fill="#e9f1f7" stroke="#8a9bab"/>
+<text x="70" y="135" font-size="15">ナビ / パンくず</text>
+<rect x="58" y="163" width="710" height="70" rx="7" fill="#e9f1f7" stroke="#8a9bab"/>
+<text x="70" y="187" font-size="15">数式名・問い</text>
+<rect x="58" y="247" width="500" height="89" rx="7" fill="#e9f1f7" stroke="#8a9bab"/>
+<text x="70" y="271" font-size="15">式 / 記号 / コピー</text>
+<rect x="58" y="354" width="500" height="145" rx="7" fill="#e9f1f7" stroke="#8a9bab"/>
+<text x="70" y="378" font-size="15">導出・条件・数値例</text>
+<rect x="58" y="517" width="500" height="145" rx="7" fill="#e9f1f7" stroke="#8a9bab"/>
+<text x="70" y="541" font-size="15">図と読み方</text>
+<rect x="575" y="247" width="193" height="415" rx="7" fill="#e9f1f7" stroke="#8a9bab"/>
+<text x="587" y="271" font-size="15">式の依存・文献・Lab</text>
+<text x="824" y="82" font-size="16">モバイル</text>
+<rect x="824" y="95" width="338" height="628" rx="8" fill="white" stroke="#8a9bab"/>
+<rect x="838" y="112" width="310" height="65" rx="7" fill="#e9f1f7" stroke="#8a9bab"/>
+<text x="850" y="136" font-size="15">パンくず</text>
+<rect x="838" y="196" width="310" height="65" rx="7" fill="#e9f1f7" stroke="#8a9bab"/>
+<text x="850" y="220" font-size="15">数式名・問い</text>
+<rect x="838" y="280" width="310" height="65" rx="7" fill="#e9f1f7" stroke="#8a9bab"/>
+<text x="850" y="304" font-size="15">式・コピー</text>
+<rect x="838" y="364" width="310" height="65" rx="7" fill="#e9f1f7" stroke="#8a9bab"/>
+<text x="850" y="388" font-size="15">記号と成立条件</text>
+<rect x="838" y="448" width="310" height="65" rx="7" fill="#e9f1f7" stroke="#8a9bab"/>
+<text x="850" y="472" font-size="15">導出・数値例</text>
+<rect x="838" y="532" width="310" height="65" rx="7" fill="#e9f1f7" stroke="#8a9bab"/>
+<text x="850" y="556" font-size="15">共有図・読み方</text>
+<rect x="838" y="616" width="310" height="65" rx="7" fill="#e9f1f7" stroke="#8a9bab"/>
+<text x="850" y="640" font-size="15">論文とLab</text>
+</g></svg>

@@ -1,0 +1,46 @@
+{
+  "home": "home",
+  "primary": [
+    "getting-started",
+    "landscape",
+    "mathematics",
+    "paper-explorer",
+    "labs",
+    "evidence-explorer"
+  ],
+  "mobile": [
+    "getting-started",
+    "landscape",
+    "mathematics",
+    "paper-explorer",
+    "labs",
+    "evidence-explorer",
+    "reading-guide",
+    "glossary",
+    "about"
+  ],
+  "secondary": {
+    "getting-started": [
+      "reading-guide"
+    ],
+    "landscape": [
+      "ai-robotics",
+      "brain-mind",
+      "artificial-reasoning",
+      "timeline",
+      "beyond-llms"
+    ],
+    "evidence-explorer": [
+      "claim-explorer",
+      "critiques",
+      "open-questions"
+    ]
+  },
+  "footer": [
+    "reading-guide",
+    "glossary",
+    "about"
+  ],
+  "breadcrumbs": "sitemap parent chains",
+  "keyboard": "native links and disclosure"
+}

@@ -1,0 +1,106 @@
+[
+  {
+    "id": "DR-01",
+    "source_domain_id": "R01",
+    "target_domain_id": "R02",
+    "relation_type": "theoretical_basis",
+    "description_ja": "ベイズ的推論と自己組織化の理論的前史",
+    "citation_verified": false
+  },
+  {
+    "id": "DR-02",
+    "source_domain_id": "R01",
+    "target_domain_id": "R06",
+    "relation_type": "theoretical_basis",
+    "description_ja": "予測符号化とベイズ脳",
+    "citation_verified": false
+  },
+  {
+    "id": "DR-03",
+    "source_domain_id": "R02",
+    "target_domain_id": "R03",
+    "relation_type": "theoretical_basis",
+    "description_ja": "変分推論との数理的接点",
+    "citation_verified": false
+  },
+  {
+    "id": "DR-04",
+    "source_domain_id": "R03",
+    "target_domain_id": "R04",
+    "relation_type": "extension",
+    "description_ja": "逐次生成モデルと方策評価",
+    "citation_verified": false
+  },
+  {
+    "id": "DR-05",
+    "source_domain_id": "R04",
+    "target_domain_id": "R05",
+    "relation_type": "application",
+    "description_ja": "計算論からアルゴリズムへ",
+    "citation_verified": false
+  },
+  {
+    "id": "DR-06",
+    "source_domain_id": "R04",
+    "target_domain_id": "R06",
+    "relation_type": "empirical_question",
+    "description_ja": "行動・神経データ上の予測",
+    "citation_verified": false
+  },
+  {
+    "id": "DR-07",
+    "source_domain_id": "R04",
+    "target_domain_id": "R07",
+    "relation_type": "application",
+    "description_ja": "感覚融合と制御",
+    "citation_verified": false
+  },
+  {
+    "id": "DR-08",
+    "source_domain_id": "R03",
+    "target_domain_id": "R08",
+    "relation_type": "extension",
+    "description_ja": "モデル構造の情報利得",
+    "citation_verified": false
+  },
+  {
+    "id": "DR-09",
+    "source_domain_id": "R07",
+    "target_domain_id": "R08",
+    "relation_type": "conceptual",
+    "description_ja": "動きながら規則や関係を学ぶ",
+    "citation_verified": false
+  },
+  {
+    "id": "DR-10",
+    "source_domain_id": "R06",
+    "target_domain_id": "R09",
+    "relation_type": "extension",
+    "description_ja": "他者と共同状態を推定",
+    "citation_verified": false
+  },
+  {
+    "id": "DR-11",
+    "source_domain_id": "R02",
+    "target_domain_id": "R10",
+    "relation_type": "critique",
+    "description_ja": "FEPの成立条件",
+    "citation_verified": false
+  },
+  {
+    "id": "DR-12",
+    "source_domain_id": "R06",
+    "target_domain_id": "R10",
+    "relation_type": "critique",
+    "description_ja": "モデル識別と神経実装",
+    "citation_verified": false
+  },
+  {
+    "id": "DR-13",
+    "source_domain_id": "R05",
+    "target_domain_id": "R10",
+    "relation_type": "alternative",
+    "description_ja": "RL・MPC等との比較",
+    "citation_verified": false
+  }
+]

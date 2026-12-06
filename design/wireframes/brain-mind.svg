@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760" role="img" aria-labelledby="title"><title id="title">Brain &amp; Mindのワイヤーフレーム</title>
+<rect width="1200" height="760" fill="#eff3f5"/>
+<g font-family="system-ui,sans-serif" fill="#142a39">
+<text x="40" y="42" font-size="24" font-weight="700">Brain &amp; Mind</text>
+<text x="40" y="82" font-size="16">デスクトップ</text>
+<rect x="40" y="95" width="746" height="628" rx="8" fill="white" stroke="#8a9bab"/>
+<rect x="58" y="111" width="710" height="36" rx="7" fill="#e9f1f7" stroke="#8a9bab"/>
+<text x="70" y="135" font-size="15">ナビ / 脳と認知</text>
+<rect x="58" y="165" width="710" height="86" rx="7" fill="#e9f1f7" stroke="#8a9bab"/>
+<text x="70" y="189" font-size="15">何が脳の計算として検証できるか</text>
+<rect x="58" y="265" width="458" height="168" rx="7" fill="#e9f1f7" stroke="#8a9bab"/>
+<text x="70" y="289" font-size="15">3×3サブ領域カード</text>
+<rect x="532" y="265" width="236" height="168" rx="7" fill="#e9f1f7" stroke="#8a9bab"/>
+<text x="544" y="289" font-size="15">Precision・証拠への入口</text>
+<rect x="58" y="455" width="710" height="220" rx="7" fill="#e9f1f7" stroke="#8a9bab"/>
+<text x="70" y="479" font-size="15">選んだ領域の解説 / 競合理論 / 代表Evidence</text>
+<text x="824" y="82" font-size="16">モバイル</text>
+<rect x="824" y="95" width="338" height="628" rx="8" fill="white" stroke="#8a9bab"/>
+<rect x="838" y="112" width="310" height="65" rx="7" fill="#e9f1f7" stroke="#8a9bab"/>
+<text x="850" y="136" font-size="15">パンくず / 脳と認知</text>
+<rect x="838" y="196" width="310" height="65" rx="7" fill="#e9f1f7" stroke="#8a9bab"/>
+<text x="850" y="220" font-size="15">問いと前提</text>
+<rect x="838" y="280" width="310" height="65" rx="7" fill="#e9f1f7" stroke="#8a9bab"/>
+<text x="850" y="304" font-size="15">サブ領域カード</text>
+<rect x="838" y="364" width="310" height="65" rx="7" fill="#e9f1f7" stroke="#8a9bab"/>
+<text x="850" y="388" font-size="15">Precisionへの入口</text>
+<rect x="838" y="448" width="310" height="65" rx="7" fill="#e9f1f7" stroke="#8a9bab"/>
+<text x="850" y="472" font-size="15">実証研究 / 限界</text>
+<rect x="838" y="532" width="310" height="65" rx="7" fill="#e9f1f7" stroke="#8a9bab"/>
+<text x="850" y="556" font-size="15">競合理論</text>
+<rect x="838" y="616" width="310" height="65" rx="7" fill="#e9f1f7" stroke="#8a9bab"/>
+<text x="850" y="640" font-size="15">Evidenceを読む</text>
+</g></svg>

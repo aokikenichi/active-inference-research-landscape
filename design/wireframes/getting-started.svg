@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760" role="img" aria-labelledby="title"><title id="title">Getting Startedのワイヤーフレーム</title>
+<rect width="1200" height="760" fill="#eff3f5"/>
+<g font-family="system-ui,sans-serif" fill="#142a39">
+<text x="40" y="42" font-size="24" font-weight="700">Getting Started</text>
+<text x="40" y="82" font-size="16">デスクトップ</text>
+<rect x="40" y="95" width="746" height="628" rx="8" fill="white" stroke="#8a9bab"/>
+<rect x="58" y="111" width="710" height="36" rx="7" fill="#e9f1f7" stroke="#8a9bab"/>
+<text x="70" y="135" font-size="15">ナビ / パンくず</text>
+<rect x="58" y="165" width="710" height="75" rx="7" fill="#e9f1f7" stroke="#8a9bab"/>
+<text x="70" y="189" font-size="15">導入の問い / 30秒 / 5分 / 30分</text>
+<rect x="58" y="259" width="494" height="258" rx="7" fill="#e9f1f7" stroke="#8a9bab"/>
+<text x="70" y="283" font-size="15">駅で考える本文と図</text>
+<rect x="570" y="259" width="198" height="258" rx="7" fill="#e9f1f7" stroke="#8a9bab"/>
+<text x="582" y="283" font-size="15">章内目次 / 関連Lab</text>
+<rect x="58" y="542" width="710" height="110" rx="7" fill="#e9f1f7" stroke="#8a9bab"/>
+<text x="70" y="566" font-size="15">対応する式と次の読み物</text>
+<text x="824" y="82" font-size="16">モバイル</text>
+<rect x="824" y="95" width="338" height="628" rx="8" fill="white" stroke="#8a9bab"/>
+<rect x="838" y="112" width="310" height="65" rx="7" fill="#e9f1f7" stroke="#8a9bab"/>
+<text x="850" y="136" font-size="15">ナビ / パンくず</text>
+<rect x="838" y="196" width="310" height="65" rx="7" fill="#e9f1f7" stroke="#8a9bab"/>
+<text x="850" y="220" font-size="15">導入の問い</text>
+<rect x="838" y="280" width="310" height="65" rx="7" fill="#e9f1f7" stroke="#8a9bab"/>
+<text x="850" y="304" font-size="15">30秒 / 5分 / 30分</text>
+<rect x="838" y="364" width="310" height="65" rx="7" fill="#e9f1f7" stroke="#8a9bab"/>
+<text x="850" y="388" font-size="15">開閉できる目次</text>
+<rect x="838" y="448" width="310" height="65" rx="7" fill="#e9f1f7" stroke="#8a9bab"/>
+<text x="850" y="472" font-size="15">駅で考える本文と図</text>
+<rect x="838" y="532" width="310" height="65" rx="7" fill="#e9f1f7" stroke="#8a9bab"/>
+<text x="850" y="556" font-size="15">関連Lab / 式</text>
+<rect x="838" y="616" width="310" height="65" rx="7" fill="#e9f1f7" stroke="#8a9bab"/>
+<text x="850" y="640" font-size="15">次の読み物</text>
+</g></svg>

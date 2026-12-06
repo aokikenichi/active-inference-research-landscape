@@ -1,0 +1,113 @@
+[
+  {
+    "id": "PRE-01",
+    "term_en": "Gaussian Precision",
+    "term_ja": "ガウス分布の精度",
+    "definition_ja": "逆分散。多変量では共分散の逆行列。",
+    "category": "precision_usage",
+    "paper_ids": [
+      "AI-P016"
+    ],
+    "evidence_ids": []
+  },
+  {
+    "id": "PRE-02",
+    "term_en": "Sensory Precision",
+    "term_ja": "感覚チャネルの信頼度",
+    "definition_ja": "感覚チャネルの信頼性を指す。離散モデルでの機能的ラベル。",
+    "category": "precision_usage",
+    "paper_ids": [
+      "AI-P079",
+      "AI-P083"
+    ],
+    "evidence_ids": [
+      "AI-E004",
+      "AI-E008"
+    ]
+  },
+  {
+    "id": "PRE-03",
+    "term_en": "Likelihood Precision",
+    "term_ja": "尤度の鋭さ",
+    "definition_ja": "状態ごとの観測確率の集中度。感覚信頼度はその用途の一つ。",
+    "category": "precision_usage",
+    "paper_ids": [
+      "AI-P016",
+      "AI-P083"
+    ],
+    "evidence_ids": [
+      "AI-E008"
+    ]
+  },
+  {
+    "id": "PRE-04",
+    "term_en": "Prediction-error Precision",
+    "term_ja": "予測誤差の精度",
+    "definition_ja": "誤差項に掛かる重み。どの誤差に掛かるかを明示。",
+    "category": "precision_usage",
+    "paper_ids": [
+      "AI-P083",
+      "AI-P085",
+      "AI-P105"
+    ],
+    "evidence_ids": [
+      "AI-E008",
+      "AI-E010",
+      "AI-E038"
+    ]
+  },
+  {
+    "id": "PRE-05",
+    "term_en": "Policy Precision",
+    "term_ja": "方策精度",
+    "definition_ja": "方策softmaxの逆温度。観測チャネルを変えない。",
+    "category": "precision_usage",
+    "paper_ids": [
+      "AI-P011",
+      "AI-P076",
+      "AI-P077"
+    ],
+    "evidence_ids": [
+      "AI-E001",
+      "AI-E002"
+    ]
+  },
+  {
+    "id": "PRE-06",
+    "term_en": "Prior Confidence",
+    "term_ja": "事前の確信度",
+    "definition_ja": "事前分布の集中度。どの分布の事前かによって定義が異なる。",
+    "category": "precision_usage",
+    "paper_ids": [
+      "AI-P019",
+      "AI-P084"
+    ],
+    "evidence_ids": [
+      "AI-E009"
+    ]
+  },
+  {
+    "id": "PRE-07",
+    "term_en": "Dirichlet Concentration",
+    "term_ja": "ディリクレ集中度",
+    "definition_ja": "同じ平均の下でのパラメータ事前の集中度。",
+    "category": "precision_usage",
+    "paper_ids": [
+      "AI-P010",
+      "AI-P016"
+    ],
+    "evidence_ids": []
+  },
+  {
+    "id": "PRE-08",
+    "term_en": "Preference Strength",
+    "term_ja": "選好の強さ",
+    "definition_ja": "選好ロジットの倍率。結果の価値差を変える関連量。",
+    "category": "related_quantity",
+    "paper_ids": [
+      "AI-P016",
+      "AI-P048"
+    ],
+    "evidence_ids": []
+  }
+]

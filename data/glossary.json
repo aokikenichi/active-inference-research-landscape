@@ -1,0 +1,1046 @@
+[
+  {
+    "id": "AI-G001",
+    "term_en": "Active Inference",
+    "term_ja": "能動推論",
+    "definition_ja": "生成モデル下でbeliefとaction/policyを推論する枠組み",
+    "domain_ids": [
+      "R03",
+      "R04"
+    ],
+    "paper_ids": [
+      "AI-P016"
+    ],
+    "difficulty": "Entry",
+    "verification": "editorial_review",
+    "checked_on": "2026-12-05",
+    "equation_ids": []
+  },
+  {
+    "id": "AI-G002",
+    "term_en": "Free Energy Principle",
+    "term_ja": "自由エネルギー原理",
+    "definition_ja": "自己組織化とmodel evidence/free energyを結ぶ原理",
+    "domain_ids": [
+      "R02"
+    ],
+    "paper_ids": [
+      "AI-P003",
+      "AI-P004"
+    ],
+    "difficulty": "Advanced",
+    "verification": "editorial_review",
+    "checked_on": "2026-12-05",
+    "equation_ids": []
+  },
+  {
+    "id": "AI-G003",
+    "term_en": "Variational Free Energy",
+    "term_ja": "変分自由エネルギー",
+    "definition_ja": "negative ELBOに相当する変分目的",
+    "domain_ids": [
+      "R03"
+    ],
+    "paper_ids": [
+      "AI-P003"
+    ],
+    "difficulty": "Middle",
+    "verification": "editorial_review",
+    "checked_on": "2026-12-05",
+    "equation_ids": [
+      "EQ-010"
+    ]
+  },
+  {
+    "id": "AI-G004",
+    "term_en": "Expected Free Energy",
+    "term_ja": "期待自由エネルギー",
+    "definition_ja": "future policyを評価する目的関数",
+    "domain_ids": [
+      "R03"
+    ],
+    "paper_ids": [
+      "AI-P008",
+      "AI-P018"
+    ],
+    "difficulty": "Advanced",
+    "verification": "editorial_review",
+    "checked_on": "2026-12-05",
+    "equation_ids": [
+      "EQ-022"
+    ]
+  },
+  {
+    "id": "AI-G005",
+    "term_en": "Generalised Free Energy",
+    "term_ja": "一般化自由エネルギー",
+    "definition_ja": "future outcomeをlatentとして含む定式化",
+    "domain_ids": [
+      "R03"
+    ],
+    "paper_ids": [
+      "AI-P015"
+    ],
+    "difficulty": "Advanced",
+    "verification": "editorial_review",
+    "checked_on": "2026-12-05",
+    "equation_ids": []
+  },
+  {
+    "id": "AI-G006",
+    "term_en": "Generative Model",
+    "term_ja": "生成モデル",
+    "definition_ja": "観測と潜在変数のjoint distribution",
+    "domain_ids": [
+      "R03"
+    ],
+    "paper_ids": [
+      "AI-P016"
+    ],
+    "difficulty": "Entry",
+    "verification": "editorial_review",
+    "checked_on": "2026-12-05",
+    "equation_ids": [
+      "EQ-007"
+    ]
+  },
+  {
+    "id": "AI-G007",
+    "term_en": "Generative Process",
+    "term_ja": "生成過程",
+    "definition_ja": "実際の環境側の観測発生過程",
+    "domain_ids": [
+      "R03"
+    ],
+    "paper_ids": [
+      "AI-P019"
+    ],
+    "difficulty": "Entry",
+    "verification": "editorial_review",
+    "checked_on": "2026-12-05",
+    "equation_ids": []
+  },
+  {
+    "id": "AI-G008",
+    "term_en": "Hidden State",
+    "term_ja": "潜在状態",
+    "definition_ja": "直接観測できない世界状態",
+    "domain_ids": [
+      "R03"
+    ],
+    "paper_ids": [
+      "AI-P016"
+    ],
+    "difficulty": "Entry",
+    "verification": "editorial_review",
+    "checked_on": "2026-12-05",
+    "equation_ids": []
+  },
+  {
+    "id": "AI-G009",
+    "term_en": "Observation",
+    "term_ja": "観測",
+    "definition_ja": "sensory outcome",
+    "domain_ids": [
+      "R03"
+    ],
+    "paper_ids": [
+      "AI-P016"
+    ],
+    "difficulty": "Entry",
+    "verification": "editorial_review",
+    "checked_on": "2026-12-05",
+    "equation_ids": []
+  },
+  {
+    "id": "AI-G010",
+    "term_en": "Policy",
+    "term_ja": "方策",
+    "definition_ja": "履歴または信念から行動への写像。開ループ離散能動推論では固定行動列を政策候補にすることが多い。",
+    "domain_ids": [
+      "R04"
+    ],
+    "paper_ids": [
+      "AI-P016"
+    ],
+    "difficulty": "Entry",
+    "verification": "editorial_review",
+    "checked_on": "2026-12-05",
+    "equation_ids": []
+  },
+  {
+    "id": "AI-G011",
+    "term_en": "Prior Preference",
+    "term_ja": "事前選好",
+    "definition_ja": "望ましい結果を重みづけするターゲット分布。環境結果の予測分布と区別する。",
+    "domain_ids": [
+      "R04"
+    ],
+    "paper_ids": [
+      "AI-P016"
+    ],
+    "difficulty": "Middle",
+    "verification": "editorial_review",
+    "checked_on": "2026-12-05",
+    "equation_ids": []
+  },
+  {
+    "id": "AI-G012",
+    "term_en": "Epistemic Value",
+    "term_ja": "認識的価値",
+    "definition_ja": "uncertainty reductionの価値",
+    "domain_ids": [
+      "R04"
+    ],
+    "paper_ids": [
+      "AI-P008"
+    ],
+    "difficulty": "Middle",
+    "verification": "editorial_review",
+    "checked_on": "2026-12-05",
+    "equation_ids": []
+  },
+  {
+    "id": "AI-G013",
+    "term_en": "Pragmatic Value",
+    "term_ja": "実用的価値",
+    "definition_ja": "preferred outcome達成側の価値",
+    "domain_ids": [
+      "R04"
+    ],
+    "paper_ids": [
+      "AI-P008"
+    ],
+    "difficulty": "Middle",
+    "verification": "editorial_review",
+    "checked_on": "2026-12-05",
+    "equation_ids": []
+  },
+  {
+    "id": "AI-G014",
+    "term_en": "Information Gain",
+    "term_ja": "情報利得",
+    "definition_ja": "posteriorとpriorのKL差等",
+    "domain_ids": [
+      "R03"
+    ],
+    "paper_ids": [
+      "AI-P008"
+    ],
+    "difficulty": "Middle",
+    "verification": "editorial_review",
+    "checked_on": "2026-12-05",
+    "equation_ids": [
+      "EQ-006"
+    ]
+  },
+  {
+    "id": "AI-G015",
+    "term_en": "Salience",
+    "term_ja": "サリエンス",
+    "definition_ja": "state uncertaintyのexpected reduction",
+    "domain_ids": [
+      "R04"
+    ],
+    "paper_ids": [
+      "AI-P040"
+    ],
+    "difficulty": "Middle",
+    "verification": "editorial_review",
+    "checked_on": "2026-12-05",
+    "equation_ids": []
+  },
+  {
+    "id": "AI-G016",
+    "term_en": "Novelty",
+    "term_ja": "新奇性",
+    "definition_ja": "parameter uncertainty reduction",
+    "domain_ids": [
+      "R04"
+    ],
+    "paper_ids": [
+      "AI-P040"
+    ],
+    "difficulty": "Middle",
+    "verification": "editorial_review",
+    "checked_on": "2026-12-05",
+    "equation_ids": []
+  },
+  {
+    "id": "AI-G017",
+    "term_en": "Model Information Gain",
+    "term_ja": "モデル情報利得",
+    "definition_ja": "structure/model uncertainty reduction",
+    "domain_ids": [
+      "R08"
+    ],
+    "paper_ids": [
+      "AI-P040"
+    ],
+    "difficulty": "Advanced",
+    "verification": "editorial_review",
+    "checked_on": "2026-12-05",
+    "equation_ids": [
+      "EQ-006"
+    ]
+  },
+  {
+    "id": "AI-G018",
+    "term_en": "Precision",
+    "term_ja": "精度",
+    "definition_ja": "Gaussian精度は分散の逆数（多変量なら共分散の逆行列）。方策精度の定義は逆温度。",
+    "domain_ids": [
+      "R06"
+    ],
+    "paper_ids": [
+      "AI-P004"
+    ],
+    "difficulty": "Middle",
+    "verification": "editorial_review",
+    "checked_on": "2026-12-05",
+    "equation_ids": []
+  },
+  {
+    "id": "AI-G019",
+    "term_en": "Prediction Error",
+    "term_ja": "予測誤差",
+    "definition_ja": "actual inputとpredictionの差",
+    "domain_ids": [
+      "R06"
+    ],
+    "paper_ids": [
+      "AI-P001"
+    ],
+    "difficulty": "Entry",
+    "verification": "editorial_review",
+    "checked_on": "2026-12-05",
+    "equation_ids": []
+  },
+  {
+    "id": "AI-G020",
+    "term_en": "Predictive Coding",
+    "term_ja": "予測符号化",
+    "definition_ja": "prediction/error message passing",
+    "domain_ids": [
+      "R01",
+      "R06"
+    ],
+    "paper_ids": [
+      "AI-P001"
+    ],
+    "difficulty": "Entry",
+    "verification": "editorial_review",
+    "checked_on": "2026-12-05",
+    "equation_ids": []
+  },
+  {
+    "id": "AI-G021",
+    "term_en": "Predictive Processing",
+    "term_ja": "予測処理",
+    "definition_ja": "prediction-based cognitionの広い枠組み",
+    "domain_ids": [
+      "R01"
+    ],
+    "paper_ids": [
+      "AI-P031"
+    ],
+    "difficulty": "Entry",
+    "verification": "editorial_review",
+    "checked_on": "2026-12-05",
+    "equation_ids": []
+  },
+  {
+    "id": "AI-G022",
+    "term_en": "Bayesian Brain",
+    "term_ja": "ベイズ脳仮説",
+    "definition_ja": "神経系がuncertaintyを確率的に扱う仮説",
+    "domain_ids": [
+      "R01"
+    ],
+    "paper_ids": [
+      "AI-P002"
+    ],
+    "difficulty": "Entry",
+    "verification": "editorial_review",
+    "checked_on": "2026-12-05",
+    "equation_ids": [
+      "EQ-002"
+    ]
+  },
+  {
+    "id": "AI-G023",
+    "term_en": "Variational Inference",
+    "term_ja": "変分推論",
+    "definition_ja": "posterior approximationをoptimizationで解く",
+    "domain_ids": [
+      "R03"
+    ],
+    "paper_ids": [
+      "AI-P003"
+    ],
+    "difficulty": "Middle",
+    "verification": "editorial_review",
+    "checked_on": "2026-12-05",
+    "equation_ids": []
+  },
+  {
+    "id": "AI-G024",
+    "term_en": "ELBO",
+    "term_ja": "Evidence Lower Bound",
+    "definition_ja": "log evidenceの下界",
+    "domain_ids": [
+      "R03"
+    ],
+    "paper_ids": [
+      "AI-P003"
+    ],
+    "difficulty": "Middle",
+    "verification": "editorial_review",
+    "checked_on": "2026-12-05",
+    "equation_ids": [
+      "EQ-009"
+    ]
+  },
+  {
+    "id": "AI-G025",
+    "term_en": "KL Divergence",
+    "term_ja": "KLダイバージェンス",
+    "definition_ja": "分布間の非対称divergence",
+    "domain_ids": [
+      "R03"
+    ],
+    "paper_ids": [
+      "AI-P019"
+    ],
+    "difficulty": "Middle",
+    "verification": "editorial_review",
+    "checked_on": "2026-12-05",
+    "equation_ids": [
+      "EQ-005"
+    ]
+  },
+  {
+    "id": "AI-G026",
+    "term_en": "Entropy",
+    "term_ja": "エントロピー",
+    "definition_ja": "distribution uncertainty",
+    "domain_ids": [
+      "R03"
+    ],
+    "paper_ids": [
+      "AI-P019"
+    ],
+    "difficulty": "Entry",
+    "verification": "editorial_review",
+    "checked_on": "2026-12-05",
+    "equation_ids": [
+      "EQ-004"
+    ]
+  },
+  {
+    "id": "AI-G027",
+    "term_en": "Mutual Information",
+    "term_ja": "相互情報量",
+    "definition_ja": "変数間のinformation dependence",
+    "domain_ids": [
+      "R03"
+    ],
+    "paper_ids": [
+      "AI-P008"
+    ],
+    "difficulty": "Middle",
+    "verification": "editorial_review",
+    "checked_on": "2026-12-05",
+    "equation_ids": []
+  },
+  {
+    "id": "AI-G028",
+    "term_en": "POMDP",
+    "term_ja": "部分観測マルコフ決定過程",
+    "definition_ja": "latent-state sequential decision model",
+    "domain_ids": [
+      "R03"
+    ],
+    "paper_ids": [
+      "AI-P007"
+    ],
+    "difficulty": "Middle",
+    "verification": "editorial_review",
+    "checked_on": "2026-12-05",
+    "equation_ids": [
+      "EQ-015"
+    ]
+  },
+  {
+    "id": "AI-G029",
+    "term_en": "A Matrix",
+    "term_ja": "A行列",
+    "definition_ja": "observation likelihood",
+    "domain_ids": [
+      "R03"
+    ],
+    "paper_ids": [
+      "AI-P019"
+    ],
+    "difficulty": "Entry",
+    "verification": "editorial_review",
+    "checked_on": "2026-12-05",
+    "equation_ids": []
+  },
+  {
+    "id": "AI-G030",
+    "term_en": "B Matrix",
+    "term_ja": "B行列",
+    "definition_ja": "transition model",
+    "domain_ids": [
+      "R03"
+    ],
+    "paper_ids": [
+      "AI-P019"
+    ],
+    "difficulty": "Entry",
+    "verification": "editorial_review",
+    "checked_on": "2026-12-05",
+    "equation_ids": []
+  },
+  {
+    "id": "AI-G031",
+    "term_en": "C Vector",
+    "term_ja": "Cベクトル",
+    "definition_ja": "outcome preference",
+    "domain_ids": [
+      "R03"
+    ],
+    "paper_ids": [
+      "AI-P019"
+    ],
+    "difficulty": "Entry",
+    "verification": "editorial_review",
+    "checked_on": "2026-12-05",
+    "equation_ids": []
+  },
+  {
+    "id": "AI-G032",
+    "term_en": "D Vector",
+    "term_ja": "Dベクトル",
+    "definition_ja": "initial-state prior",
+    "domain_ids": [
+      "R03"
+    ],
+    "paper_ids": [
+      "AI-P019"
+    ],
+    "difficulty": "Entry",
+    "verification": "editorial_review",
+    "checked_on": "2026-12-05",
+    "equation_ids": []
+  },
+  {
+    "id": "AI-G033",
+    "term_en": "E Vector",
+    "term_ja": "Eベクトル",
+    "definition_ja": "policy prior/habit",
+    "domain_ids": [
+      "R03"
+    ],
+    "paper_ids": [
+      "AI-P041"
+    ],
+    "difficulty": "Middle",
+    "verification": "editorial_review",
+    "checked_on": "2026-12-05",
+    "equation_ids": []
+  },
+  {
+    "id": "AI-G034",
+    "term_en": "Message Passing",
+    "term_ja": "メッセージパッシング",
+    "definition_ja": "factor graph上のbelief update",
+    "domain_ids": [
+      "R03"
+    ],
+    "paper_ids": [
+      "AI-P011",
+      "AI-P016"
+    ],
+    "difficulty": "Advanced",
+    "verification": "editorial_review",
+    "checked_on": "2026-12-05",
+    "equation_ids": []
+  },
+  {
+    "id": "AI-G035",
+    "term_en": "Bayesian Model Reduction",
+    "term_ja": "ベイズモデル縮約",
+    "definition_ja": "full model posteriorからreduced model evidenceを評価",
+    "domain_ids": [
+      "R08"
+    ],
+    "paper_ids": [
+      "AI-P040"
+    ],
+    "difficulty": "Advanced",
+    "verification": "editorial_review",
+    "checked_on": "2026-12-05",
+    "equation_ids": [
+      "EQ-002",
+      "EQ-028"
+    ]
+  },
+  {
+    "id": "AI-G036",
+    "term_en": "Bayesian Model Selection",
+    "term_ja": "ベイズモデル選択",
+    "definition_ja": "model evidenceによるhypothesis比較",
+    "domain_ids": [
+      "R08"
+    ],
+    "paper_ids": [
+      "AI-P040"
+    ],
+    "difficulty": "Middle",
+    "verification": "editorial_review",
+    "checked_on": "2026-12-05",
+    "equation_ids": [
+      "EQ-002"
+    ]
+  },
+  {
+    "id": "AI-G037",
+    "term_en": "State Inference",
+    "term_ja": "状態推論",
+    "definition_ja": "hidden state posterior推定",
+    "domain_ids": [
+      "R04"
+    ],
+    "paper_ids": [
+      "AI-P016"
+    ],
+    "difficulty": "Entry",
+    "verification": "editorial_review",
+    "checked_on": "2026-12-05",
+    "equation_ids": []
+  },
+  {
+    "id": "AI-G038",
+    "term_en": "Parameter Learning",
+    "term_ja": "パラメータ学習",
+    "definition_ja": "model parameter posterior更新",
+    "domain_ids": [
+      "R04"
+    ],
+    "paper_ids": [
+      "AI-P010"
+    ],
+    "difficulty": "Middle",
+    "verification": "editorial_review",
+    "checked_on": "2026-12-05",
+    "equation_ids": []
+  },
+  {
+    "id": "AI-G039",
+    "term_en": "Structure Learning",
+    "term_ja": "構造学習",
+    "definition_ja": "model form/structureの推定",
+    "domain_ids": [
+      "R08"
+    ],
+    "paper_ids": [
+      "AI-P040"
+    ],
+    "difficulty": "Advanced",
+    "verification": "editorial_review",
+    "checked_on": "2026-12-05",
+    "equation_ids": []
+  },
+  {
+    "id": "AI-G040",
+    "term_en": "Active Learning",
+    "term_ja": "能動学習",
+    "definition_ja": "informative sampleを選ぶ学習",
+    "domain_ids": [
+      "R08"
+    ],
+    "paper_ids": [
+      "AI-P040"
+    ],
+    "difficulty": "Entry",
+    "verification": "editorial_review",
+    "checked_on": "2026-12-05",
+    "equation_ids": []
+  },
+  {
+    "id": "AI-G041",
+    "term_en": "Bayesian Experimental Design",
+    "term_ja": "ベイズ実験計画",
+    "definition_ja": "information gain最大化による実験選択",
+    "domain_ids": [
+      "R08"
+    ],
+    "paper_ids": [
+      "AI-P040"
+    ],
+    "difficulty": "Advanced",
+    "verification": "editorial_review",
+    "checked_on": "2026-12-05",
+    "equation_ids": [
+      "EQ-002"
+    ]
+  },
+  {
+    "id": "AI-G042",
+    "term_en": "Control as Inference",
+    "term_ja": "推論としての制御",
+    "definition_ja": "optimal controlをprobabilistic inference化",
+    "domain_ids": [
+      "R05"
+    ],
+    "paper_ids": [
+      "AI-P024"
+    ],
+    "difficulty": "Advanced",
+    "verification": "editorial_review",
+    "checked_on": "2026-12-05",
+    "equation_ids": []
+  },
+  {
+    "id": "AI-G043",
+    "term_en": "World Model",
+    "term_ja": "世界モデル",
+    "definition_ja": "dynamics/observationを予測するinternal model",
+    "domain_ids": [
+      "R05"
+    ],
+    "paper_ids": [
+      "AI-P038"
+    ],
+    "difficulty": "Entry",
+    "verification": "editorial_review",
+    "checked_on": "2026-12-05",
+    "equation_ids": []
+  },
+  {
+    "id": "AI-G044",
+    "term_en": "Deep Active Inference",
+    "term_ja": "深層能動推論",
+    "definition_ja": "neural generative modelsを用いるAIF",
+    "domain_ids": [
+      "R05"
+    ],
+    "paper_ids": [
+      "AI-P023"
+    ],
+    "difficulty": "Advanced",
+    "verification": "editorial_review",
+    "checked_on": "2026-12-05",
+    "equation_ids": []
+  },
+  {
+    "id": "AI-G045",
+    "term_en": "Active Sensing",
+    "term_ja": "能動センシング",
+    "definition_ja": "informative observationを得るsensor action",
+    "domain_ids": [
+      "R07"
+    ],
+    "paper_ids": [
+      "AI-P022"
+    ],
+    "difficulty": "Entry",
+    "verification": "editorial_review",
+    "checked_on": "2026-12-05",
+    "equation_ids": []
+  },
+  {
+    "id": "AI-G046",
+    "term_en": "Cognitive Map",
+    "term_ja": "認知地図",
+    "definition_ja": "relational/spatial structure representation",
+    "domain_ids": [
+      "R06"
+    ],
+    "paper_ids": [
+      "AI-P035",
+      "AI-P034"
+    ],
+    "difficulty": "Entry",
+    "verification": "editorial_review",
+    "checked_on": "2026-12-05",
+    "equation_ids": []
+  },
+  {
+    "id": "AI-G047",
+    "term_en": "Successor Representation",
+    "term_ja": "サクセサ表象（後継表現）",
+    "definition_ja": "future state occupancy representation",
+    "domain_ids": [
+      "R05",
+      "R06"
+    ],
+    "paper_ids": [
+      "AI-P036"
+    ],
+    "difficulty": "Middle",
+    "verification": "editorial_review",
+    "checked_on": "2026-12-05",
+    "equation_ids": []
+  },
+  {
+    "id": "AI-G048",
+    "term_en": "Predictive Map",
+    "term_ja": "予測地図",
+    "definition_ja": "SR的future occupancyで認知地図を説明する仮説",
+    "domain_ids": [
+      "R06"
+    ],
+    "paper_ids": [
+      "AI-P035"
+    ],
+    "difficulty": "Middle",
+    "verification": "editorial_review",
+    "checked_on": "2026-12-05",
+    "equation_ids": []
+  },
+  {
+    "id": "AI-G049",
+    "term_en": "TEM",
+    "term_ja": "Tolman-Eichenbaum Machine",
+    "definition_ja": "structural/sensory codeを分離するhippocampal model",
+    "domain_ids": [
+      "R06"
+    ],
+    "paper_ids": [
+      "AI-P034"
+    ],
+    "difficulty": "Advanced",
+    "verification": "editorial_review",
+    "checked_on": "2026-12-05",
+    "equation_ids": []
+  },
+  {
+    "id": "AI-G050",
+    "term_en": "JEPA",
+    "term_ja": "Joint-Embedding Predictive Architecture",
+    "definition_ja": "embedding間予測によるrepresentation learning",
+    "domain_ids": [
+      "R05"
+    ],
+    "paper_ids": [
+      "AI-P037"
+    ],
+    "difficulty": "Middle",
+    "verification": "editorial_review",
+    "checked_on": "2026-12-05",
+    "equation_ids": []
+  },
+  {
+    "id": "AI-G051",
+    "term_en": "Self-evidencing",
+    "term_ja": "自己証拠化等",
+    "definition_ja": "own generative model evidenceを高めるというFEP解釈",
+    "domain_ids": [
+      "R02"
+    ],
+    "paper_ids": [
+      "AI-P015"
+    ],
+    "difficulty": "Advanced",
+    "verification": "editorial_review",
+    "checked_on": "2026-12-05",
+    "equation_ids": []
+  },
+  {
+    "id": "AI-G052",
+    "term_en": "Markov Blanket",
+    "term_ja": "マルコフブランケット",
+    "definition_ja": "conditional independence boundary",
+    "domain_ids": [
+      "R02"
+    ],
+    "paper_ids": [
+      "AI-P027"
+    ],
+    "difficulty": "Advanced",
+    "verification": "editorial_review",
+    "checked_on": "2026-12-05",
+    "equation_ids": []
+  },
+  {
+    "id": "AI-G053",
+    "term_en": "NESS",
+    "term_ja": "非平衡定常状態",
+    "definition_ja": "non-equilibrium steady state",
+    "domain_ids": [
+      "R02"
+    ],
+    "paper_ids": [
+      "AI-P025"
+    ],
+    "difficulty": "Advanced",
+    "verification": "editorial_review",
+    "checked_on": "2026-12-05",
+    "equation_ids": []
+  },
+  {
+    "id": "AI-G054",
+    "term_en": "Solenoidal Flow",
+    "term_ja": "ソレノイダル流",
+    "definition_ja": "gradient-free rotational flow component",
+    "domain_ids": [
+      "R02"
+    ],
+    "paper_ids": [
+      "AI-P025"
+    ],
+    "difficulty": "Advanced",
+    "verification": "editorial_review",
+    "checked_on": "2026-12-05",
+    "equation_ids": []
+  },
+  {
+    "id": "AI-G055",
+    "term_en": "Risk",
+    "term_ja": "リスク",
+    "definition_ja": "EFE分解のpreference divergence側",
+    "domain_ids": [
+      "R03"
+    ],
+    "paper_ids": [
+      "AI-P019"
+    ],
+    "difficulty": "Advanced",
+    "verification": "editorial_review",
+    "checked_on": "2026-12-05",
+    "equation_ids": []
+  },
+  {
+    "id": "AI-G056",
+    "term_en": "Ambiguity",
+    "term_ja": "曖昧性",
+    "definition_ja": "observation mapping uncertainty側",
+    "domain_ids": [
+      "R03"
+    ],
+    "paper_ids": [
+      "AI-P019"
+    ],
+    "difficulty": "Advanced",
+    "verification": "editorial_review",
+    "checked_on": "2026-12-05",
+    "equation_ids": []
+  },
+  {
+    "id": "AI-G057",
+    "term_en": "Habit",
+    "term_ja": "習慣",
+    "definition_ja": "policy priorに蓄積された傾向",
+    "domain_ids": [
+      "R04"
+    ],
+    "paper_ids": [
+      "AI-P010"
+    ],
+    "difficulty": "Middle",
+    "verification": "editorial_review",
+    "checked_on": "2026-12-05",
+    "equation_ids": []
+  },
+  {
+    "id": "AI-G058",
+    "term_en": "Policy Precision",
+    "term_ja": "方策精度",
+    "definition_ja": "policy posteriorのsharpnessを調整",
+    "domain_ids": [
+      "R04"
+    ],
+    "paper_ids": [
+      "AI-P041"
+    ],
+    "difficulty": "Advanced",
+    "verification": "editorial_review",
+    "checked_on": "2026-12-05",
+    "equation_ids": [
+      "EQ-020"
+    ]
+  },
+  {
+    "id": "AI-G059",
+    "term_en": "Artificial Reasoning",
+    "term_ja": "人工的推論",
+    "definition_ja": "competing model explanationsを選択する計算",
+    "domain_ids": [
+      "R08"
+    ],
+    "paper_ids": [
+      "AI-P040"
+    ],
+    "difficulty": "Middle",
+    "verification": "editorial_review",
+    "checked_on": "2026-12-05",
+    "equation_ids": []
+  },
+  {
+    "id": "AI-G060",
+    "term_en": "Active Reasoning",
+    "term_ja": "能動的な仮説識別",
+    "definition_ja": "model discriminationに有益な観測を能動取得",
+    "domain_ids": [
+      "R08"
+    ],
+    "paper_ids": [
+      "AI-P040"
+    ],
+    "difficulty": "Advanced",
+    "verification": "editorial_review",
+    "checked_on": "2026-12-05",
+    "equation_ids": []
+  },
+  {
+    "id": "AI-G061",
+    "term_en": "FEEF",
+    "term_ja": "予測される未来の自由エネルギー",
+    "definition_ja": "予測同時分布と選好を組み込んだ同時分布のKL。",
+    "domain_ids": [
+      "R03"
+    ],
+    "paper_ids": [
+      "AI-P018"
+    ],
+    "difficulty": "Advanced",
+    "verification": "editorial_review",
+    "checked_on": "2026-12-05",
+    "equation_ids": []
+  },
+  {
+    "id": "AI-G062",
+    "term_en": "Successor Features",
+    "term_ja": "サクセサ特徴",
+    "definition_ja": "方策下の特徴の割引期待累積量。",
+    "domain_ids": [
+      "R03"
+    ],
+    "paper_ids": [
+      "AI-P061"
+    ],
+    "difficulty": "Advanced",
+    "verification": "editorial_review",
+    "checked_on": "2026-12-05",
+    "equation_ids": []
+  },
+  {
+    "id": "AI-G063",
+    "term_en": "Posterior mismatch",
+    "term_ja": "事後分布の不一致",
+    "definition_ja": "予測Bayes事後とターゲット事後の差。一般のEFE分解に期待KLとして残る。",
+    "domain_ids": [
+      "R03"
+    ],
+    "paper_ids": [
+      "AI-P018"
+    ],
+    "difficulty": "Advanced",
+    "verification": "editorial_review",
+    "checked_on": "2026-12-05",
+    "equation_ids": []
+  }
+]

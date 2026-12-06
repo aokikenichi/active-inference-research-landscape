@@ -1,0 +1,357 @@
+[
+  {
+    "id": "AI-A001",
+    "name_en": "Karl Friston",
+    "focus_ja": "FEP、continuous/discrete AIF、BMR、artificial reasoning",
+    "step1_affiliation": "UCL Queen Square Institute of Neurology。2026論文ではVERSES affiliationも併記。",
+    "affiliation": "UCL Queen Square Institute of Neurology / VERSES",
+    "affiliation_scope": "2026論文掲載時",
+    "paper_ids": [
+      "AI-P040",
+      "AI-P076",
+      "AI-P077",
+      "AI-P079",
+      "AI-P083",
+      "AI-P084",
+      "AI-P106"
+    ],
+    "verification": "publication_affiliation",
+    "checked_on": "2026-12-05"
+  },
+  {
+    "id": "AI-A002",
+    "name_en": "Thomas Parr",
+    "focus_ja": "discrete AIF、neural process theory、neurology",
+    "step1_affiliation": "University of Oxford, Nuffield Department of Clinical Neurosciences。",
+    "affiliation": "University of Oxford",
+    "affiliation_scope": "2026論文掲載時",
+    "paper_ids": [
+      "AI-P040"
+    ],
+    "verification": "publication_affiliation",
+    "checked_on": "2026-12-05"
+  },
+  {
+    "id": "AI-A003",
+    "name_en": "Giovanni Pezzulo",
+    "focus_ja": "planning、cognitive control、embodied decision making",
+    "step1_affiliation": "ISTC-CNR、Research Director。",
+    "affiliation": null,
+    "affiliation_scope": "2026年現在の所属は未確認",
+    "paper_ids": [
+      "AI-P106"
+    ],
+    "verification": "Not Tested",
+    "checked_on": "2026-12-05"
+  },
+  {
+    "id": "AI-A004",
+    "name_en": "Lancelot Da Costa",
+    "focus_ja": "stochastic dynamics、FEP数学、AIF",
+    "step1_affiliation": "2026論文ではVERSES / Imperial College London / UCL系。",
+    "affiliation": "ELLIS Institute Tübingen / VERSES",
+    "affiliation_scope": "2026論文掲載時",
+    "paper_ids": [
+      "AI-P040"
+    ],
+    "verification": "publication_affiliation",
+    "checked_on": "2026-12-05"
+  },
+  {
+    "id": "AI-A005",
+    "name_en": "Alexander Tschantz",
+    "focus_ja": "deep AIF、RL、CAI、FEP批判",
+    "step1_affiliation": "2026論文ではELLIS Institute Tübingen系。",
+    "affiliation": "University of Sussex / VERSES",
+    "affiliation_scope": "2026論文掲載時",
+    "paper_ids": [
+      "AI-P040"
+    ],
+    "verification": "publication_affiliation",
+    "checked_on": "2026-12-05"
+  },
+  {
+    "id": "AI-A006",
+    "name_en": "Christopher L. Buckley",
+    "focus_ja": "deep AIF、Markov blanket/FEP批判、robotics",
+    "step1_affiliation": "2026論文ではUniversity of Sussex。",
+    "affiliation": "University of Sussex / VERSES",
+    "affiliation_scope": "2026論文掲載時",
+    "paper_ids": [
+      "AI-P040"
+    ],
+    "verification": "publication_affiliation",
+    "checked_on": "2026-12-05"
+  },
+  {
+    "id": "AI-A007",
+    "name_en": "Conor Heins",
+    "focus_ja": "inference、structure learning、collective behaviour",
+    "step1_affiliation": "2026論文ではMax Planck Institute of Animal Behavior。",
+    "affiliation": "Max Planck Institute of Animal Behavior",
+    "affiliation_scope": "2026論文掲載時",
+    "paper_ids": [
+      "AI-P040"
+    ],
+    "verification": "publication_affiliation",
+    "checked_on": "2026-12-05"
+  },
+  {
+    "id": "AI-A008",
+    "name_en": "Tim Verbelen",
+    "focus_ja": "active inference、AI、world models",
+    "step1_affiliation": "2026論文ではVERSES。",
+    "affiliation": "VERSES",
+    "affiliation_scope": "2026論文掲載時",
+    "paper_ids": [
+      "AI-P040",
+      "AI-P097",
+      "AI-P099"
+    ],
+    "verification": "publication_affiliation",
+    "checked_on": "2026-12-05"
+  },
+  {
+    "id": "AI-A009",
+    "name_en": "Pablo Lanillos",
+    "focus_ja": "neurorobotics、body perception、robotic AIF",
+    "step1_affiliation": "2026年CSIC Centro de Neurociencias CajalのNeuro AI and Robotics groupを率いることを確認。",
+    "affiliation": null,
+    "affiliation_scope": "2026年現在の所属は未確認",
+    "paper_ids": [
+      "AI-P096"
+    ],
+    "verification": "Not Tested",
+    "checked_on": "2026-12-05"
+  },
+  {
+    "id": "AI-A010",
+    "name_en": "Beren Millidge",
+    "focus_ja": "EFE理論、CAI、FEP批判",
+    "step1_affiliation": "現所属Not Verified",
+    "affiliation": null,
+    "affiliation_scope": "2026年現在の所属は未確認",
+    "paper_ids": [],
+    "verification": "Not Tested",
+    "checked_on": "2026-12-05"
+  },
+  {
+    "id": "AI-A011",
+    "name_en": "Ryan Smith",
+    "focus_ja": "empirical modeling、tutorial、computational psychiatry",
+    "step1_affiliation": "現所属Not Verified",
+    "affiliation": null,
+    "affiliation_scope": "2026年現在の所属は未確認",
+    "paper_ids": [
+      "AI-P082"
+    ],
+    "verification": "Not Tested",
+    "checked_on": "2026-12-05"
+  },
+  {
+    "id": "AI-A012",
+    "name_en": "Noor Sajid",
+    "focus_ja": "FEP、discrete models、neuroscience",
+    "step1_affiliation": "現所属Not Verified",
+    "affiliation": null,
+    "affiliation_scope": "2026年現在の所属は未確認",
+    "paper_ids": [],
+    "verification": "Not Tested",
+    "checked_on": "2026-12-05"
+  },
+  {
+    "id": "AI-A013",
+    "name_en": "Bert de Vries",
+    "focus_ja": "factor graphs、message passing、AIF engineering",
+    "step1_affiliation": "現所属Not Verified",
+    "affiliation": null,
+    "affiliation_scope": "2026年現在の所属は未確認",
+    "paper_ids": [],
+    "verification": "Not Tested",
+    "checked_on": "2026-12-05"
+  },
+  {
+    "id": "AI-A014",
+    "name_en": "Maxwell Ramstead",
+    "focus_ja": "FEP、philosophy、collective/social cognition",
+    "step1_affiliation": "2026論文でVERSES/UCL関連を確認。",
+    "affiliation": null,
+    "affiliation_scope": "2026年現在の所属は未確認",
+    "paper_ids": [],
+    "verification": "Not Tested",
+    "checked_on": "2026-12-05"
+  },
+  {
+    "id": "AI-A015",
+    "name_en": "Casper Hesp",
+    "focus_ja": "sophisticated inference、social/collective AIF",
+    "step1_affiliation": "現所属Not Verified",
+    "affiliation": null,
+    "affiliation_scope": "2026年現在の所属は未確認",
+    "paper_ids": [],
+    "verification": "Not Tested",
+    "checked_on": "2026-12-05"
+  },
+  {
+    "id": "AI-A016",
+    "name_en": "Samuel J. Gershman",
+    "focus_ja": "サクセサ表象と認知地図",
+    "step1_affiliation": null,
+    "affiliation": null,
+    "affiliation_scope": "現所属未監査。原著の著者欄への導線を収録。",
+    "paper_ids": [
+      "AI-P035"
+    ],
+    "verification": "paper_authorship_linked",
+    "checked_on": "2026-12-06"
+  },
+  {
+    "id": "AI-A017",
+    "name_en": "Kimberly L. Stachenfeld",
+    "focus_ja": "予測地図としての海馬の理論",
+    "step1_affiliation": null,
+    "affiliation": null,
+    "affiliation_scope": "現所属未監査。原著の著者欄への導線を収録。",
+    "paper_ids": [
+      "AI-P035"
+    ],
+    "verification": "paper_authorship_linked",
+    "checked_on": "2026-12-06"
+  },
+  {
+    "id": "AI-A018",
+    "name_en": "Matthew M. Botvinick",
+    "focus_ja": "サクセサ表象と計算論的神経科学",
+    "step1_affiliation": null,
+    "affiliation": null,
+    "affiliation_scope": "現所属未監査。原著の著者欄への導線を収録。",
+    "paper_ids": [
+      "AI-P035",
+      "AI-P034"
+    ],
+    "verification": "paper_authorship_linked",
+    "checked_on": "2026-12-06"
+  },
+  {
+    "id": "AI-A019",
+    "name_en": "James C. R. Whittington",
+    "focus_ja": "TEMと関係構造の一般化",
+    "step1_affiliation": null,
+    "affiliation": null,
+    "affiliation_scope": "現所属未監査。原著の著者欄への導線を収録。",
+    "paper_ids": [
+      "AI-P034"
+    ],
+    "verification": "paper_authorship_linked",
+    "checked_on": "2026-12-06"
+  },
+  {
+    "id": "AI-A020",
+    "name_en": "Timothy E. J. Behrens",
+    "focus_ja": "認知地図と関係構造",
+    "step1_affiliation": null,
+    "affiliation": null,
+    "affiliation_scope": "現所属未監査。原著の著者欄への導線を収録。",
+    "paper_ids": [
+      "AI-P034"
+    ],
+    "verification": "paper_authorship_linked",
+    "checked_on": "2026-12-06"
+  },
+  {
+    "id": "AI-A021",
+    "name_en": "Ida Momennejad",
+    "focus_ja": "複数の時間尺度による予測表現",
+    "step1_affiliation": null,
+    "affiliation": null,
+    "affiliation_scope": "現所属未監査。原著の著者欄への導線を収録。",
+    "paper_ids": [
+      "AI-P092"
+    ],
+    "verification": "paper_authorship_linked",
+    "checked_on": "2026-12-06"
+  },
+  {
+    "id": "AI-A022",
+    "name_en": "Jun Tani",
+    "focus_ja": "深層生成モデルとロボットの行動制御",
+    "step1_affiliation": null,
+    "affiliation": null,
+    "affiliation_scope": "現所属未監査。原著の著者欄への導線を収録。",
+    "paper_ids": [
+      "AI-P094",
+      "AI-P095",
+      "AI-P100"
+    ],
+    "verification": "paper_authorship_linked",
+    "checked_on": "2026-12-06"
+  },
+  {
+    "id": "AI-A023",
+    "name_en": "Takazumi Matsumoto",
+    "focus_ja": "ロボットの目標推論と動的再計画",
+    "step1_affiliation": null,
+    "affiliation": null,
+    "affiliation_scope": "現所属未監査。原著の著者欄への導線を収録。",
+    "paper_ids": [
+      "AI-P094",
+      "AI-P095",
+      "AI-P100"
+    ],
+    "verification": "paper_authorship_linked",
+    "checked_on": "2026-12-06"
+  },
+  {
+    "id": "AI-A024",
+    "name_en": "Shingo Murata",
+    "focus_ja": "世界モデルと深層能動推論を用いた実機操作",
+    "step1_affiliation": null,
+    "affiliation": null,
+    "affiliation_scope": "現所属未監査。原著の著者欄への導線を収録。",
+    "paper_ids": [
+      "AI-P039",
+      "AI-P098"
+    ],
+    "verification": "paper_authorship_linked",
+    "checked_on": "2026-12-06"
+  },
+  {
+    "id": "AI-A025",
+    "name_en": "Jet Lageman",
+    "focus_ja": "能動推論の経験的予測と反証可能性",
+    "step1_affiliation": null,
+    "affiliation": null,
+    "affiliation_scope": "現所属未監査。原著の著者欄への導線を収録。",
+    "paper_ids": [
+      "AI-P042"
+    ],
+    "verification": "paper_authorship_linked",
+    "checked_on": "2026-12-06"
+  },
+  {
+    "id": "AI-A026",
+    "name_en": "Johannes J Fahrenfort",
+    "focus_ja": "知覚・運動における検証可能な予測の整理",
+    "step1_affiliation": null,
+    "affiliation": null,
+    "affiliation_scope": "現所属未監査。原著の著者欄への導線を収録。",
+    "paper_ids": [
+      "AI-P042"
+    ],
+    "verification": "paper_authorship_linked",
+    "checked_on": "2026-12-06"
+  },
+  {
+    "id": "AI-A027",
+    "name_en": "Heleen A Slagter",
+    "focus_ja": "経験科学としての能動推論の評価",
+    "step1_affiliation": null,
+    "affiliation": null,
+    "affiliation_scope": "現所属未監査。原著の著者欄への導線を収録。",
+    "paper_ids": [
+      "AI-P042"
+    ],
+    "verification": "paper_authorship_linked",
+    "checked_on": "2026-12-06"
+  }
+]

@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760" role="img" aria-labelledby="title"><title id="title">Evidence Explorerのワイヤーフレーム</title>
+<rect width="1200" height="760" fill="#eff3f5"/>
+<g font-family="system-ui,sans-serif" fill="#142a39">
+<text x="40" y="42" font-size="24" font-weight="700">Evidence Explorer</text>
+<text x="40" y="82" font-size="16">デスクトップ</text>
+<rect x="40" y="95" width="746" height="628" rx="8" fill="white" stroke="#8a9bab"/>
+<rect x="58" y="111" width="710" height="36" rx="7" fill="#e9f1f7" stroke="#8a9bab"/>
+<text x="70" y="135" font-size="15">ナビ / パンくず</text>
+<rect x="58" y="165" width="710" height="71" rx="7" fill="#e9f1f7" stroke="#8a9bab"/>
+<text x="70" y="189" font-size="15">問い / 検索 / 絞り込み</text>
+<rect x="58" y="255" width="186" height="420" rx="7" fill="#e9f1f7" stroke="#8a9bab"/>
+<text x="70" y="279" font-size="15">研究設計・直接性・介入・固有性</text>
+<rect x="262" y="255" width="506" height="195" rx="7" fill="#e9f1f7" stroke="#8a9bab"/>
+<text x="274" y="279" font-size="15">Evidence：問い、結果と限界、原典</text>
+<rect x="262" y="460" width="506" height="215" rx="7" fill="#e9f1f7" stroke="#8a9bab"/>
+<text x="274" y="484" font-size="15">比較モデル / 記録と確認の範囲</text>
+<text x="824" y="82" font-size="16">モバイル</text>
+<rect x="824" y="95" width="338" height="628" rx="8" fill="white" stroke="#8a9bab"/>
+<rect x="838" y="112" width="310" height="65" rx="7" fill="#e9f1f7" stroke="#8a9bab"/>
+<text x="850" y="136" font-size="15">パンくず</text>
+<rect x="838" y="196" width="310" height="65" rx="7" fill="#e9f1f7" stroke="#8a9bab"/>
+<text x="850" y="220" font-size="15">証拠の問い</text>
+<rect x="838" y="280" width="310" height="65" rx="7" fill="#e9f1f7" stroke="#8a9bab"/>
+<text x="850" y="304" font-size="15">フィルターを開く</text>
+<rect x="838" y="364" width="310" height="65" rx="7" fill="#e9f1f7" stroke="#8a9bab"/>
+<text x="850" y="388" font-size="15">結果と限界</text>
+<rect x="838" y="448" width="310" height="65" rx="7" fill="#e9f1f7" stroke="#8a9bab"/>
+<text x="850" y="472" font-size="15">論文・Claimリンク</text>
+<rect x="838" y="532" width="310" height="65" rx="7" fill="#e9f1f7" stroke="#8a9bab"/>
+<text x="850" y="556" font-size="15">研究設計 / 固有性</text>
+<rect x="838" y="616" width="310" height="65" rx="7" fill="#e9f1f7" stroke="#8a9bab"/>
+<text x="850" y="640" font-size="15">確認範囲</text>
+</g></svg>

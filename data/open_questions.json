@@ -1,0 +1,572 @@
+[
+  {
+    "id": "AI-Q01",
+    "title_en": "Falsifiable neural mechanisms",
+    "title_ja": "神経実装を識別できるか",
+    "domain_ids": [
+      "R06",
+      "R10"
+    ],
+    "paper_ids": [
+      "AI-P001",
+      "AI-P011",
+      "AI-P031",
+      "AI-P042",
+      "AI-P077"
+    ],
+    "source_urls": [
+      "https://www.nature.com/articles/nn0199_79",
+      "https://pubmed.ncbi.nlm.nih.gov/27870614/",
+      "https://pubmed.ncbi.nlm.nih.gov/38030100/",
+      "https://pubmed.ncbi.nlm.nih.gov/42285188/",
+      "https://pubmed.ncbi.nlm.nih.gov/32083297/"
+    ],
+    "evidence_type": "Open question",
+    "verification": "editorial_review",
+    "checked_on": "2026-12-05",
+    "difficulty": "Advanced",
+    "next_step_ja": "脳信号と行動の同時比較。RL、予測符号化、能動推論の事前登録された予測。",
+    "next_project_step": "Step 3",
+    "claim_ids": [
+      "AI-C019",
+      "AI-C020"
+    ],
+    "evidence_ids": [
+      "AI-E001",
+      "AI-E002",
+      "AI-E012",
+      "AI-E013"
+    ],
+    "category": "実証",
+    "priority": "focused"
+  },
+  {
+    "id": "AI-Q02",
+    "title_en": "Data-efficient scaling",
+    "title_ja": "計画と学習のスケールを同時に改善できるか",
+    "domain_ids": [
+      "R05"
+    ],
+    "paper_ids": [
+      "AI-P038",
+      "AI-P039",
+      "AI-P054",
+      "AI-P074",
+      "AI-P060"
+    ],
+    "source_urls": [
+      "https://pubmed.ncbi.nlm.nih.gov/40175544/",
+      "https://keio.elsevierpure.com/en/publications/real-world-robot-control-by-deep-active-inference-with-a-temporal/",
+      "https://www.sciencedirect.com/science/article/pii/S0925231224020903",
+      "https://proceedings.neurips.cc/paper/2018/hash/3de568f8597b94bda53149c7d7f5958c-Abstract.html",
+      "https://arxiv.org/abs/2506.09985"
+    ],
+    "evidence_type": "Open question",
+    "verification": "editorial_review",
+    "checked_on": "2026-12-05",
+    "difficulty": "Advanced",
+    "next_step_ja": "同一モデル・環境・計算予算で固定地平と探索近似を比較。",
+    "next_project_step": "Step 3 / 4",
+    "claim_ids": [
+      "AI-C025",
+      "AI-C026"
+    ],
+    "evidence_ids": [
+      "AI-E026",
+      "AI-E034"
+    ],
+    "category": "工学",
+    "priority": "general"
+  },
+  {
+    "id": "AI-Q03",
+    "title_en": "Hypothesis generation",
+    "title_ja": "候補集合の外の規則をどう見つけるか",
+    "domain_ids": [
+      "R08"
+    ],
+    "paper_ids": [
+      "AI-P040",
+      "AI-P069",
+      "AI-P070"
+    ],
+    "source_urls": [
+      "https://www.nature.com/articles/s41467-026-77209-5",
+      "https://arxiv.org/abs/2102.11107",
+      "https://arxiv.org/abs/1803.01422"
+    ],
+    "evidence_type": "Open question",
+    "verification": "editorial_review",
+    "checked_on": "2026-12-05",
+    "difficulty": "Advanced",
+    "next_step_ja": "候補生成、モデル誤指定、実験可能性、識別不能の条件を分離。",
+    "next_project_step": "Step 3",
+    "claim_ids": [
+      "AI-C015",
+      "AI-C016",
+      "AI-C034"
+    ],
+    "evidence_ids": [
+      "AI-E030",
+      "AI-E032"
+    ],
+    "category": "理論・工学",
+    "priority": "focused"
+  },
+  {
+    "id": "AI-Q04",
+    "title_en": "Empirical status of the FEP",
+    "title_ja": "FEPの成立条件を実データから絞れるか",
+    "domain_ids": [
+      "R02",
+      "R10"
+    ],
+    "paper_ids": [
+      "AI-P025",
+      "AI-P026",
+      "AI-P027",
+      "AI-P028",
+      "AI-P073"
+    ],
+    "source_urls": [
+      "https://pubmed.ncbi.nlm.nih.gov/34895862/",
+      "https://pubmed.ncbi.nlm.nih.gov/33673663/",
+      "https://pubmed.ncbi.nlm.nih.gov/34674782/",
+      "https://link.springer.com/article/10.1007/s11229-018-01932-w",
+      "https://doi.org/10.1098/rspa.2021.0518"
+    ],
+    "evidence_type": "Open question",
+    "verification": "editorial_review",
+    "checked_on": "2026-12-05",
+    "difficulty": "Advanced",
+    "next_step_ja": "定常分布、ドリフト、流れ、ブランケットの可観測性を定義。",
+    "next_project_step": "Step 3",
+    "claim_ids": [
+      "AI-C005",
+      "AI-C006"
+    ],
+    "evidence_ids": [],
+    "category": "理論・実証",
+    "priority": "general"
+  },
+  {
+    "id": "AI-Q05",
+    "title_en": "Safety of confidence thresholds",
+    "title_ja": "仮説確信の閾値をどう決めるか",
+    "domain_ids": [
+      "R08",
+      "R10"
+    ],
+    "paper_ids": [
+      "AI-P040",
+      "AI-P056"
+    ],
+    "source_urls": [
+      "https://www.nature.com/articles/s41467-026-77209-5",
+      "https://doi.org/10.1214/aoms/1177728069"
+    ],
+    "evidence_type": "Open question",
+    "verification": "editorial_review",
+    "checked_on": "2026-12-05",
+    "difficulty": "Advanced",
+    "next_step_ja": "途中誤確定と打切りを扱う。仮説外・ノイズ誤指定を追加。",
+    "next_project_step": "Step 3 / 4",
+    "claim_ids": [
+      "AI-C015",
+      "AI-C034"
+    ],
+    "evidence_ids": [
+      "AI-E030",
+      "AI-E031"
+    ],
+    "category": "評価",
+    "priority": "general"
+  },
+  {
+    "id": "AI-Q06",
+    "title_en": "Temporal representation",
+    "title_ja": "海馬の予測地図と構造学習の競合",
+    "domain_ids": [
+      "R06"
+    ],
+    "paper_ids": [
+      "AI-P034",
+      "AI-P035",
+      "AI-P036",
+      "AI-P061",
+      "AI-P044",
+      "AI-P090",
+      "AI-P091"
+    ],
+    "source_urls": [
+      "https://pubmed.ncbi.nlm.nih.gov/33181068/",
+      "https://pubmed.ncbi.nlm.nih.gov/28967910/",
+      "https://ieeexplore.ieee.org/document/6795455/",
+      "https://proceedings.neurips.cc/paper/2017/hash/350db081a661525235354dd3e19b8c05-Abstract.html",
+      "https://pubmed.ncbi.nlm.nih.gov/39543207/",
+      "https://www.nature.com/articles/s41593-023-01283-x",
+      "https://pubmed.ncbi.nlm.nih.gov/36729024/"
+    ],
+    "evidence_type": "Open question",
+    "verification": "editorial_review",
+    "checked_on": "2026-12-05",
+    "difficulty": "Advanced",
+    "next_step_ja": "占有度に基づく予測と関係構造の符号化を実験課題で識別。",
+    "next_project_step": "Step 3",
+    "claim_ids": [
+      "AI-C021",
+      "AI-C022"
+    ],
+    "evidence_ids": [
+      "AI-E015",
+      "AI-E016",
+      "AI-E019",
+      "AI-E020"
+    ],
+    "category": "実証",
+    "priority": "focused"
+  },
+  {
+    "id": "AI-Q07",
+    "title_en": "Social evidence",
+    "title_ja": "集合・社会領域の実証段階",
+    "domain_ids": [
+      "R09"
+    ],
+    "paper_ids": [
+      "AI-P051",
+      "AI-P101"
+    ],
+    "source_urls": [
+      "https://pubmed.ncbi.nlm.nih.gov/35455140/",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC12845576/"
+    ],
+    "evidence_type": "Open question",
+    "verification": "editorial_review",
+    "checked_on": "2026-12-05",
+    "difficulty": "Advanced",
+    "next_step_ja": "仮想エージェント、実験行動、実組織のデータを索引上区別。",
+    "next_project_step": "Step 3",
+    "claim_ids": [
+      "AI-C036"
+    ],
+    "evidence_ids": [
+      "AI-E029"
+    ],
+    "category": "実証",
+    "priority": "general"
+  },
+  {
+    "id": "AI-Q08",
+    "title_en": "Robotic reliability",
+    "title_ja": "実機への移行と較正",
+    "domain_ids": [
+      "R07"
+    ],
+    "paper_ids": [
+      "AI-P021",
+      "AI-P022",
+      "AI-P039",
+      "AI-P096",
+      "AI-P097",
+      "AI-P099",
+      "AI-P100",
+      "AI-P106"
+    ],
+    "source_urls": [
+      "https://arxiv.org/abs/2112.01871",
+      "https://pubmed.ncbi.nlm.nih.gov/35327872/",
+      "https://keio.elsevierpure.com/en/publications/real-world-robot-control-by-deep-active-inference-with-a-temporal/",
+      "https://portal.fis.tum.de/en/publications/an-empirical-study-of-active-inference-on-a-humanoid-robot/",
+      "https://pubmed.ncbi.nlm.nih.gov/33746730/",
+      "https://arxiv.org/abs/2510.09574",
+      "https://onlinelibrary.wiley.com/doi/full/10.1111/tops.70081",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC5046960/"
+    ],
+    "evidence_type": "Open question",
+    "verification": "editorial_review",
+    "checked_on": "2026-12-05",
+    "difficulty": "Advanced",
+    "next_step_ja": "視点選択の対照、安全制約、モデル誤差と遅延を記録。",
+    "next_project_step": "Step 3",
+    "claim_ids": [
+      "AI-C017",
+      "AI-C018"
+    ],
+    "evidence_ids": [
+      "AI-E023",
+      "AI-E024",
+      "AI-E026",
+      "AI-E027",
+      "AI-E028",
+      "AI-E036"
+    ],
+    "category": "工学",
+    "priority": "general"
+  },
+  {
+    "id": "AI-Q09",
+    "title_en": "Precision dissociation",
+    "title_ja": "感覚・方策・事前信念の精度を識別できるか",
+    "domain_ids": [
+      "R06",
+      "R10"
+    ],
+    "paper_ids": [
+      "AI-P076",
+      "AI-P083",
+      "AI-P084",
+      "AI-P085",
+      "AI-P086"
+    ],
+    "source_urls": [
+      "https://pubmed.ncbi.nlm.nih.gov/25056572/",
+      "https://pubmed.ncbi.nlm.nih.gov/23658161/",
+      "https://pubmed.ncbi.nlm.nih.gov/25411501/",
+      "https://pubmed.ncbi.nlm.nih.gov/27846219/",
+      "https://pubmed.ncbi.nlm.nih.gov/27225761/"
+    ],
+    "evidence_type": "Open question",
+    "verification": "editorial_review",
+    "checked_on": "2026-12-06",
+    "difficulty": "Advanced",
+    "next_step_ja": "感覚信頼度、選択温度、事前信念を直交操作し、要因ごとのモデル回復と外部データ予測を測る。",
+    "next_project_step": "future research",
+    "category": "実証",
+    "claim_ids": [
+      "AI-C032",
+      "AI-C033"
+    ],
+    "evidence_ids": [
+      "AI-E001",
+      "AI-E008",
+      "AI-E009",
+      "AI-E010",
+      "AI-E011"
+    ],
+    "priority": "focused"
+  },
+  {
+    "id": "AI-Q10",
+    "title_en": "Causal neuromodulation",
+    "title_ja": "神経調節と精度変数の因果対応はどこまで特異的か",
+    "domain_ids": [
+      "R06",
+      "R10"
+    ],
+    "paper_ids": [
+      "AI-P077",
+      "AI-P085",
+      "AI-P104",
+      "AI-P105"
+    ],
+    "source_urls": [
+      "https://pubmed.ncbi.nlm.nih.gov/32083297/",
+      "https://pubmed.ncbi.nlm.nih.gov/27846219/",
+      "https://pubmed.ncbi.nlm.nih.gov/38316333/",
+      "https://pubmed.ncbi.nlm.nih.gov/38241174/"
+    ],
+    "evidence_type": "Open question",
+    "verification": "editorial_review",
+    "checked_on": "2026-12-06",
+    "difficulty": "Advanced",
+    "next_step_ja": "受容体に特異的な操作を検討し、予測符号化・飽和応答・報酬感度の競合モデルを事前登録する。",
+    "next_project_step": "future research",
+    "category": "実証",
+    "claim_ids": [
+      "AI-C032",
+      "AI-C033"
+    ],
+    "evidence_ids": [
+      "AI-E002",
+      "AI-E010",
+      "AI-E037",
+      "AI-E038"
+    ],
+    "priority": "general"
+  },
+  {
+    "id": "AI-Q11",
+    "title_en": "Joint unknowns",
+    "title_ja": "状態・パラメータ・構造を同時に識別できるか",
+    "domain_ids": [
+      "R03",
+      "R08"
+    ],
+    "paper_ids": [
+      "AI-P016",
+      "AI-P040"
+    ],
+    "source_urls": [
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC7732703/",
+      "https://www.nature.com/articles/s41467-026-77209-5"
+    ],
+    "evidence_type": "Open question",
+    "verification": "editorial_review",
+    "checked_on": "2026-12-06",
+    "difficulty": "Advanced",
+    "next_step_ja": "三つが未知な階層ベンチマークを設け、予測精度・校正・構造回復のトレードオフを測る。",
+    "next_project_step": "future research",
+    "category": "理論・工学",
+    "claim_ids": [
+      "AI-C013",
+      "AI-C034"
+    ],
+    "evidence_ids": [
+      "AI-E030"
+    ],
+    "priority": "general"
+  },
+  {
+    "id": "AI-Q12",
+    "title_en": "Causal intervention selection",
+    "title_ja": "観測と介入の選択をどう比較するか",
+    "domain_ids": [
+      "R05",
+      "R08"
+    ],
+    "paper_ids": [
+      "AI-P040",
+      "AI-P069",
+      "AI-P070"
+    ],
+    "source_urls": [
+      "https://www.nature.com/articles/s41467-026-77209-5",
+      "https://arxiv.org/abs/2102.11107",
+      "https://arxiv.org/abs/1803.01422"
+    ],
+    "evidence_type": "Open question",
+    "verification": "editorial_review",
+    "checked_on": "2026-12-06",
+    "difficulty": "Advanced",
+    "next_step_ja": "介入可能な変数と因果仮定を固定し、因果グラフ回復・観測コストで因果探索と比較する。",
+    "next_project_step": "future research",
+    "category": "理論・工学",
+    "claim_ids": [
+      "AI-C013",
+      "AI-C015"
+    ],
+    "evidence_ids": [
+      "AI-E030"
+    ],
+    "priority": "general"
+  },
+  {
+    "id": "AI-Q13",
+    "title_en": "Foundation world-model integration",
+    "title_ja": "学習済み世界モデルを信念空間の計画に利用できるか",
+    "domain_ids": [
+      "R05",
+      "R07"
+    ],
+    "paper_ids": [
+      "AI-P038",
+      "AI-P039",
+      "AI-P060",
+      "AI-P061"
+    ],
+    "source_urls": [
+      "https://pubmed.ncbi.nlm.nih.gov/40175544/",
+      "https://keio.elsevierpure.com/en/publications/real-world-robot-control-by-deep-active-inference-with-a-temporal/",
+      "https://arxiv.org/abs/2506.09985",
+      "https://proceedings.neurips.cc/paper/2017/hash/350db081a661525235354dd3e19b8c05-Abstract.html"
+    ],
+    "evidence_type": "Open question",
+    "verification": "editorial_review",
+    "checked_on": "2026-12-06",
+    "difficulty": "Advanced",
+    "next_step_ja": "同じ潜在ダイナミクスで目的関数だけを変え、モデル校正・探索費用・タスク性能を測る。",
+    "next_project_step": "future research",
+    "category": "工学",
+    "claim_ids": [
+      "AI-C023",
+      "AI-C024",
+      "AI-C026"
+    ],
+    "evidence_ids": [
+      "AI-E026",
+      "AI-E034"
+    ],
+    "priority": "focused"
+  },
+  {
+    "id": "AI-Q14",
+    "title_en": "Benchmark standardization",
+    "title_ja": "標準課題で何を揃えるべきか",
+    "domain_ids": [
+      "R05",
+      "R07",
+      "R10"
+    ],
+    "paper_ids": [
+      "AI-P021",
+      "AI-P039",
+      "AI-P042",
+      "AI-P054",
+      "AI-P099"
+    ],
+    "source_urls": [
+      "https://arxiv.org/abs/2112.01871",
+      "https://keio.elsevierpure.com/en/publications/real-world-robot-control-by-deep-active-inference-with-a-temporal/",
+      "https://pubmed.ncbi.nlm.nih.gov/42285188/",
+      "https://www.sciencedirect.com/science/article/pii/S0925231224020903",
+      "https://arxiv.org/abs/2510.09574"
+    ],
+    "evidence_type": "Open question",
+    "verification": "editorial_review",
+    "checked_on": "2026-12-06",
+    "difficulty": "Advanced",
+    "next_step_ja": "観測、事前知識、学習予算、推論時の計算量、乱数を共通化し、複数環境で報告する。",
+    "next_project_step": "future research",
+    "category": "工学",
+    "claim_ids": [
+      "AI-C010",
+      "AI-C018",
+      "AI-C026"
+    ],
+    "evidence_ids": [
+      "AI-E024",
+      "AI-E026",
+      "AI-E027"
+    ],
+    "priority": "focused"
+  },
+  {
+    "id": "AI-Q15",
+    "title_en": "Policy-dependent hippocampal maps",
+    "title_ja": "方策切り替えで海馬の予測表現は変わるか",
+    "domain_ids": [
+      "R06"
+    ],
+    "paper_ids": [
+      "AI-P034",
+      "AI-P035",
+      "AI-P090",
+      "AI-P091",
+      "AI-P092"
+    ],
+    "source_urls": [
+      "https://pubmed.ncbi.nlm.nih.gov/33181068/",
+      "https://pubmed.ncbi.nlm.nih.gov/28967910/",
+      "https://www.nature.com/articles/s41593-023-01283-x",
+      "https://pubmed.ncbi.nlm.nih.gov/36729024/",
+      "https://pubmed.ncbi.nlm.nih.gov/34799416/"
+    ],
+    "evidence_type": "Open question",
+    "verification": "editorial_review",
+    "checked_on": "2026-12-06",
+    "difficulty": "Advanced",
+    "next_step_ja": "遷移と報酬を固定して行動方策のみ変え、予測される表現変化を神経データのホールドアウトで比較する。",
+    "next_project_step": "future research",
+    "category": "実証",
+    "claim_ids": [
+      "AI-C021"
+    ],
+    "evidence_ids": [
+      "AI-E015",
+      "AI-E016",
+      "AI-E017"
+    ],
+    "priority": "general"
+  }
+]

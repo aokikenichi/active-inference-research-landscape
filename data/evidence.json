@@ -1,0 +1,1812 @@
+[
+  {
+    "id": "AI-E001",
+    "paper_ids": [
+      "AI-P076"
+    ],
+    "domain_ids": [
+      "R06"
+    ],
+    "subdomain_ids": [
+      "N02",
+      "N04"
+    ],
+    "question_ja": "方策の確かさと中脳活動は対応するか",
+    "evidence_type": "Neural Recording",
+    "study_design": "signal_recording_with_task",
+    "subject_ja": "人間（fMRI）",
+    "sample_size": null,
+    "sample_size_status": "not_recorded",
+    "comparison_models": [
+      "classical utility"
+    ],
+    "competitor_comparison": "reported_in_study",
+    "outcome_metric_ja": "関心領域のBOLDとモデル変数の対応",
+    "finding_ja": "モデルから推定した確かさと中脳BOLDの関連を報告した。",
+    "authors_interpretation_ja": "限定オファーの選択を、方策の確かさを含む階層ベイズ推論として解釈した。",
+    "limitations_ja": "ドーパミンの直接測定や因果操作を含まない。",
+    "alternative_explanation_ja": null,
+    "directness": "indirect_for_mechanism",
+    "active_inference_specificity": "model_scoped",
+    "causal_intervention": {
+      "status": "none_for_mechanism",
+      "target_ja": null,
+      "demonstrates_aif_specific_mechanism": null
+    },
+    "independent_replication": "not_verified",
+    "verification_status": "selected_results_checked",
+    "source_locator": "抄録または該当する結果節。個別の確認範囲は文献監査を参照。",
+    "source_urls": [
+      "https://pubmed.ncbi.nlm.nih.gov/25056572/",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC4585497/"
+    ],
+    "origin": "Step 3 Appendix C",
+    "source_level_step3": "5",
+    "public": true,
+    "claim_ids": [
+      "AI-C019",
+      "AI-C020",
+      "AI-C033"
+    ]
+  },
+  {
+    "id": "AI-E002",
+    "paper_ids": [
+      "AI-P077"
+    ],
+    "domain_ids": [
+      "R06",
+      "R10"
+    ],
+    "subdomain_ids": [
+      "N02",
+      "N04"
+    ],
+    "question_ja": "線条体のドーパミン指標は選択のばらつきと関連するか",
+    "evidence_type": "Neural/Behavior",
+    "study_design": "signal_recording_with_task",
+    "subject_ja": "75; PET25",
+    "sample_size": [
+      {
+        "group": "behavior",
+        "n": 75
+      },
+      {
+        "group": "PET subset",
+        "n": 25
+      }
+    ],
+    "sample_size_status": "checked_primary",
+    "comparison_models": [
+      "reinforcement learning"
+    ],
+    "competitor_comparison": "reported_in_study",
+    "outcome_metric_ja": "モデル適合・PET D2/3受容体利用可能性",
+    "finding_ja": "PET指標が両モデルのパラメータと関連した。研究内の全体的な適合比較ではRLが優勢。",
+    "authors_interpretation_ja": "二つのモデルで推定された選択ノイズ指標とも、線条体の指標が関連すると解釈した。",
+    "limitations_ja": "PETは一部参加者。推定パラメータの一意性と神経機構は別問題。",
+    "alternative_explanation_ja": null,
+    "directness": "indirect_for_mechanism",
+    "active_inference_specificity": "model_scoped",
+    "causal_intervention": {
+      "status": "none_for_mechanism",
+      "target_ja": null,
+      "demonstrates_aif_specific_mechanism": null
+    },
+    "independent_replication": "not_verified",
+    "verification_status": "selected_results_checked",
+    "source_locator": "抄録または該当する結果節。個別の確認範囲は文献監査を参照。",
+    "source_urls": [
+      "https://pubmed.ncbi.nlm.nih.gov/32083297/",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC7233027/"
+    ],
+    "origin": "Step 3 Appendix C",
+    "source_level_step3": "5–6",
+    "public": true,
+    "claim_ids": [
+      "AI-C019",
+      "AI-C020",
+      "AI-C033",
+      "AI-C035"
+    ]
+  },
+  {
+    "id": "AI-E003",
+    "paper_ids": [
+      "AI-P078"
+    ],
+    "domain_ids": [
+      "R06",
+      "R10"
+    ],
+    "subdomain_ids": [
+      "N04"
+    ],
+    "question_ja": "二段階課題は二つのモデルを識別できるか",
+    "evidence_type": "Behavioral",
+    "study_design": "secondary_model_comparison",
+    "subject_ja": "4 datasets",
+    "sample_size": null,
+    "sample_size_status": "not_recorded",
+    "comparison_models": [
+      "reinforcement learning"
+    ],
+    "competitor_comparison": "reported_in_study",
+    "outcome_metric_ja": "データセット別のモデル比較",
+    "finding_ja": "4データセット中2件で能動推論モデルが優勢と報告。",
+    "authors_interpretation_ja": "一部の二段階課題で能動推論がRLと競合する可能性を議論した。",
+    "limitations_ja": "適合の順位は課題実装と候補モデルに依存する。",
+    "alternative_explanation_ja": null,
+    "directness": "indirect_for_mechanism",
+    "active_inference_specificity": "model_scoped",
+    "causal_intervention": {
+      "status": "none_for_mechanism",
+      "target_ja": null,
+      "demonstrates_aif_specific_mechanism": null
+    },
+    "independent_replication": "not_verified",
+    "verification_status": "selected_results_checked",
+    "source_locator": "抄録または該当する結果節。個別の確認範囲は文献監査を参照。",
+    "source_urls": [
+      "https://pubmed.ncbi.nlm.nih.gov/36271279/"
+    ],
+    "origin": "Step 3 Appendix C",
+    "source_level_step3": "6",
+    "public": true,
+    "claim_ids": [
+      "AI-C009",
+      "AI-C010",
+      "AI-C035"
+    ]
+  },
+  {
+    "id": "AI-E004",
+    "paper_ids": [
+      "AI-P079"
+    ],
+    "domain_ids": [
+      "R06"
+    ],
+    "subdomain_ids": [
+      "N03",
+      "N06"
+    ],
+    "question_ja": "視覚と固有感覚が食い違うと推定はどう変わるか",
+    "evidence_type": "Behavioral",
+    "study_design": "behavioral_task",
+    "subject_ja": "人間（VR課題）",
+    "sample_size": null,
+    "sample_size_status": "not_recorded",
+    "comparison_models": [],
+    "competitor_comparison": "not_established_in_audit",
+    "outcome_metric_ja": null,
+    "finding_ja": "モデルが感覚信頼性に応じた挙動を説明できると報告。",
+    "authors_interpretation_ja": "視覚と固有感覚の葛藤を精度に依存する能動推論モデルで捉えた。",
+    "limitations_ja": "ベイズ的手がかり統合でも類似の予測が可能。",
+    "alternative_explanation_ja": "ベイズ的手がかり統合でも類似の予測が可能。",
+    "directness": "indirect_for_mechanism",
+    "active_inference_specificity": "model_scoped",
+    "causal_intervention": {
+      "status": "none_for_mechanism",
+      "target_ja": null,
+      "demonstrates_aif_specific_mechanism": null
+    },
+    "independent_replication": "not_verified",
+    "verification_status": "selected_results_checked",
+    "source_locator": "抄録または該当する結果節。個別の確認範囲は文献監査を参照。",
+    "source_urls": [
+      "https://pubmed.ncbi.nlm.nih.gov/32132646/"
+    ],
+    "origin": "Step 3 Appendix C",
+    "source_level_step3": "4",
+    "public": true,
+    "claim_ids": [
+      "AI-C020"
+    ]
+  },
+  {
+    "id": "AI-E005",
+    "paper_ids": [
+      "AI-P080"
+    ],
+    "domain_ids": [
+      "R06"
+    ],
+    "subdomain_ids": [
+      "N01",
+      "N03"
+    ],
+    "question_ja": "環境の変化に眼球運動は適応するか",
+    "evidence_type": "Behavioral",
+    "study_design": "behavioral_task",
+    "subject_ja": "人間（VR課題）",
+    "sample_size": null,
+    "sample_size_status": "not_recorded",
+    "comparison_models": [],
+    "competitor_comparison": "not_established_in_audit",
+    "outcome_metric_ja": null,
+    "finding_ja": "変動性に応じた予測的な注視の変化を報告。",
+    "authors_interpretation_ja": null,
+    "limitations_ja": "広いベイズ的適応の説明と整合する。",
+    "alternative_explanation_ja": null,
+    "directness": "indirect_for_mechanism",
+    "active_inference_specificity": "adjacent_framework",
+    "causal_intervention": {
+      "status": "none_for_mechanism",
+      "target_ja": null,
+      "demonstrates_aif_specific_mechanism": false
+    },
+    "independent_replication": "not_verified",
+    "verification_status": "abstract_or_step3_only",
+    "source_locator": "抄録または該当する結果節。個別の確認範囲は文献監査を参照。",
+    "source_urls": [
+      "https://pubmed.ncbi.nlm.nih.gov/34749190/"
+    ],
+    "origin": "Step 3 Appendix C",
+    "source_level_step3": "4",
+    "public": true,
+    "claim_ids": [
+      "AI-C012"
+    ]
+  },
+  {
+    "id": "AI-E006",
+    "paper_ids": [
+      "AI-P081"
+    ],
+    "domain_ids": [
+      "R06"
+    ],
+    "subdomain_ids": [
+      "N03"
+    ],
+    "question_ja": "瞳孔反応は計算上の誤差や学習率と関連するか",
+    "evidence_type": "Physiological",
+    "study_design": "signal_recording_with_task",
+    "subject_ja": "N=44",
+    "sample_size": null,
+    "sample_size_status": "inherited_step3_pending",
+    "comparison_models": [],
+    "competitor_comparison": "not_established_in_audit",
+    "outcome_metric_ja": "課題誘発性瞳孔反応",
+    "finding_ja": "課題内の瞳孔反応とモデル変数の関連を報告。",
+    "authors_interpretation_ja": null,
+    "limitations_ja": "覚醒や動作要因も瞳孔に影響し得る。",
+    "alternative_explanation_ja": null,
+    "directness": "indirect_for_mechanism",
+    "active_inference_specificity": "adjacent_framework",
+    "causal_intervention": {
+      "status": "none_for_mechanism",
+      "target_ja": null,
+      "demonstrates_aif_specific_mechanism": false
+    },
+    "independent_replication": "not_verified",
+    "verification_status": "abstract_or_step3_only",
+    "source_locator": "抄録または該当する結果節。個別の確認範囲は文献監査を参照。",
+    "source_urls": [
+      "https://pubmed.ncbi.nlm.nih.gov/36543845/",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC9772236/"
+    ],
+    "origin": "Step 3 Appendix C",
+    "source_level_step3": "5",
+    "public": true,
+    "claim_ids": [
+      "AI-C012"
+    ],
+    "step3_reported_sample_size": [
+      {
+        "group": "participants",
+        "n": 44
+      }
+    ]
+  },
+  {
+    "id": "AI-E007",
+    "paper_ids": [
+      "AI-P082"
+    ],
+    "domain_ids": [
+      "R06"
+    ],
+    "subdomain_ids": [
+      "N07"
+    ],
+    "question_ja": "内受容のモデル変数は脳波と関連するか",
+    "evidence_type": "Neural",
+    "study_design": "signal_recording_with_task",
+    "subject_ja": "N=40 EEG",
+    "sample_size": null,
+    "sample_size_status": "inherited_step3_pending",
+    "comparison_models": [],
+    "competitor_comparison": "not_established_in_audit",
+    "outcome_metric_ja": "ERPとモデル推定量の関連",
+    "finding_ja": "モデル変数と事象関連電位の対応を報告。",
+    "authors_interpretation_ja": null,
+    "limitations_ja": "モデル選択や別課題への一般化は未確認。",
+    "alternative_explanation_ja": null,
+    "directness": "indirect_for_mechanism",
+    "active_inference_specificity": "model_scoped",
+    "causal_intervention": {
+      "status": "none_for_mechanism",
+      "target_ja": null,
+      "demonstrates_aif_specific_mechanism": null
+    },
+    "independent_replication": "not_verified",
+    "verification_status": "abstract_or_step3_only",
+    "source_locator": "抄録または該当する結果節。個別の確認範囲は文献監査を参照。",
+    "source_urls": [
+      "https://pubmed.ncbi.nlm.nih.gov/34311031/"
+    ],
+    "origin": "Step 3 Appendix C",
+    "source_level_step3": "5",
+    "public": true,
+    "claim_ids": [
+      "AI-C019"
+    ],
+    "step3_reported_sample_size": [
+      {
+        "group": "participants",
+        "n": 40
+      }
+    ]
+  },
+  {
+    "id": "AI-E008",
+    "paper_ids": [
+      "AI-P083"
+    ],
+    "domain_ids": [
+      "R06"
+    ],
+    "subdomain_ids": [
+      "N03"
+    ],
+    "question_ja": "コリン作動系を変えると誤差信号に変化が生じるか",
+    "evidence_type": "Causal Intervention",
+    "study_design": "pharmacological_intervention",
+    "subject_ja": "人間（薬理介入・EEG）",
+    "sample_size": null,
+    "sample_size_status": "not_recorded",
+    "comparison_models": [],
+    "competitor_comparison": "not_established_in_audit",
+    "outcome_metric_ja": null,
+    "finding_ja": "薬理条件による感覚予測誤差応答の変化を報告。",
+    "authors_interpretation_ja": null,
+    "limitations_ja": "予測符号化と整合し、方策選択の実装は測っていない。",
+    "alternative_explanation_ja": "予測符号化と整合し、方策選択の実装は測っていない。",
+    "directness": "indirect_for_mechanism",
+    "active_inference_specificity": "adjacent_framework",
+    "causal_intervention": {
+      "status": "reported",
+      "target_ja": "コリン作動系",
+      "demonstrates_aif_specific_mechanism": false
+    },
+    "independent_replication": "not_verified",
+    "verification_status": "abstract_or_step3_only",
+    "source_locator": "抄録または該当する結果節。個別の確認範囲は文献監査を参照。",
+    "source_urls": [
+      "https://pubmed.ncbi.nlm.nih.gov/23658161/",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC4235126/"
+    ],
+    "origin": "Step 3 Appendix C",
+    "source_level_step3": "7",
+    "public": true,
+    "claim_ids": [
+      "AI-C011",
+      "AI-C019",
+      "AI-C032"
+    ]
+  },
+  {
+    "id": "AI-E009",
+    "paper_ids": [
+      "AI-P084"
+    ],
+    "domain_ids": [
+      "R06"
+    ],
+    "subdomain_ids": [
+      "N03"
+    ],
+    "question_ja": "薬理操作は空間注意下の学習に影響するか",
+    "evidence_type": "Causal Intervention",
+    "study_design": "pharmacological_intervention",
+    "subject_ja": "N=16",
+    "sample_size": null,
+    "sample_size_status": "inherited_step3_pending",
+    "comparison_models": [],
+    "competitor_comparison": "not_established_in_audit",
+    "outcome_metric_ja": null,
+    "finding_ja": "ガランタミン条件でベイズ的信念更新に関わる行動の変化を報告。",
+    "authors_interpretation_ja": null,
+    "limitations_ja": "注意に関する一般的なベイズモデルも候補。",
+    "alternative_explanation_ja": "注意に関する一般的なベイズモデルも候補。",
+    "directness": "indirect_for_mechanism",
+    "active_inference_specificity": "adjacent_framework",
+    "causal_intervention": {
+      "status": "reported",
+      "target_ja": "コリンエステラーゼ阻害",
+      "demonstrates_aif_specific_mechanism": false
+    },
+    "independent_replication": "not_verified",
+    "verification_status": "abstract_or_step3_only",
+    "source_locator": "抄録または該当する結果節。個別の確認範囲は文献監査を参照。",
+    "source_urls": [
+      "https://pubmed.ncbi.nlm.nih.gov/25411501/",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC4236403/"
+    ],
+    "origin": "Step 3 Appendix C",
+    "source_level_step3": "7",
+    "public": true,
+    "claim_ids": [
+      "AI-C032"
+    ],
+    "step3_reported_sample_size": [
+      {
+        "group": "participants",
+        "n": 16
+      }
+    ]
+  },
+  {
+    "id": "AI-E010",
+    "paper_ids": [
+      "AI-P085"
+    ],
+    "domain_ids": [
+      "R06"
+    ],
+    "subdomain_ids": [
+      "N03"
+    ],
+    "question_ja": "文脈変化への適応は薬理条件により異なるか",
+    "evidence_type": "Causal Intervention",
+    "study_design": "pharmacological_intervention",
+    "subject_ja": "N=128",
+    "sample_size": null,
+    "sample_size_status": "inherited_step3_pending",
+    "comparison_models": [],
+    "competitor_comparison": "not_established_in_audit",
+    "outcome_metric_ja": null,
+    "finding_ja": "神経調節系ごとに異なる行動・モデル推定量への影響を報告。",
+    "authors_interpretation_ja": "異なる神経調節系が不確実性の処理の異なる側面に関与すると解釈した。",
+    "limitations_ja": "数理上の精度と伝達物質には多対多の関係があり得る。",
+    "alternative_explanation_ja": null,
+    "directness": "indirect_for_mechanism",
+    "active_inference_specificity": "adjacent_framework",
+    "causal_intervention": {
+      "status": "reported",
+      "target_ja": "神経調節系の薬理条件",
+      "demonstrates_aif_specific_mechanism": false
+    },
+    "independent_replication": "not_verified",
+    "verification_status": "selected_results_checked",
+    "source_locator": "抄録または該当する結果節。個別の確認範囲は文献監査を参照。",
+    "source_urls": [
+      "https://pubmed.ncbi.nlm.nih.gov/27846219/",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC5113004/"
+    ],
+    "origin": "Step 3 Appendix C",
+    "source_level_step3": "7",
+    "public": true,
+    "claim_ids": [
+      "AI-C020",
+      "AI-C032",
+      "AI-C033"
+    ],
+    "step3_reported_sample_size": [
+      {
+        "group": "participants",
+        "n": 128
+      }
+    ]
+  },
+  {
+    "id": "AI-E011",
+    "paper_ids": [
+      "AI-P086"
+    ],
+    "domain_ids": [
+      "R06"
+    ],
+    "subdomain_ids": [
+      "N03"
+    ],
+    "question_ja": "カテコールアミン操作は感覚表現に影響するか",
+    "evidence_type": "Causal Intervention",
+    "study_design": "pharmacological_intervention",
+    "subject_ja": "24+24",
+    "sample_size": [
+      {
+        "group": "study 1",
+        "n": 24
+      },
+      {
+        "group": "study 2",
+        "n": 24
+      }
+    ],
+    "sample_size_status": "checked_primary",
+    "comparison_models": [],
+    "competitor_comparison": "not_established_in_audit",
+    "outcome_metric_ja": null,
+    "finding_ja": "薬理操作と感覚表現の精度指標を比較し、ゲインの説明を提案。",
+    "authors_interpretation_ja": null,
+    "limitations_ja": "能動推論の方策計算そのものを介入対象としていない。",
+    "alternative_explanation_ja": null,
+    "directness": "indirect_for_mechanism",
+    "active_inference_specificity": "adjacent_framework",
+    "causal_intervention": {
+      "status": "reported",
+      "target_ja": "カテコールアミンに関わる薬理条件",
+      "demonstrates_aif_specific_mechanism": false
+    },
+    "independent_replication": "not_verified",
+    "verification_status": "abstract_or_step3_only",
+    "source_locator": "抄録または該当する結果節。個別の確認範囲は文献監査を参照。",
+    "source_urls": [
+      "https://pubmed.ncbi.nlm.nih.gov/27225761/",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC6601838/"
+    ],
+    "origin": "Step 3 Appendix C",
+    "source_level_step3": "7",
+    "public": true,
+    "claim_ids": [
+      "AI-C032"
+    ]
+  },
+  {
+    "id": "AI-E012",
+    "paper_ids": [
+      "AI-P087"
+    ],
+    "domain_ids": [
+      "R06"
+    ],
+    "subdomain_ids": [
+      "N02",
+      "N04"
+    ],
+    "question_ja": "探索の新奇性と変動性は行動・脳波に現れるか",
+    "evidence_type": "Neural",
+    "study_design": "signal_recording_with_task",
+    "subject_ja": "N=25 EEG",
+    "sample_size": null,
+    "sample_size_status": "inherited_step3_pending",
+    "comparison_models": [],
+    "competitor_comparison": "not_established_in_audit",
+    "outcome_metric_ja": null,
+    "finding_ja": "モデルと脳波の対応を報告。",
+    "authors_interpretation_ja": null,
+    "limitations_ja": "小標本。個々の潜在変数を安定して識別できるかが課題。",
+    "alternative_explanation_ja": null,
+    "directness": "indirect_for_mechanism",
+    "active_inference_specificity": "model_scoped",
+    "causal_intervention": {
+      "status": "none_for_mechanism",
+      "target_ja": null,
+      "demonstrates_aif_specific_mechanism": null
+    },
+    "independent_replication": "not_verified",
+    "verification_status": "selected_results_checked",
+    "source_locator": "抄録または該当する結果節。個別の確認範囲は文献監査を参照。",
+    "source_urls": [
+      "https://pubmed.ncbi.nlm.nih.gov/40117188/",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC11928029/",
+      "https://elifesciences.org/articles/92892"
+    ],
+    "origin": "Step 3 Appendix C",
+    "source_level_step3": "5–6",
+    "public": true,
+    "claim_ids": [
+      "AI-C020"
+    ],
+    "step3_reported_sample_size": [
+      {
+        "group": "participants",
+        "n": 25
+      }
+    ]
+  },
+  {
+    "id": "AI-E013",
+    "paper_ids": [
+      "AI-P088"
+    ],
+    "domain_ids": [
+      "R06"
+    ],
+    "subdomain_ids": [
+      "N02",
+      "N04"
+    ],
+    "question_ja": "目標の具体性と報酬の不確実性は異なる脳信号に対応するか",
+    "evidence_type": "Neural",
+    "study_design": "signal_recording_with_task",
+    "subject_ja": "EEG-fNIRS",
+    "sample_size": null,
+    "sample_size_status": "not_recorded",
+    "comparison_models": [],
+    "competitor_comparison": "not_established_in_audit",
+    "outcome_metric_ja": "EEG・fNIRS指標",
+    "finding_ja": "行動とEEG・fNIRSの異なる応答を報告。",
+    "authors_interpretation_ja": null,
+    "limitations_ja": "モデル回復と独立追試を未確認。",
+    "alternative_explanation_ja": null,
+    "directness": "indirect_for_mechanism",
+    "active_inference_specificity": "model_scoped",
+    "causal_intervention": {
+      "status": "none_for_mechanism",
+      "target_ja": null,
+      "demonstrates_aif_specific_mechanism": null
+    },
+    "independent_replication": "not_verified",
+    "verification_status": "abstract_or_step3_only",
+    "source_locator": "抄録または該当する結果節。個別の確認範囲は文献監査を参照。",
+    "source_urls": [
+      "https://pubmed.ncbi.nlm.nih.gov/42805397/"
+    ],
+    "origin": "Step 3 Appendix C",
+    "source_level_step3": "5",
+    "public": true,
+    "claim_ids": [
+      "AI-C020"
+    ]
+  },
+  {
+    "id": "AI-E014",
+    "paper_ids": [
+      "AI-P089"
+    ],
+    "domain_ids": [
+      "R06"
+    ],
+    "subdomain_ids": [
+      "N07"
+    ],
+    "question_ja": "精神病早期と対照の行動モデルに群差があるか",
+    "evidence_type": "Clinical Fit",
+    "study_design": "clinical_group_model_fit",
+    "subject_ja": "23/26/31",
+    "sample_size": null,
+    "sample_size_status": "inherited_step3_pending",
+    "comparison_models": [],
+    "competitor_comparison": "not_established_in_audit",
+    "outcome_metric_ja": null,
+    "finding_ja": "行動に当てはめたモデル推定量の群差を報告。",
+    "authors_interpretation_ja": null,
+    "limitations_ja": "診断精度・予後予測・介入効果の裏付けは別に必要。",
+    "alternative_explanation_ja": null,
+    "directness": "indirect_for_mechanism",
+    "active_inference_specificity": "model_scoped",
+    "causal_intervention": {
+      "status": "none_for_mechanism",
+      "target_ja": null,
+      "demonstrates_aif_specific_mechanism": null
+    },
+    "independent_replication": "not_verified",
+    "verification_status": "abstract_or_step3_only",
+    "source_locator": "抄録または該当する結果節。個別の確認範囲は文献監査を参照。",
+    "source_urls": [
+      "https://pubmed.ncbi.nlm.nih.gov/36810306/",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC9949875/"
+    ],
+    "origin": "Step 3 Appendix C",
+    "source_level_step3": "4",
+    "public": true,
+    "claim_ids": [
+      "AI-C019"
+    ],
+    "step3_reported_sample_size": [
+      {
+        "group": "group 1",
+        "n": 23
+      },
+      {
+        "group": "group 2",
+        "n": 26
+      },
+      {
+        "group": "group 3",
+        "n": 31
+      }
+    ]
+  },
+  {
+    "id": "AI-E015",
+    "paper_ids": [
+      "AI-P090"
+    ],
+    "domain_ids": [
+      "R06"
+    ],
+    "subdomain_ids": [
+      "N05"
+    ],
+    "question_ja": "空間と予測の表現は報酬一般化を説明するか",
+    "evidence_type": "Neural Recording",
+    "study_design": "signal_recording_with_task",
+    "subject_ja": "人間（fMRI）",
+    "sample_size": null,
+    "sample_size_status": "not_recorded",
+    "comparison_models": [
+      "spatial and spatio-predictive models"
+    ],
+    "competitor_comparison": "reported_in_study",
+    "outcome_metric_ja": null,
+    "finding_ja": "人間の海馬活動と将来を含む地図のモデルが整合した。",
+    "authors_interpretation_ja": "空間と将来の予測が共同で報酬一般化に関わると解釈した。",
+    "limitations_ja": "類似する予測表現や別モデルも比較対象。",
+    "alternative_explanation_ja": "類似する予測表現や別モデルも比較対象。",
+    "directness": "indirect_for_mechanism",
+    "active_inference_specificity": "adjacent_framework",
+    "causal_intervention": {
+      "status": "none_for_mechanism",
+      "target_ja": null,
+      "demonstrates_aif_specific_mechanism": false
+    },
+    "independent_replication": "not_verified",
+    "verification_status": "selected_results_checked",
+    "source_locator": "抄録または該当する結果節。個別の確認範囲は文献監査を参照。",
+    "source_urls": [
+      "https://www.nature.com/articles/s41593-023-01283-x",
+      "https://pubmed.ncbi.nlm.nih.gov/37012381/",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC10076220/"
+    ],
+    "origin": "Step 3 Appendix C",
+    "source_level_step3": "5",
+    "public": true,
+    "claim_ids": [
+      "AI-C021"
+    ]
+  },
+  {
+    "id": "AI-E016",
+    "paper_ids": [
+      "AI-P091"
+    ],
+    "domain_ids": [
+      "R06"
+    ],
+    "subdomain_ids": [
+      "N05"
+    ],
+    "question_ja": "学習系列の将来項目は脳の表現に現れるか",
+    "evidence_type": "Neural Recording",
+    "study_design": "signal_recording_with_task",
+    "subject_ja": "人間（fMRI）",
+    "sample_size": null,
+    "sample_size_status": "not_recorded",
+    "comparison_models": [],
+    "competitor_comparison": "not_established_in_audit",
+    "outcome_metric_ja": null,
+    "finding_ja": "視覚野と海馬でサクセサ表象に沿う信号を報告。",
+    "authors_interpretation_ja": "学習系列の先読みがサクセサ表象に類似すると解釈した。",
+    "limitations_ja": "fMRIの類似性から実装の一意性までは決まらない。",
+    "alternative_explanation_ja": "fMRIの類似性から実装の一意性までは決まらない。",
+    "directness": "indirect_for_mechanism",
+    "active_inference_specificity": "adjacent_framework",
+    "causal_intervention": {
+      "status": "none_for_mechanism",
+      "target_ja": null,
+      "demonstrates_aif_specific_mechanism": false
+    },
+    "independent_replication": "not_verified",
+    "verification_status": "selected_results_checked",
+    "source_locator": "抄録または該当する結果節。個別の確認範囲は文献監査を参照。",
+    "source_urls": [
+      "https://pubmed.ncbi.nlm.nih.gov/36729024/"
+    ],
+    "origin": "Step 3 Appendix C",
+    "source_level_step3": "5",
+    "public": true,
+    "claim_ids": [
+      "AI-C021"
+    ]
+  },
+  {
+    "id": "AI-E017",
+    "paper_ids": [
+      "AI-P092"
+    ],
+    "domain_ids": [
+      "R06"
+    ],
+    "subdomain_ids": [
+      "N05"
+    ],
+    "question_ja": "脳領域により予測の時間・距離範囲は異なるか",
+    "evidence_type": "Neural Recording",
+    "study_design": "signal_recording_with_task",
+    "subject_ja": "人間（fMRI）",
+    "sample_size": null,
+    "sample_size_status": "not_recorded",
+    "comparison_models": [],
+    "competitor_comparison": "not_established_in_audit",
+    "outcome_metric_ja": null,
+    "finding_ja": "海馬と前頭前野で異なる予測範囲を報告。",
+    "authors_interpretation_ja": null,
+    "limitations_ja": "脳活動の相関的な解析。",
+    "alternative_explanation_ja": null,
+    "directness": "indirect_for_mechanism",
+    "active_inference_specificity": "adjacent_framework",
+    "causal_intervention": {
+      "status": "none_for_mechanism",
+      "target_ja": null,
+      "demonstrates_aif_specific_mechanism": false
+    },
+    "independent_replication": "not_verified",
+    "verification_status": "abstract_or_step3_only",
+    "source_locator": "抄録または該当する結果節。個別の確認範囲は文献監査を参照。",
+    "source_urls": [
+      "https://pubmed.ncbi.nlm.nih.gov/34799416/",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC8802932/"
+    ],
+    "origin": "Step 3 Appendix C",
+    "source_level_step3": "5",
+    "public": true,
+    "claim_ids": [
+      "AI-C021"
+    ]
+  },
+  {
+    "id": "AI-E018",
+    "paper_ids": [
+      "AI-P093"
+    ],
+    "domain_ids": [
+      "R06"
+    ],
+    "subdomain_ids": [
+      "N01",
+      "N05"
+    ],
+    "question_ja": "学習の進展で海馬の表現はどう変わるか",
+    "evidence_type": "Neural Recording",
+    "study_design": "signal_recording_with_task",
+    "subject_ja": "24+24",
+    "sample_size": [
+      {
+        "group": "experiment 1",
+        "n": 24
+      },
+      {
+        "group": "experiment 2",
+        "n": 24
+      }
+    ],
+    "sample_size_status": "checked_primary",
+    "comparison_models": [],
+    "competitor_comparison": "not_established_in_audit",
+    "outcome_metric_ja": "高解像度fMRIの表現効果",
+    "finding_ja": "予測誤差に対応する表現から予測に対応する表現への変化を報告。",
+    "authors_interpretation_ja": null,
+    "limitations_ja": "予測処理一般と整合し、特定の方策モデルの検証は範囲外。",
+    "alternative_explanation_ja": "予測処理一般と整合し、特定の方策モデルの検証は範囲外。",
+    "directness": "indirect_for_mechanism",
+    "active_inference_specificity": "adjacent_framework",
+    "causal_intervention": {
+      "status": "none_for_mechanism",
+      "target_ja": null,
+      "demonstrates_aif_specific_mechanism": false
+    },
+    "independent_replication": "not_verified",
+    "verification_status": "abstract_or_step3_only",
+    "source_locator": "抄録または該当する結果節。個別の確認範囲は文献監査を参照。",
+    "source_urls": [
+      "https://pubmed.ncbi.nlm.nih.gov/35676285/",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC9178037/"
+    ],
+    "origin": "Step 3 Appendix C",
+    "source_level_step3": "5",
+    "public": true,
+    "claim_ids": [
+      "AI-C021"
+    ]
+  },
+  {
+    "id": "AI-E019",
+    "paper_ids": [
+      "AI-P034"
+    ],
+    "domain_ids": [
+      "R06"
+    ],
+    "subdomain_ids": [
+      "N05"
+    ],
+    "question_ja": "関係構造を別の環境へ転用できるか",
+    "evidence_type": "Neural+Model",
+    "study_design": "signal_recording_with_task",
+    "subject_ja": "recorded cells",
+    "sample_size": null,
+    "sample_size_status": "not_recorded",
+    "comparison_models": [],
+    "competitor_comparison": "not_established_in_audit",
+    "outcome_metric_ja": null,
+    "finding_ja": "TEMで構造一般化と記録データとの対応が報告された。",
+    "authors_interpretation_ja": null,
+    "limitations_ja": "脳が同一のネットワークを実装するかは別問題。",
+    "alternative_explanation_ja": "脳が同一のネットワークを実装するかは別問題。",
+    "directness": "indirect_for_mechanism",
+    "active_inference_specificity": "adjacent_framework",
+    "causal_intervention": {
+      "status": "none_for_mechanism",
+      "target_ja": null,
+      "demonstrates_aif_specific_mechanism": false
+    },
+    "independent_replication": "not_verified",
+    "verification_status": "varies_inherited_step2",
+    "source_locator": "抄録または該当する結果節。個別の確認範囲は文献監査を参照。",
+    "source_urls": [
+      "https://pubmed.ncbi.nlm.nih.gov/33181068/"
+    ],
+    "origin": "Step 3 Appendix C",
+    "source_level_step3": "5",
+    "public": true,
+    "claim_ids": [
+      "AI-C021",
+      "AI-C022"
+    ]
+  },
+  {
+    "id": "AI-E020",
+    "paper_ids": [
+      "AI-P044"
+    ],
+    "domain_ids": [
+      "R06"
+    ],
+    "subdomain_ids": [
+      "N05"
+    ],
+    "question_ja": "海馬と前頭前野の役割を階層生成モデルで説明できるか",
+    "evidence_type": "Simulation",
+    "study_design": "simulation",
+    "subject_ja": "hierarchical model",
+    "sample_size": null,
+    "sample_size_status": "not_recorded",
+    "comparison_models": [],
+    "competitor_comparison": "not_established_in_audit",
+    "outcome_metric_ja": null,
+    "finding_ja": "交互走行課題と回路機能に対応するシミュレーションを報告。",
+    "authors_interpretation_ja": null,
+    "limitations_ja": "直接の神経機構テストは未実施。",
+    "alternative_explanation_ja": null,
+    "directness": "direct_for_task_demonstration",
+    "active_inference_specificity": "model_scoped",
+    "causal_intervention": {
+      "status": "none_for_mechanism",
+      "target_ja": null,
+      "demonstrates_aif_specific_mechanism": null
+    },
+    "independent_replication": "not_verified",
+    "verification_status": "varies_inherited_step2",
+    "source_locator": "抄録または該当する結果節。個別の確認範囲は文献監査を参照。",
+    "source_urls": [
+      "https://pubmed.ncbi.nlm.nih.gov/39543207/"
+    ],
+    "origin": "Step 3 Appendix C",
+    "source_level_step3": "3",
+    "public": true,
+    "claim_ids": [
+      "AI-C019",
+      "AI-C022"
+    ]
+  },
+  {
+    "id": "AI-E021",
+    "paper_ids": [
+      "AI-P094"
+    ],
+    "domain_ids": [
+      "R07"
+    ],
+    "subdomain_ids": [],
+    "question_ja": "実機が動的環境で目標指向動作を追加学習できるか",
+    "evidence_type": "Real Robot",
+    "study_design": "physical_or_mixed_robot_demonstration",
+    "subject_ja": "Torobo",
+    "sample_size": null,
+    "sample_size_status": "not_recorded",
+    "comparison_models": [],
+    "competitor_comparison": "not_established_in_audit",
+    "outcome_metric_ja": null,
+    "finding_ja": "人型ロボットでその課題内の逐次学習を報告。",
+    "authors_interpretation_ja": null,
+    "limitations_ja": "課題とアーキテクチャが限定される。",
+    "alternative_explanation_ja": null,
+    "directness": "direct_for_task_demonstration",
+    "active_inference_specificity": "model_scoped",
+    "causal_intervention": {
+      "status": "none_for_mechanism",
+      "target_ja": null,
+      "demonstrates_aif_specific_mechanism": null
+    },
+    "independent_replication": "not_verified",
+    "verification_status": "selected_results_checked",
+    "source_locator": "抄録または該当する結果節。個別の確認範囲は文献監査を参照。",
+    "source_urls": [
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC10670890/",
+      "https://pubmed.ncbi.nlm.nih.gov/37998198/"
+    ],
+    "origin": "Step 3 Appendix C",
+    "source_level_step3": "Eng.",
+    "public": true,
+    "claim_ids": [
+      "AI-C017"
+    ]
+  },
+  {
+    "id": "AI-E022",
+    "paper_ids": [
+      "AI-P095"
+    ],
+    "domain_ids": [
+      "R07"
+    ],
+    "subdomain_ids": [],
+    "question_ja": "動作の計画と目標の推定を実機で行えるか",
+    "evidence_type": "Real Robot",
+    "study_design": "physical_or_mixed_robot_demonstration",
+    "subject_ja": "humanoid",
+    "sample_size": null,
+    "sample_size_status": "not_recorded",
+    "comparison_models": [],
+    "competitor_comparison": "not_established_in_audit",
+    "outcome_metric_ja": null,
+    "finding_ja": "シミュレーションと物理実験で目標指向動作を報告。",
+    "authors_interpretation_ja": null,
+    "limitations_ja": "他の強力な制御手法との汎用比較は限定的。",
+    "alternative_explanation_ja": null,
+    "directness": "direct_for_task_demonstration",
+    "active_inference_specificity": "model_scoped",
+    "causal_intervention": {
+      "status": "none_for_mechanism",
+      "target_ja": null,
+      "demonstrates_aif_specific_mechanism": null
+    },
+    "independent_replication": "not_verified",
+    "verification_status": "abstract_or_step3_only",
+    "source_locator": "抄録または該当する結果節。個別の確認範囲は文献監査を参照。",
+    "source_urls": [
+      "https://pubmed.ncbi.nlm.nih.gov/35455132/",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC9026632/"
+    ],
+    "origin": "Step 3 Appendix C",
+    "source_level_step3": "Eng.",
+    "public": true,
+    "claim_ids": [
+      "AI-C017"
+    ]
+  },
+  {
+    "id": "AI-E023",
+    "paper_ids": [
+      "AI-P096"
+    ],
+    "domain_ids": [
+      "R07"
+    ],
+    "subdomain_ids": [],
+    "question_ja": "視覚・固有感覚の変動下で実機を制御できるか",
+    "evidence_type": "Real Robot",
+    "study_design": "physical_or_mixed_robot_demonstration",
+    "subject_ja": "iCub",
+    "sample_size": null,
+    "sample_size_status": "not_recorded",
+    "comparison_models": [],
+    "competitor_comparison": "not_established_in_audit",
+    "outcome_metric_ja": null,
+    "finding_ja": "iCubで到達・追跡における動作を報告。",
+    "authors_interpretation_ja": null,
+    "limitations_ja": "性能の一般性と独立追試を未確認。",
+    "alternative_explanation_ja": null,
+    "directness": "direct_for_task_demonstration",
+    "active_inference_specificity": "model_scoped",
+    "causal_intervention": {
+      "status": "none_for_mechanism",
+      "target_ja": null,
+      "demonstrates_aif_specific_mechanism": null
+    },
+    "independent_replication": "not_verified",
+    "verification_status": "abstract_or_step3_only",
+    "source_locator": "抄録または該当する結果節。個別の確認範囲は文献監査を参照。",
+    "source_urls": [
+      "https://portal.fis.tum.de/en/publications/an-empirical-study-of-active-inference-on-a-humanoid-robot/"
+    ],
+    "origin": "Step 3 Appendix C",
+    "source_level_step3": "Eng.",
+    "public": true,
+    "claim_ids": [
+      "AI-C017"
+    ]
+  },
+  {
+    "id": "AI-E024",
+    "paper_ids": [
+      "AI-P097"
+    ],
+    "domain_ids": [
+      "R07"
+    ],
+    "subdomain_ids": [
+      "N06"
+    ],
+    "question_ja": "能動視覚はアームのシミュレーションで現れるか",
+    "evidence_type": "Robot Simulation",
+    "study_design": "simulation",
+    "subject_ja": "7自由度アーム",
+    "sample_size": null,
+    "sample_size_status": "not_recorded",
+    "comparison_models": [],
+    "competitor_comparison": "not_established_in_audit",
+    "outcome_metric_ja": null,
+    "finding_ja": "未観測のターゲットに向けた探索動作を報告。",
+    "authors_interpretation_ja": null,
+    "limitations_ja": "実機への転移評価はこの記録の範囲外。",
+    "alternative_explanation_ja": null,
+    "directness": "direct_for_task_demonstration",
+    "active_inference_specificity": "model_scoped",
+    "causal_intervention": {
+      "status": "none_for_mechanism",
+      "target_ja": null,
+      "demonstrates_aif_specific_mechanism": null
+    },
+    "independent_replication": "not_verified",
+    "verification_status": "selected_results_checked",
+    "source_locator": "抄録または該当する結果節。個別の確認範囲は文献監査を参照。",
+    "source_urls": [
+      "https://pubmed.ncbi.nlm.nih.gov/33746730/",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC7973267/"
+    ],
+    "origin": "Step 3 Appendix C",
+    "source_level_step3": "Eng.",
+    "public": true,
+    "claim_ids": [
+      "AI-C018",
+      "AI-C027"
+    ]
+  },
+  {
+    "id": "AI-E025",
+    "paper_ids": [
+      "AI-P098"
+    ],
+    "domain_ids": [
+      "R07"
+    ],
+    "subdomain_ids": [],
+    "question_ja": "デモを取り入れた深層モデルは実機で動くか",
+    "evidence_type": "Real Robot",
+    "study_design": "physical_or_mixed_robot_demonstration",
+    "subject_ja": "manipulation",
+    "sample_size": null,
+    "sample_size_status": "not_recorded",
+    "comparison_models": [
+      "study-specific baselines"
+    ],
+    "competitor_comparison": "reported_in_study",
+    "outcome_metric_ja": "操作課題の成功率",
+    "finding_ja": "実機の操作課題で提案手法と比較条件の差を報告。",
+    "authors_interpretation_ja": "デモと対照学習を取り入れることが実機制御に役立つと位置づけた。",
+    "limitations_ja": "単一研究の課題設定に依存。率の集計と分母は保留。",
+    "alternative_explanation_ja": null,
+    "directness": "direct_for_task_demonstration",
+    "active_inference_specificity": "model_scoped",
+    "causal_intervention": {
+      "status": "none_for_mechanism",
+      "target_ja": null,
+      "demonstrates_aif_specific_mechanism": null
+    },
+    "independent_replication": "not_verified",
+    "verification_status": "abstract_or_step3_only",
+    "source_locator": "抄録または該当する結果節。個別の確認範囲は文献監査を参照。",
+    "source_urls": [
+      "https://ieeexplore.ieee.org/document/10710342",
+      "https://murata-lab.jp/post-45/"
+    ],
+    "origin": "Step 3 Appendix C",
+    "source_level_step3": "Eng.",
+    "public": true,
+    "claim_ids": [
+      "AI-C017",
+      "AI-C018"
+    ]
+  },
+  {
+    "id": "AI-E026",
+    "paper_ids": [
+      "AI-P039"
+    ],
+    "domain_ids": [
+      "R05",
+      "R07"
+    ],
+    "subdomain_ids": [],
+    "question_ja": "時間階層型世界モデルで実機の操作を計画できるか",
+    "evidence_type": "Real Robot",
+    "study_design": "physical_or_mixed_robot_demonstration",
+    "subject_ja": "manipulation",
+    "sample_size": null,
+    "sample_size_status": "not_recorded",
+    "comparison_models": [],
+    "competitor_comparison": "not_established_in_audit",
+    "outcome_metric_ja": null,
+    "finding_ja": "実機で選好に応じた操作と探索を報告。",
+    "authors_interpretation_ja": null,
+    "limitations_ja": "対象課題の範囲での工学的実演。",
+    "alternative_explanation_ja": null,
+    "directness": "direct_for_task_demonstration",
+    "active_inference_specificity": "model_scoped",
+    "causal_intervention": {
+      "status": "none_for_mechanism",
+      "target_ja": null,
+      "demonstrates_aif_specific_mechanism": null
+    },
+    "independent_replication": "not_verified",
+    "verification_status": "varies_inherited_step2",
+    "source_locator": "抄録または該当する結果節。個別の確認範囲は文献監査を参照。",
+    "source_urls": [
+      "https://keio.elsevierpure.com/en/publications/real-world-robot-control-by-deep-active-inference-with-a-temporal/",
+      "https://murata-lab.jp/post-59/"
+    ],
+    "origin": "Step 3 Appendix C",
+    "source_level_step3": "Eng.",
+    "public": true,
+    "claim_ids": [
+      "AI-C017",
+      "AI-C018",
+      "AI-C024"
+    ]
+  },
+  {
+    "id": "AI-E027",
+    "paper_ids": [
+      "AI-P099"
+    ],
+    "domain_ids": [
+      "R07",
+      "R08"
+    ],
+    "subdomain_ids": [],
+    "question_ja": "未知環境で地図構築と移動をオンラインで統合できるか",
+    "evidence_type": "Robot Experiment",
+    "study_design": "physical_or_mixed_robot_demonstration",
+    "subject_ja": "navigation",
+    "sample_size": null,
+    "sample_size_status": "not_recorded",
+    "comparison_models": [
+      "navigation baselines"
+    ],
+    "competitor_comparison": "reported_in_study",
+    "outcome_metric_ja": null,
+    "finding_ja": "著者が実環境・模擬環境でのナビゲーション比較を報告。",
+    "authors_interpretation_ja": null,
+    "limitations_ja": "プレプリント。独立検証は未確認。",
+    "alternative_explanation_ja": null,
+    "directness": "direct_for_task_demonstration",
+    "active_inference_specificity": "model_scoped",
+    "causal_intervention": {
+      "status": "none_for_mechanism",
+      "target_ja": null,
+      "demonstrates_aif_specific_mechanism": null
+    },
+    "independent_replication": "not_verified",
+    "verification_status": "abstract_or_step3_only",
+    "source_locator": "抄録または該当する結果節。個別の確認範囲は文献監査を参照。",
+    "source_urls": [
+      "https://arxiv.org/abs/2510.09574"
+    ],
+    "origin": "Step 3 Appendix C",
+    "source_level_step3": "Eng.",
+    "public": true,
+    "claim_ids": [
+      "AI-C018"
+    ]
+  },
+  {
+    "id": "AI-E028",
+    "paper_ids": [
+      "AI-P100"
+    ],
+    "domain_ids": [
+      "R07"
+    ],
+    "subdomain_ids": [],
+    "question_ja": "連続潜在モデルで目標へ再計画できるか",
+    "evidence_type": "Real Robot",
+    "study_design": "physical_or_mixed_robot_demonstration",
+    "subject_ja": "Torobo",
+    "sample_size": null,
+    "sample_size_status": "not_recorded",
+    "comparison_models": [],
+    "competitor_comparison": "not_established_in_audit",
+    "outcome_metric_ja": null,
+    "finding_ja": "著者は動的な操作と摂動への対応を報告。",
+    "authors_interpretation_ja": null,
+    "limitations_ja": "選択した課題の結果。詳細な試行数と広範な比較は未確認。",
+    "alternative_explanation_ja": null,
+    "directness": "direct_for_task_demonstration",
+    "active_inference_specificity": "model_scoped",
+    "causal_intervention": {
+      "status": "none_for_mechanism",
+      "target_ja": null,
+      "demonstrates_aif_specific_mechanism": null
+    },
+    "independent_replication": "not_verified",
+    "verification_status": "selected_results_checked",
+    "source_locator": "抄録または該当する結果節。個別の確認範囲は文献監査を参照。",
+    "source_urls": [
+      "https://onlinelibrary.wiley.com/doi/full/10.1111/tops.70081"
+    ],
+    "origin": "Step 3 Appendix C",
+    "source_level_step3": "Eng.",
+    "public": true,
+    "claim_ids": [
+      "AI-C017"
+    ]
+  },
+  {
+    "id": "AI-E029",
+    "paper_ids": [
+      "AI-P101"
+    ],
+    "domain_ids": [
+      "R09"
+    ],
+    "subdomain_ids": [
+      "N09"
+    ],
+    "question_ja": "相手の行動を使うモデルはVR共同課題を説明できるか",
+    "evidence_type": "Behavioral",
+    "study_design": "behavioral_task",
+    "subject_ja": "N=14",
+    "sample_size": [
+      {
+        "group": "participants",
+        "n": 14
+      }
+    ],
+    "sample_size_status": "checked_primary",
+    "comparison_models": [],
+    "competitor_comparison": "not_established_in_audit",
+    "outcome_metric_ja": "観測判断の予測精度",
+    "finding_ja": "14名のデータに対し、共同カテゴリ判断の過程をモデル化した。",
+    "authors_interpretation_ja": "共同相手の行動予測を含む過程が曖昧なカテゴリの共有に関わると位置づけた。",
+    "limitations_ja": "少人数で課題が限定され、社会認知一般との距離がある。",
+    "alternative_explanation_ja": null,
+    "directness": "indirect_for_mechanism",
+    "active_inference_specificity": "model_scoped",
+    "causal_intervention": {
+      "status": "none_for_mechanism",
+      "target_ja": null,
+      "demonstrates_aif_specific_mechanism": null
+    },
+    "independent_replication": "not_verified",
+    "verification_status": "selected_results_checked",
+    "source_locator": "抄録または該当する結果節。個別の確認範囲は文献監査を参照。",
+    "source_urls": [
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC12845576/",
+      "https://pubmed.ncbi.nlm.nih.gov/41600400/"
+    ],
+    "origin": "Step 3 Appendix C",
+    "source_level_step3": "4",
+    "public": true,
+    "claim_ids": [
+      "AI-C036"
+    ]
+  },
+  {
+    "id": "AI-E030",
+    "paper_ids": [
+      "AI-P040"
+    ],
+    "domain_ids": [
+      "R08"
+    ],
+    "subdomain_ids": [],
+    "question_ja": "候補規則を識別する観測を能動的に選べるか",
+    "evidence_type": "Simulation",
+    "study_design": "simulation",
+    "subject_ja": "球の規則を学習する模擬課題",
+    "sample_size": null,
+    "sample_size_status": "not_recorded",
+    "comparison_models": [
+      "study-specific sampling policies"
+    ],
+    "competitor_comparison": "reported_in_study",
+    "outcome_metric_ja": "規則識別に要する観測",
+    "finding_ja": "Three-ballで構造情報利得による観測選択を報告。",
+    "authors_interpretation_ja": "観測選択に構造レベルの情報利得を使えると位置づける。",
+    "limitations_ja": "候補集合と生成構造が前提。人間の推論を対象にした検証は含まない。",
+    "alternative_explanation_ja": null,
+    "directness": "direct_for_task_demonstration",
+    "active_inference_specificity": "model_scoped",
+    "causal_intervention": {
+      "status": "none_for_mechanism",
+      "target_ja": null,
+      "demonstrates_aif_specific_mechanism": null
+    },
+    "independent_replication": "not_verified",
+    "verification_status": "varies_inherited_step2",
+    "source_locator": "抄録または該当する結果節。個別の確認範囲は文献監査を参照。",
+    "source_urls": [
+      "https://www.nature.com/articles/s41467-026-77209-5",
+      "https://pubmed.ncbi.nlm.nih.gov/42778619/",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC13601584/"
+    ],
+    "origin": "Step 3 Appendix C",
+    "source_level_step3": "3",
+    "public": true,
+    "claim_ids": [
+      "AI-C001",
+      "AI-C002",
+      "AI-C009",
+      "AI-C013",
+      "AI-C014",
+      "AI-C015",
+      "AI-C016",
+      "AI-C034"
+    ]
+  },
+  {
+    "id": "AI-E031",
+    "paper_ids": [
+      "AI-P040"
+    ],
+    "domain_ids": [
+      "R08"
+    ],
+    "subdomain_ids": [],
+    "question_ja": "500回の抽出において指定一組と全種被覆の確率はどう違うか",
+    "evidence_type": "Mathematical Audit",
+    "study_design": "mathematical_or_code_audit",
+    "subject_ja": "finite enumeration",
+    "sample_size": null,
+    "sample_size_status": "not_recorded",
+    "comparison_models": [],
+    "competitor_comparison": "not_established_in_audit",
+    "outcome_metric_ja": "占有分布の全種被覆確率",
+    "finding_ja": "独立一様仮定では指定一組 99.045%、全108種 34.637%。",
+    "authors_interpretation_ja": null,
+    "limitations_ja": "一様抽出を前提とした独立の組合せ計算。",
+    "alternative_explanation_ja": null,
+    "directness": "direct_for_stated_calculation",
+    "active_inference_specificity": "model_scoped",
+    "causal_intervention": {
+      "status": "none_for_mechanism",
+      "target_ja": null,
+      "demonstrates_aif_specific_mechanism": null
+    },
+    "independent_replication": "not_verified",
+    "verification_status": "step4_recomputed_or_compared",
+    "source_locator": "validation/technical_checks.json",
+    "source_urls": [
+      "https://www.nature.com/articles/s41467-026-77209-5",
+      "https://pubmed.ncbi.nlm.nih.gov/42778619/",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC13601584/"
+    ],
+    "origin": "Step 3 Appendix C",
+    "source_level_step3": "Math",
+    "public": true,
+    "claim_ids": [
+      "AI-C029"
+    ]
+  },
+  {
+    "id": "AI-E032",
+    "paper_ids": [
+      "AI-P040"
+    ],
+    "domain_ids": [
+      "R08"
+    ],
+    "subdomain_ids": [],
+    "question_ja": "固定版コードの81候補は何種類の応答を作るか",
+    "evidence_type": "Code Audit",
+    "study_design": "mathematical_or_code_audit",
+    "subject_ja": "81 rules",
+    "sample_size": null,
+    "sample_size_status": "not_recorded",
+    "comparison_models": [],
+    "competitor_comparison": "not_established_in_audit",
+    "outcome_metric_ja": "異なる写像の個数",
+    "finding_ja": "静的な列挙で75種類のフィードバック写像が得られた。",
+    "authors_interpretation_ja": null,
+    "limitations_ja": "本文の79との差の原因と、掲載図を生成した構成は未確定。",
+    "alternative_explanation_ja": null,
+    "directness": "direct_for_stated_calculation",
+    "active_inference_specificity": "model_scoped",
+    "causal_intervention": {
+      "status": "none_for_mechanism",
+      "target_ja": null,
+      "demonstrates_aif_specific_mechanism": null
+    },
+    "independent_replication": "not_verified",
+    "verification_status": "step4_recomputed_or_compared",
+    "source_locator": "validation/technical_checks.json",
+    "source_urls": [
+      "https://www.nature.com/articles/s41467-026-77209-5",
+      "https://pubmed.ncbi.nlm.nih.gov/42778619/",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC13601584/"
+    ],
+    "origin": "Step 3 Appendix C",
+    "source_level_step3": "Math/Code",
+    "public": true,
+    "claim_ids": [
+      "AI-C015",
+      "AI-C031"
+    ]
+  },
+  {
+    "id": "AI-E033",
+    "paper_ids": [
+      "AI-P040"
+    ],
+    "domain_ids": [
+      "R08"
+    ],
+    "subdomain_ids": [],
+    "question_ja": "論文図注と固定版コードの試行条件は一致するか",
+    "evidence_type": "Repro Audit",
+    "study_design": "mathematical_or_code_audit",
+    "subject_ja": "code/figure",
+    "sample_size": null,
+    "sample_size_status": "not_recorded",
+    "comparison_models": [],
+    "competitor_comparison": "not_established_in_audit",
+    "outcome_metric_ja": "反復数と各反復の試行数",
+    "finding_ja": "Fig. 4図注とコードの反復条件を比較し、64×32と64×64を記録した。",
+    "authors_interpretation_ja": null,
+    "limitations_ja": "MATLABを実行しておらず、実際の図生成条件は不明。",
+    "alternative_explanation_ja": null,
+    "directness": "direct_for_stated_calculation",
+    "active_inference_specificity": "model_scoped",
+    "causal_intervention": {
+      "status": "none_for_mechanism",
+      "target_ja": null,
+      "demonstrates_aif_specific_mechanism": null
+    },
+    "independent_replication": "not_verified",
+    "verification_status": "publication_caption_rechecked_code_comparison_inherited",
+    "source_locator": "Technical Note・Fig. 4 caption and pinned DEM_reasoning.m",
+    "source_urls": [
+      "https://www.nature.com/articles/s41467-026-77209-5",
+      "https://pubmed.ncbi.nlm.nih.gov/42778619/",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC13601584/"
+    ],
+    "origin": "Step 3 Appendix C",
+    "source_level_step3": "Critique",
+    "public": true,
+    "claim_ids": [
+      "AI-C030"
+    ]
+  },
+  {
+    "id": "AI-E034",
+    "paper_ids": [
+      "AI-P060"
+    ],
+    "domain_ids": [
+      "R05",
+      "R07"
+    ],
+    "subdomain_ids": [],
+    "question_ja": "動画で学習したモデルは実機計画に使えるか",
+    "evidence_type": "Engineering Benchmark",
+    "study_design": "physical_or_mixed_robot_demonstration",
+    "subject_ja": "Franka",
+    "sample_size": null,
+    "sample_size_status": "not_recorded",
+    "comparison_models": [],
+    "competitor_comparison": "not_established_in_audit",
+    "outcome_metric_ja": null,
+    "finding_ja": "行動条件付きV-JEPA 2-ACでFrankaアームの画像目標計画を実演。",
+    "authors_interpretation_ja": "事前動画学習と補助のロボットデータを組み合わせ、潜在空間で実世界計画を行う可能性を示したと解釈した。",
+    "limitations_ja": "世界モデルの比較例。能動推論の実証には使わない。",
+    "alternative_explanation_ja": null,
+    "directness": "direct_for_task_demonstration",
+    "active_inference_specificity": "adjacent_framework",
+    "causal_intervention": {
+      "status": "none_for_mechanism",
+      "target_ja": null,
+      "demonstrates_aif_specific_mechanism": false
+    },
+    "independent_replication": "not_verified",
+    "verification_status": "arxiv_and_meta_abstract_checked",
+    "source_locator": "抄録または該当する結果節。個別の確認範囲は文献監査を参照。",
+    "source_urls": [
+      "https://arxiv.org/abs/2506.09985"
+    ],
+    "origin": "Step 3 Appendix C",
+    "source_level_step3": "Eng.",
+    "public": true,
+    "claim_ids": [
+      "AI-C023",
+      "AI-C024",
+      "AI-C027"
+    ]
+  },
+  {
+    "id": "AI-E035",
+    "paper_ids": [
+      "AI-P103"
+    ],
+    "domain_ids": [
+      "R08"
+    ],
+    "subdomain_ids": [],
+    "question_ja": "質問や検索の選択を情報利得として評価できるか",
+    "evidence_type": "AI Benchmark",
+    "study_design": "computational_benchmark",
+    "subject_ja": "LLM agents",
+    "sample_size": null,
+    "sample_size_status": "not_recorded",
+    "comparison_models": [],
+    "competitor_comparison": "not_established_in_audit",
+    "outcome_metric_ja": null,
+    "finding_ja": "文脈獲得の定式化とカテゴリ課題の比較をプレプリントが報告。",
+    "authors_interpretation_ja": null,
+    "limitations_ja": "原ページの直接取得と独立追試は未確認。",
+    "alternative_explanation_ja": null,
+    "directness": "direct_for_task_demonstration",
+    "active_inference_specificity": "model_scoped",
+    "causal_intervention": {
+      "status": "none_for_mechanism",
+      "target_ja": null,
+      "demonstrates_aif_specific_mechanism": null
+    },
+    "independent_replication": "not_verified",
+    "verification_status": "abstract_or_step3_only",
+    "source_locator": "抄録または該当する結果節。個別の確認範囲は文献監査を参照。",
+    "source_urls": [
+      "https://arxiv.org/abs/2608.19202"
+    ],
+    "origin": "Step 3 Appendix C",
+    "source_level_step3": "Comp.",
+    "public": true,
+    "claim_ids": [
+      "AI-C009",
+      "AI-C027"
+    ]
+  },
+  {
+    "id": "AI-E036",
+    "paper_ids": [
+      "AI-P106"
+    ],
+    "domain_ids": [
+      "R07"
+    ],
+    "subdomain_ids": [
+      "N06"
+    ],
+    "question_ja": "視覚・固有感覚に観測ノイズが入ると到達はどう変わるか",
+    "evidence_type": "Robot Simulation",
+    "study_design": "simulation",
+    "subject_ja": "simulated PR2",
+    "sample_size": null,
+    "sample_size_status": "not_applicable_to_subject_count",
+    "comparison_models": [],
+    "competitor_comparison": "not_established_in_audit",
+    "outcome_metric_ja": "目標位置への到達軌道",
+    "finding_ja": "模擬PR2で到達を評価し、固有感覚側へのノイズの影響が大きいと報告。",
+    "authors_interpretation_ja": "視覚と固有感覚の寄与を分ける到達のケーススタディとして位置づけた。",
+    "limitations_ja": "7自由度のシミュレーション。実機での一般化は未検証。",
+    "alternative_explanation_ja": null,
+    "directness": "direct_for_task_demonstration",
+    "active_inference_specificity": "model_scoped",
+    "causal_intervention": {
+      "status": "none_for_mechanism",
+      "target_ja": null,
+      "demonstrates_aif_specific_mechanism": null
+    },
+    "independent_replication": "not_verified",
+    "verification_status": "selected_results_checked",
+    "source_locator": "抄録または該当する結果節。個別の確認範囲は文献監査を参照。",
+    "source_urls": [
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC5046960/",
+      "https://pubmed.ncbi.nlm.nih.gov/27683002/"
+    ],
+    "origin": "Step 4 from Step 3 narrative and primary source",
+    "source_level_step3": "Eng.",
+    "public": true,
+    "claim_ids": [
+      "AI-C017",
+      "AI-C018"
+    ]
+  },
+  {
+    "id": "AI-E037",
+    "paper_ids": [
+      "AI-P104"
+    ],
+    "domain_ids": [
+      "R06"
+    ],
+    "subdomain_ids": [
+      "N03"
+    ],
+    "question_ja": "脅威学習で前頭部のノルアドレナリンは何を表すか",
+    "evidence_type": "Animal recording",
+    "study_design": "signal_recording_with_task",
+    "subject_ja": "rodent",
+    "sample_size": null,
+    "sample_size_status": "not_recorded",
+    "comparison_models": [],
+    "competitor_comparison": "not_established_in_audit",
+    "outcome_metric_ja": null,
+    "finding_ja": "動物課題で、不確実性下の予測誤差に対応する信号を報告。",
+    "authors_interpretation_ja": null,
+    "limitations_ja": "方策事後分布の精度を直接測った研究は対象外。",
+    "alternative_explanation_ja": null,
+    "directness": "indirect_for_mechanism",
+    "active_inference_specificity": "adjacent_framework",
+    "causal_intervention": {
+      "status": "not_assessed",
+      "target_ja": null,
+      "demonstrates_aif_specific_mechanism": false
+    },
+    "independent_replication": "not_verified",
+    "verification_status": "abstract_or_step3_only",
+    "source_locator": "抄録または該当する結果節。個別の確認範囲は文献監査を参照。",
+    "source_urls": [
+      "https://pubmed.ncbi.nlm.nih.gov/38316333/",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC11269024/"
+    ],
+    "origin": "Step 4 from Step 3 narrative and primary source",
+    "source_level_step3": null,
+    "public": true,
+    "claim_ids": [
+      "AI-C033"
+    ]
+  },
+  {
+    "id": "AI-E038",
+    "paper_ids": [
+      "AI-P105"
+    ],
+    "domain_ids": [
+      "R06"
+    ],
+    "subdomain_ids": [
+      "N03"
+    ],
+    "question_ja": "コリン作動系の操作は聴覚皮質の逸脱応答に影響するか",
+    "evidence_type": "Causal Intervention",
+    "study_design": "pharmacological_intervention",
+    "subject_ja": "rat auditory cortex",
+    "sample_size": null,
+    "sample_size_status": "not_recorded",
+    "comparison_models": [],
+    "competitor_comparison": "not_established_in_audit",
+    "outcome_metric_ja": null,
+    "finding_ja": "ラットの聴覚皮質で操作に応じた予測誤差指標の変化を報告。",
+    "authors_interpretation_ja": "コリン作動系が感覚予測誤差の精度調整に関与すると解釈した。",
+    "limitations_ja": "感覚予測誤差の構成要素に関する結果。行動方策の検証は範囲外。",
+    "alternative_explanation_ja": null,
+    "directness": "indirect_for_mechanism",
+    "active_inference_specificity": "adjacent_framework",
+    "causal_intervention": {
+      "status": "reported",
+      "target_ja": "聴覚皮質のコリン作動系",
+      "demonstrates_aif_specific_mechanism": false
+    },
+    "independent_replication": "not_verified",
+    "verification_status": "selected_results_checked",
+    "source_locator": "抄録または該当する結果節。個別の確認範囲は文献監査を参照。",
+    "source_urls": [
+      "https://pubmed.ncbi.nlm.nih.gov/38241174/",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC10942646/",
+      "https://elifesciences.org/articles/91475"
+    ],
+    "origin": "Step 4 from Step 3 narrative and primary source",
+    "source_level_step3": null,
+    "public": true,
+    "claim_ids": [
+      "AI-C032",
+      "AI-C033"
+    ]
+  }
+]
