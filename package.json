@@ -1,0 +1,17 @@
+{
+  "name": "active-inference-research-landscape",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {"node": ">=22"},
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "preview": "node scripts/preview.mjs",
+    "test": "node tests/numerics.mjs && python3 tests/site.py",
+    "test:browser": "node tests/browser.mjs"
+  },
+  "devDependencies": {
+    "axe-core": "4.11.1",
+    "playwright": "1.62.1"
+  }
+}
