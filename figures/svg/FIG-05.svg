@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 520" role="img" aria-labelledby="FIG-05-title FIG-05-desc">
+<title id="FIG-05-title">離散POMDPのA/B/C/D/E</title><desc id="FIG-05-desc">Dは状態事前、Bは遷移、Aは観測、Cは選好、Eは方策事前。</desc>
+<defs><marker id="arr" orient="auto" markerWidth="8" markerHeight="8" refX="6" refY="3" markerUnits="strokeWidth"><path d="M0,0 L6,3 L0,6 Z" fill="#42576a"/></marker></defs>
+<rect width="960" height="520" rx="16" fill="#f6f8f7"/>
+<g font-family="system-ui, sans-serif" fill="#172738">
+<text x="38" y="48" font-size="28" font-weight="700">離散POMDPのA/B/C/D/E</text>
+<path d="M290.5,168.0 L364.5,168.0" fill="none" stroke="#42576a" stroke-width="2" stroke-dasharray="" marker-end="url(#arr)"/>
+<text x="327.5" y="160.0" fill="#42576a" text-anchor="middle" font-size="12" font-weight="400">初期化</text>
+<path d="M595.5,168.0 L669.5,168.0" fill="none" stroke="#42576a" stroke-width="2" stroke-dasharray="" marker-end="url(#arr)"/>
+<text x="632.5" y="160.0" fill="#42576a" text-anchor="middle" font-size="12" font-weight="400">状態予測</text>
+<path d="M785.0,208.0 L785.0,353.0" fill="none" stroke="#42576a" stroke-width="2" stroke-dasharray="" marker-end="url(#arr)"/>
+<text x="798.0" y="280.5" fill="#42576a" text-anchor="start" font-size="12" font-weight="400">結果予測</text>
+<path d="M290.5,393.0 L669.5,393.0" fill="none" stroke="#42576a" stroke-width="2" stroke-dasharray="" marker-end="url(#arr)"/>
+<text x="480.0" y="385.0" fill="#42576a" text-anchor="middle" font-size="12" font-weight="400">評価</text>
+<path d="M595.5,393.0 L669.5,393.0" fill="none" stroke="#42576a" stroke-width="2" stroke-dasharray="" marker-end="url(#arr)"/>
+<text x="632.5" y="385.0" fill="#42576a" text-anchor="middle" font-size="12" font-weight="400">重み</text>
+<rect x="62.5" y="131" width="225" height="74" rx="10" fill="#e6eef9" stroke="#8ca1ad"/>
+<text x="175" y="164" fill="#172738" text-anchor="middle" font-size="20" font-weight="600">D</text>
+<text x="175" y="188" fill="#172738" text-anchor="middle" font-size="14" font-weight="400">初期の状態</text>
+<rect x="367.5" y="131" width="225" height="74" rx="10" fill="#e2f2eb" stroke="#8ca1ad"/>
+<text x="480" y="164" fill="#172738" text-anchor="middle" font-size="20" font-weight="600">B</text>
+<text x="480" y="188" fill="#172738" text-anchor="middle" font-size="14" font-weight="400">行動条件付き遷移</text>
+<rect x="672.5" y="131" width="225" height="74" rx="10" fill="#eee8f8" stroke="#8ca1ad"/>
+<text x="785" y="164" fill="#172738" text-anchor="middle" font-size="20" font-weight="600">A</text>
+<text x="785" y="188" fill="#172738" text-anchor="middle" font-size="14" font-weight="400">状態条件付き観測</text>
+<rect x="62.5" y="356" width="225" height="74" rx="10" fill="#fff1d8" stroke="#8ca1ad"/>
+<text x="175" y="389" fill="#172738" text-anchor="middle" font-size="20" font-weight="600">C</text>
+<text x="175" y="413" fill="#172738" text-anchor="middle" font-size="14" font-weight="400">観測の選好</text>
+<rect x="367.5" y="356" width="225" height="74" rx="10" fill="#e6eef9" stroke="#8ca1ad"/>
+<text x="480" y="389" fill="#172738" text-anchor="middle" font-size="20" font-weight="600">E</text>
+<text x="480" y="413" fill="#172738" text-anchor="middle" font-size="14" font-weight="400">方策の事前</text>
+<rect x="672.5" y="356" width="225" height="74" rx="10" fill="#e2f2eb" stroke="#8ca1ad"/>
+<text x="785" y="389" fill="#172738" text-anchor="middle" font-size="20" font-weight="600">方策事後</text>
+<text x="785" y="413" fill="#172738" text-anchor="middle" font-size="14" font-weight="400">結果と情報を計算</text>
+</g></svg>

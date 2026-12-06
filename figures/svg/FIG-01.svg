@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 520" role="img" aria-labelledby="FIG-01-title FIG-01-desc">
+<title id="FIG-01-title">能動推論の概観</title><desc id="FIG-01-desc">観測・信念・行動の循環。図は教育用の計算過程を表す。</desc>
+<defs><marker id="arr" orient="auto" markerWidth="8" markerHeight="8" refX="6" refY="3" markerUnits="strokeWidth"><path d="M0,0 L6,3 L0,6 Z" fill="#42576a"/></marker></defs>
+<rect width="960" height="520" rx="16" fill="#f6f8f7"/>
+<g font-family="system-ui, sans-serif" fill="#172738">
+<text x="38" y="48" font-size="28" font-weight="700">能動推論の概観</text>
+<path d="M335.5,160.0 L624.5,160.0" fill="none" stroke="#42576a" stroke-width="2" stroke-dasharray="" marker-end="url(#arr)"/>
+<text x="480.0" y="152.0" fill="#42576a" text-anchor="middle" font-size="12" font-weight="400">生む</text>
+<path d="M740.0,200.0 L740.0,340.0" fill="none" stroke="#42576a" stroke-width="2" stroke-dasharray="" marker-end="url(#arr)"/>
+<text x="753.0" y="270.0" fill="#42576a" text-anchor="start" font-size="12" font-weight="400">更新</text>
+<path d="M624.5,380.0 L335.5,380.0" fill="none" stroke="#42576a" stroke-width="2" stroke-dasharray="" marker-end="url(#arr)"/>
+<text x="480.0" y="372.0" fill="#42576a" text-anchor="middle" font-size="12" font-weight="400">評価</text>
+<path d="M220.0,340.0 L220.0,200.0" fill="none" stroke="#42576a" stroke-width="2" stroke-dasharray="" marker-end="url(#arr)"/>
+<text x="233.0" y="270.0" fill="#42576a" text-anchor="start" font-size="12" font-weight="400">変える</text>
+<rect x="107.5" y="123" width="225" height="74" rx="10" fill="#e6eef9" stroke="#8ca1ad"/>
+<text x="220" y="156" fill="#172738" text-anchor="middle" font-size="20" font-weight="600">世界の状態</text>
+<text x="220" y="180" fill="#172738" text-anchor="middle" font-size="14" font-weight="400">直接は見えない</text>
+<rect x="627.5" y="123" width="225" height="74" rx="10" fill="#e2f2eb" stroke="#8ca1ad"/>
+<text x="740" y="156" fill="#172738" text-anchor="middle" font-size="20" font-weight="600">観測</text>
+<text x="740" y="180" fill="#172738" text-anchor="middle" font-size="14" font-weight="400">感覚・手がかり</text>
+<rect x="627.5" y="343" width="225" height="74" rx="10" fill="#eee8f8" stroke="#8ca1ad"/>
+<text x="740" y="376" fill="#172738" text-anchor="middle" font-size="20" font-weight="600">信念</text>
+<text x="740" y="400" fill="#172738" text-anchor="middle" font-size="14" font-weight="400">生成モデルで更新</text>
+<rect x="107.5" y="343" width="225" height="74" rx="10" fill="#fff1d8" stroke="#8ca1ad"/>
+<text x="220" y="376" fill="#172738" text-anchor="middle" font-size="20" font-weight="600">方策・行動</text>
+<text x="220" y="400" fill="#172738" text-anchor="middle" font-size="14" font-weight="400">選好と情報を評価</text>
+</g></svg>

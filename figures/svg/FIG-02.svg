@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 520" role="img" aria-labelledby="FIG-02-title FIG-02-desc">
+<title id="FIG-02-title">生成過程と生成モデル</title><desc id="FIG-02-desc">世界の観測を内部モデルに入力し、モデルの信念と行動を更新する。</desc>
+<defs><marker id="arr" orient="auto" markerWidth="8" markerHeight="8" refX="6" refY="3" markerUnits="strokeWidth"><path d="M0,0 L6,3 L0,6 Z" fill="#42576a"/></marker></defs>
+<rect width="960" height="520" rx="16" fill="#f6f8f7"/>
+<g font-family="system-ui, sans-serif" fill="#172738">
+<text x="38" y="48" font-size="28" font-weight="700">生成過程と生成モデル</text>
+<path d="M335.5,165.0 L624.5,165.0" fill="none" stroke="#42576a" stroke-width="2" stroke-dasharray="" marker-end="url(#arr)"/>
+<text x="480.0" y="157.0" fill="#42576a" text-anchor="middle" font-size="12" font-weight="400">発生</text>
+<path d="M740.0,205.0 L740.0,345.0" fill="none" stroke="#42576a" stroke-width="2" stroke-dasharray="" marker-end="url(#arr)"/>
+<text x="753.0" y="275.0" fill="#42576a" text-anchor="start" font-size="12" font-weight="400">観測</text>
+<path d="M335.5,385.0 L624.5,385.0" fill="none" stroke="#42576a" stroke-width="2" stroke-dasharray="" marker-end="url(#arr)"/>
+<text x="480.0" y="377.0" fill="#42576a" text-anchor="middle" font-size="12" font-weight="400">推定</text>
+<rect x="107.5" y="128" width="225" height="74" rx="10" fill="#e6eef9" stroke="#8ca1ad"/>
+<text x="220" y="161" fill="#172738" text-anchor="middle" font-size="20" font-weight="600">環境の状態</text>
+<text x="220" y="185" fill="#172738" text-anchor="middle" font-size="14" font-weight="400">生成過程</text>
+<rect x="627.5" y="128" width="225" height="74" rx="10" fill="#e2f2eb" stroke="#8ca1ad"/>
+<text x="740" y="161" fill="#172738" text-anchor="middle" font-size="20" font-weight="600">実際の観測</text>
+<text x="740" y="185" fill="#172738" text-anchor="middle" font-size="14" font-weight="400">環境から取得</text>
+<rect x="107.5" y="348" width="225" height="74" rx="10" fill="#eee8f8" stroke="#8ca1ad"/>
+<text x="220" y="381" fill="#172738" text-anchor="middle" font-size="20" font-weight="600">内部モデル</text>
+<text x="220" y="405" fill="#172738" text-anchor="middle" font-size="14" font-weight="400">尤度・遷移</text>
+<rect x="627.5" y="348" width="225" height="74" rx="10" fill="#fff1d8" stroke="#8ca1ad"/>
+<text x="740" y="381" fill="#172738" text-anchor="middle" font-size="20" font-weight="600">状態の信念</text>
+<text x="740" y="405" fill="#172738" text-anchor="middle" font-size="14" font-weight="400">条件づけた分布</text>
+</g></svg>

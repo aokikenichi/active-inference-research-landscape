@@ -1,0 +1,49 @@
+{
+  "id": "FIG-08",
+  "labels": [
+    {
+      "id": "0",
+      "title": "規則の候補",
+      "detail": "仮説と事前"
+    },
+    {
+      "id": "1",
+      "title": "問い合わせ",
+      "detail": "識別に役立つ操作"
+    },
+    {
+      "id": "2",
+      "title": "応答",
+      "detail": "観測された結果"
+    },
+    {
+      "id": "3",
+      "title": "事後",
+      "detail": "規則の重みを更新"
+    }
+  ],
+  "edges": [
+    {
+      "source": "0",
+      "target": "1",
+      "label_ja": "得点を計算"
+    },
+    {
+      "source": "1",
+      "target": "2",
+      "label_ja": "試す"
+    },
+    {
+      "source": "2",
+      "target": "3",
+      "label_ja": "更新"
+    },
+    {
+      "source": "3",
+      "target": "0",
+      "label_ja": "繰り返す"
+    }
+  ],
+  "domain_edges": [],
+  "timeline_events": []
+}

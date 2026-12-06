@@ -1,0 +1,39 @@
+{
+  "id": "FIG-04",
+  "labels": [
+    {
+      "id": "0",
+      "title": "観測を固定",
+      "detail": "受け取った o"
+    },
+    {
+      "id": "1",
+      "title": "方策を固定",
+      "detail": "予測する O"
+    },
+    {
+      "id": "2",
+      "title": "VFE",
+      "detail": "証拠と事後ギャップ"
+    },
+    {
+      "id": "3",
+      "title": "EFE",
+      "detail": "情報・選好で評価"
+    }
+  ],
+  "edges": [
+    {
+      "source": "0",
+      "target": "2",
+      "label_ja": "分布を近似"
+    },
+    {
+      "source": "1",
+      "target": "3",
+      "label_ja": "予測で平均"
+    }
+  ],
+  "domain_edges": [],
+  "timeline_events": []
+}

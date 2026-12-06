@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 520" role="img" aria-labelledby="FIG-09-title FIG-09-desc">
+<title id="FIG-09-title">10領域のネットワーク</title><desc id="FIG-09-desc">10領域の編集上の関係。隣接リストでは関係の理由を読める。</desc>
+<defs><marker id="arr" orient="auto" markerWidth="8" markerHeight="8" refX="6" refY="3" markerUnits="strokeWidth"><path d="M0,0 L6,3 L0,6 Z" fill="#42576a"/></marker></defs>
+<rect width="960" height="520" rx="16" fill="#f6f8f7"/>
+<g font-family="system-ui, sans-serif" fill="#172738">
+<text x="38" y="48" font-size="28" font-weight="700">10領域のネットワーク</text>
+<path d="M220.0,120.0 L253.0,120.0" fill="none" stroke="#144b96" stroke-width="2" stroke-dasharray="" marker-end="url(#arr)"/>
+<path d="M182.23972602739727,159.0 L290.76027397260276,227.0" fill="none" stroke="#144b96" stroke-width="2" stroke-dasharray="" marker-end="url(#arr)"/>
+<path d="M453.0,120.0 L487.0,120.0" fill="none" stroke="#144b96" stroke-width="2" stroke-dasharray="" marker-end="url(#arr)"/>
+<path d="M687.0,120.0 L720.0,120.0" fill="none" stroke="#5d3d86" stroke-width="2" stroke-dasharray="" marker-end="url(#arr)"/>
+<path d="M820.0,159.0 L820.0,227.0" fill="none" stroke="#176352" stroke-width="2" stroke-dasharray="" marker-end="url(#arr)"/>
+<path d="M720.0,151.26338329764454 L453.0,234.73661670235546" fill="none" stroke="#075c56" stroke-width="2" stroke-dasharray="2 5" marker-end="url(#arr)"/>
+<path d="M757.7602739726027,159.0 L649.2397260273973,227.0" fill="none" stroke="#176352" stroke-width="2" stroke-dasharray="" marker-end="url(#arr)"/>
+<path d="M654,157 L701,186 L701,355 L654,375" fill="none" stroke="#5d3d86" stroke-width="2" stroke-dasharray="" marker-end="url(#arr)"/>
+<path d="M587.0,305.0 L587.0,373.0" fill="none" stroke="#42576a" stroke-width="2" stroke-dasharray="6 5" marker-end="url(#arr)"/>
+<path d="M290.76027397260276,305.0 L182.23972602739727,373.0" fill="none" stroke="#5d3d86" stroke-width="2" stroke-dasharray="" marker-end="url(#arr)"/>
+<path d="M261,157 L237,187 L237,354 L261,375" fill="none" stroke="#8a4200" stroke-width="2" stroke-dasharray="8 4" marker-end="url(#arr)"/>
+<path d="M353.0,305.0 L353.0,373.0" fill="none" stroke="#8a4200" stroke-width="2" stroke-dasharray="8 4" marker-end="url(#arr)"/>
+<path d="M720.0,297.26338329764457 L453.0,380.73661670235543" fill="none" stroke="#784700" stroke-width="2" stroke-dasharray="3 3" marker-end="url(#arr)"/>
+<rect x="18.0" y="83" width="204" height="74" rx="10" fill="#e6eef9" stroke="#8ca1ad"/>
+<text x="120" y="116" fill="#172738" text-anchor="middle" font-size="20" font-weight="600">理論的起源</text>
+<text x="120" y="140" fill="#172738" text-anchor="middle" font-size="14" font-weight="400">R01</text>
+<rect x="251.0" y="83" width="204" height="74" rx="10" fill="#e2f2eb" stroke="#8ca1ad"/>
+<text x="353" y="116" fill="#172738" text-anchor="middle" font-size="20" font-weight="600">自由エネルギー原理</text>
+<text x="353" y="140" fill="#172738" text-anchor="middle" font-size="14" font-weight="400">R02</text>
+<rect x="485.0" y="83" width="204" height="74" rx="10" fill="#eee8f8" stroke="#8ca1ad"/>
+<text x="587" y="116" fill="#172738" text-anchor="middle" font-size="20" font-weight="600">数理的基礎</text>
+<text x="587" y="140" fill="#172738" text-anchor="middle" font-size="14" font-weight="400">R03</text>
+<rect x="718.0" y="83" width="204" height="74" rx="10" fill="#fff1d8" stroke="#8ca1ad"/>
+<text x="820" y="116" fill="#172738" text-anchor="middle" font-size="20" font-weight="600">知覚・行動・学習</text>
+<text x="820" y="140" fill="#172738" text-anchor="middle" font-size="14" font-weight="400">R04</text>
+<rect x="718.0" y="229" width="204" height="74" rx="10" fill="#e6eef9" stroke="#8ca1ad"/>
+<text x="820" y="262" fill="#172738" text-anchor="middle" font-size="20" font-weight="600">AI・機械学習</text>
+<text x="820" y="286" fill="#172738" text-anchor="middle" font-size="14" font-weight="400">R05</text>
+<rect x="251.0" y="229" width="204" height="74" rx="10" fill="#e2f2eb" stroke="#8ca1ad"/>
+<text x="353" y="262" fill="#172738" text-anchor="middle" font-size="20" font-weight="600">神経科学・認知科学</text>
+<text x="353" y="286" fill="#172738" text-anchor="middle" font-size="14" font-weight="400">R06</text>
+<rect x="485.0" y="229" width="204" height="74" rx="10" fill="#eee8f8" stroke="#8ca1ad"/>
+<text x="587" y="262" fill="#172738" text-anchor="middle" font-size="15" font-weight="600">ロボティクス・身体化知能</text>
+<text x="587" y="286" fill="#172738" text-anchor="middle" font-size="14" font-weight="400">R07</text>
+<rect x="485.0" y="375" width="204" height="74" rx="10" fill="#fff1d8" stroke="#8ca1ad"/>
+<text x="587" y="408" fill="#172738" text-anchor="middle" font-size="18" font-weight="600">人工的推論・構造学習</text>
+<text x="587" y="432" fill="#172738" text-anchor="middle" font-size="14" font-weight="400">R08</text>
+<rect x="18.0" y="375" width="204" height="74" rx="10" fill="#e6eef9" stroke="#8ca1ad"/>
+<text x="120" y="408" fill="#172738" text-anchor="middle" font-size="20" font-weight="600">集合・社会的知能</text>
+<text x="120" y="432" fill="#172738" text-anchor="middle" font-size="14" font-weight="400">R09</text>
+<rect x="251.0" y="375" width="204" height="74" rx="10" fill="#e2f2eb" stroke="#8ca1ad"/>
+<text x="353" y="408" fill="#172738" text-anchor="middle" font-size="20" font-weight="600">批判・限界・代替</text>
+<text x="353" y="432" fill="#172738" text-anchor="middle" font-size="14" font-weight="400">R10</text>
+<text x="38" y="489" fill="#172738" text-anchor="start" font-size="14" font-weight="400">基盤・拡張・応用は実線。実証上の問い・概念・批判・代替は破線。各辺の詳細はデータ一覧へ。</text>
+</g></svg>

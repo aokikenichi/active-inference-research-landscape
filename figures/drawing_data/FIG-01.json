@@ -1,0 +1,49 @@
+{
+  "id": "FIG-01",
+  "labels": [
+    {
+      "id": "0",
+      "title": "世界の状態",
+      "detail": "直接は見えない"
+    },
+    {
+      "id": "1",
+      "title": "観測",
+      "detail": "感覚・手がかり"
+    },
+    {
+      "id": "2",
+      "title": "信念",
+      "detail": "生成モデルで更新"
+    },
+    {
+      "id": "3",
+      "title": "方策・行動",
+      "detail": "選好と情報を評価"
+    }
+  ],
+  "edges": [
+    {
+      "source": "0",
+      "target": "1",
+      "label_ja": "生む"
+    },
+    {
+      "source": "1",
+      "target": "2",
+      "label_ja": "更新"
+    },
+    {
+      "source": "2",
+      "target": "3",
+      "label_ja": "評価"
+    },
+    {
+      "source": "3",
+      "target": "0",
+      "label_ja": "変える"
+    }
+  ],
+  "domain_edges": [],
+  "timeline_events": []
+}

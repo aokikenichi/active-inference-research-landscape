@@ -1,0 +1,351 @@
+[
+  {
+    "id": "FIG-01",
+    "title_ja": "能動推論の概観",
+    "goal_ja": "観測から行動までの考え方を一枚で把握する。",
+    "page_ids": [
+      "home"
+    ],
+    "relationship_ja": "概念の流れ。世界の状態→観測→生成モデルに基づく信念→方策→行動→世界。",
+    "color_meaning_ja": "地色で種別を補助。形・文字・線種・凡例を併用し、色だけで判定しない。",
+    "caption_ja": "観測・信念・行動の循環。図は教育用の計算過程を表す。",
+    "alt_ja": "観測・信念・行動の循環。図は教育用の計算過程を表す。",
+    "paper_ids": [
+      "AI-P011",
+      "AI-P016"
+    ],
+    "caution_ja": "脳の実装を示す図として使用しない。",
+    "kind": "conceptual",
+    "svg_path": "figures/svg/FIG-01.svg",
+    "spec_path": "figures/specifications/FIG-01.md",
+    "drawing_data_path": "figures/drawing_data/FIG-01.json"
+  },
+  {
+    "id": "FIG-02",
+    "title_ja": "生成過程と生成モデル",
+    "goal_ja": "環境とエージェントのモデルを分けて読む。",
+    "page_ids": [
+      "getting-started-30m",
+      "mathematics"
+    ],
+    "relationship_ja": "環境の矢印は発生。内部の矢印は予測・推定。信頼性は双方で別設定。",
+    "color_meaning_ja": "地色で種別を補助。形・文字・線種・凡例を併用し、色だけで判定しない。",
+    "caption_ja": "世界の観測を内部モデルに入力し、モデルの信念と行動を更新する。",
+    "alt_ja": "世界の観測を内部モデルに入力し、モデルの信念と行動を更新する。",
+    "paper_ids": [
+      "AI-P019",
+      "AI-P033"
+    ],
+    "caution_ja": "モデルと生成過程のパラメータは一致しない場合がある。",
+    "kind": "conceptual",
+    "svg_path": "figures/svg/FIG-02.svg",
+    "spec_path": "figures/specifications/FIG-02.md",
+    "drawing_data_path": "figures/drawing_data/FIG-02.json"
+  },
+  {
+    "id": "FIG-03",
+    "title_ja": "知覚–行動ループ",
+    "goal_ja": "先に見ることが次の判断を変える経験を示す。",
+    "page_ids": [
+      "getting-started-30s",
+      "getting-started-30m"
+    ],
+    "relationship_ja": "状態を変える行動と情報を得る観測の役割。",
+    "color_meaning_ja": "地色で種別を補助。形・文字・線種・凡例を併用し、色だけで判定しない。",
+    "caption_ja": "見る・信念を更新する・行動する・次を見る、の循環。",
+    "alt_ja": "見る・信念を更新する・行動する・次を見る、の循環。",
+    "paper_ids": [
+      "AI-P008",
+      "AI-P011"
+    ],
+    "caution_ja": "描いた順序は教材の離散ステップ。連続時間での順序制約を主張しない。",
+    "kind": "conceptual",
+    "svg_path": "figures/svg/FIG-03.svg",
+    "spec_path": "figures/specifications/FIG-03.md",
+    "drawing_data_path": "figures/drawing_data/FIG-03.json"
+  },
+  {
+    "id": "FIG-04",
+    "title_ja": "VFEとEFE",
+    "goal_ja": "観測の前後と、計算で用いる分布の違いを対比する。",
+    "page_ids": [
+      "free-energy",
+      "getting-started-30m",
+      "mathematics"
+    ],
+    "relationship_ja": "左の列は観測後、右は候補方策で予測した観測の分布。",
+    "color_meaning_ja": "地色で種別を補助。形・文字・線種・凡例を併用し、色だけで判定しない。",
+    "caption_ja": "既に観測したデータから近似するVFEと、将来を予測して評価するEFEの対比。",
+    "alt_ja": "既に観測したデータから近似するVFEと、将来を予測して評価するEFEの対比。",
+    "paper_ids": [
+      "AI-P015",
+      "AI-P016",
+      "AI-P018"
+    ],
+    "caution_ja": "EFEを将来のVFEの単純平均と同一視しない。",
+    "kind": "conceptual",
+    "svg_path": "figures/svg/FIG-04.svg",
+    "spec_path": "figures/specifications/FIG-04.md",
+    "drawing_data_path": "figures/drawing_data/FIG-04.json"
+  },
+  {
+    "id": "FIG-05",
+    "title_ja": "離散POMDPのA/B/C/D/E",
+    "goal_ja": "配列の役割と、どの段階で使うかを示す。",
+    "page_ids": [
+      "getting-started-30m",
+      "mathematics"
+    ],
+    "relationship_ja": "矢印は入力を参照する計算。確率の向きを添える。",
+    "color_meaning_ja": "地色で種別を補助。形・文字・線種・凡例を併用し、色だけで判定しない。",
+    "caption_ja": "Dは状態事前、Bは遷移、Aは観測、Cは選好、Eは方策事前。",
+    "alt_ja": "Dは状態事前、Bは遷移、Aは観測、Cは選好、Eは方策事前。",
+    "paper_ids": [
+      "AI-P015",
+      "AI-P016",
+      "AI-P019"
+    ],
+    "caution_ja": "A/Bの列和は1。Cの生のロジットと確率版を区別。Eはこの教材では一様。",
+    "kind": "conceptual",
+    "svg_path": "figures/svg/FIG-05.svg",
+    "spec_path": "figures/specifications/FIG-05.md",
+    "drawing_data_path": "figures/drawing_data/FIG-05.json"
+  },
+  {
+    "id": "FIG-06",
+    "title_ja": "三種類の不確実性",
+    "goal_ja": "何が未知かによって情報を得る操作が変わることを示す。",
+    "page_ids": [
+      "artificial-reasoning",
+      "getting-started-30m",
+      "mathematics"
+    ],
+    "relationship_ja": "三つの問いと対応する実験操作。",
+    "color_meaning_ja": "地色で種別を補助。形・文字・線種・凡例を併用し、色だけで判定しない。",
+    "caption_ja": "状態は現在、パラメータは生成分布の数値、構造は仮説の違い。",
+    "alt_ja": "状態は現在、パラメータは生成分布の数値、構造は仮説の違い。",
+    "paper_ids": [
+      "AI-P010",
+      "AI-P040",
+      "AI-P056"
+    ],
+    "caution_ja": "独立教材の三つのMIを同時未知モデルのMIとして合計しない。",
+    "kind": "conceptual",
+    "svg_path": "figures/svg/FIG-06.svg",
+    "spec_path": "figures/specifications/FIG-06.md",
+    "drawing_data_path": "figures/drawing_data/FIG-06.json"
+  },
+  {
+    "id": "FIG-07",
+    "title_ja": "情報獲得と選好",
+    "goal_ja": "手がかりの価値と行動の費用を別の観点で考える。",
+    "page_ids": [
+      "getting-started-5m",
+      "getting-started-30m",
+      "mathematics"
+    ],
+    "relationship_ja": "2方策を並列に描く。情報価値と選好を同じ数値と見なさない。",
+    "color_meaning_ja": "地色で種別を補助。形・文字・線種・凡例を併用し、色だけで判定しない。",
+    "caption_ja": "すぐ乗る方策と、少し時間を使って案内を見てから乗る方策。",
+    "alt_ja": "すぐ乗る方策と、少し時間を使って案内を見てから乗る方策。",
+    "paper_ids": [
+      "AI-P008",
+      "AI-P016",
+      "AI-P056"
+    ],
+    "caution_ja": "期待値は予測分布と選好に依存する。順位は実験条件次第。",
+    "kind": "conceptual",
+    "svg_path": "figures/svg/FIG-07.svg",
+    "spec_path": "figures/specifications/FIG-07.md",
+    "drawing_data_path": "figures/drawing_data/FIG-07.json"
+  },
+  {
+    "id": "FIG-08",
+    "title_ja": "人工的推論",
+    "goal_ja": "問い合わせ→応答→モデル事後という順序を示す。",
+    "page_ids": [
+      "artificial-reasoning",
+      "getting-started-30m",
+      "mathematics"
+    ],
+    "relationship_ja": "候補により予測が異なる問い合わせを選ぶ。",
+    "color_meaning_ja": "地色で種別を補助。形・文字・線種・凡例を併用し、色だけで判定しない。",
+    "caption_ja": "規則候補を用意し、候補をよく識別する質問を選んで事後を更新する。",
+    "alt_ja": "規則候補を用意し、候補をよく識別する質問を選んで事後を更新する。",
+    "paper_ids": [
+      "AI-P040",
+      "AI-P056",
+      "AI-P057"
+    ],
+    "caution_ja": "候補生成や一般因果探索・ベンチマークの達成を含まない。",
+    "kind": "conceptual",
+    "svg_path": "figures/svg/FIG-08.svg",
+    "spec_path": "figures/specifications/FIG-08.md",
+    "drawing_data_path": "figures/drawing_data/FIG-08.json"
+  },
+  {
+    "id": "FIG-09",
+    "title_ja": "10領域のネットワーク",
+    "goal_ja": "研究領域と関係をたどる。",
+    "page_ids": [
+      "landscape"
+    ],
+    "relationship_ja": "データの関係タイプを色、線種、凡例と等価な表で表示。",
+    "color_meaning_ja": "地色で種別を補助。形・文字・線種・凡例を併用し、色だけで判定しない。",
+    "caption_ja": "10領域の編集上の関係。隣接リストでは関係の理由を読める。",
+    "alt_ja": "10領域の編集上の関係。隣接リストでは関係の理由を読める。",
+    "paper_ids": [
+      "AI-P016",
+      "AI-P025",
+      "AI-P031",
+      "AI-P040"
+    ],
+    "caution_ja": "概念と研究上の関係。文献の引用数・引用方向を表さない。",
+    "kind": "conceptual",
+    "svg_path": "figures/svg/FIG-09.svg",
+    "spec_path": "figures/specifications/FIG-09.md",
+    "drawing_data_path": "figures/drawing_data/FIG-09.json"
+  },
+  {
+    "id": "FIG-10",
+    "title_ja": "脳と認知の9領域",
+    "goal_ja": "脳と認知に関する問いからサブ領域を選べるようにする。",
+    "page_ids": [
+      "brain-mind"
+    ],
+    "relationship_ja": "9カードは分類上の並び。隣り合うことに強さや因果の意味はない。",
+    "color_meaning_ja": "地色で種別を補助。形・文字・線種・凡例を併用し、色だけで判定しない。",
+    "caption_ja": "予測処理、神経、知覚、意思決定、地図、運動、内受容、意識、社会。",
+    "alt_ja": "予測処理、神経、知覚、意思決定、地図、運動、内受容、意識、社会。",
+    "paper_ids": [
+      "AI-P031",
+      "AI-P034",
+      "AI-P042"
+    ],
+    "caution_ja": "重なっている文献は複数領域に属し得る。",
+    "kind": "conceptual",
+    "svg_path": "figures/svg/FIG-10.svg",
+    "spec_path": "figures/specifications/FIG-10.md",
+    "drawing_data_path": "figures/drawing_data/FIG-10.json"
+  },
+  {
+    "id": "FIG-11",
+    "title_ja": "研究史の6トラック",
+    "goal_ja": "複数分野の流れを同じ時間軸で見る。",
+    "page_ids": [
+      "timeline"
+    ],
+    "relationship_ja": "各イベントのID、年代・所属トラック、論文ID。横軸は年代で点群の高さはトラック。",
+    "color_meaning_ja": "地色で種別を補助。形・文字・線種・凡例を併用し、色だけで判定しない。",
+    "caption_ja": "理論・脳・AI・ロボット・人工推論・批判の研究史。",
+    "alt_ja": "理論・脳・AI・ロボット・人工推論・批判の研究史。",
+    "paper_ids": [
+      "AI-P001",
+      "AI-P003",
+      "AI-P011",
+      "AI-P034",
+      "AI-P039",
+      "AI-P040",
+      "AI-P042"
+    ],
+    "caution_ja": "件数は選定したイベントの数。研究量の増減を示さない。",
+    "kind": "curated_bibliographic_timeline",
+    "svg_path": "figures/svg/FIG-11.svg",
+    "spec_path": "figures/specifications/FIG-11.md",
+    "drawing_data_path": "figures/drawing_data/FIG-11.json"
+  },
+  {
+    "id": "FIG-12",
+    "title_ja": "JEPA・SR・能動推論",
+    "goal_ja": "予測の違いと統合仮説を区別する。",
+    "page_ids": [
+      "beyond-llms",
+      "getting-started-30m"
+    ],
+    "relationship_ja": "上段は個別成果、下段は仮説。破線は提案段階の接続。",
+    "color_meaning_ja": "地色で種別を補助。形・文字・線種・凡例を併用し、色だけで判定しない。",
+    "caption_ja": "潜在予測、将来占有、信念更新と方策の関係を比べる。",
+    "alt_ja": "潜在予測、将来占有、信念更新と方策の関係を比べる。",
+    "paper_ids": [
+      "AI-P016",
+      "AI-P036",
+      "AI-P037",
+      "AI-P060",
+      "AI-P061"
+    ],
+    "caution_ja": "確立された統合や網羅的な分類として掲げない。",
+    "kind": "conceptual",
+    "svg_path": "figures/svg/FIG-12.svg",
+    "spec_path": "figures/specifications/FIG-12.md",
+    "drawing_data_path": "figures/drawing_data/FIG-12.json"
+  },
+  {
+    "id": "FIG-13",
+    "title_ja": "SR・TEM・能動推論の認知地図",
+    "goal_ja": "三つの地図の変数と証拠を区別する。",
+    "page_ids": [
+      "n05"
+    ],
+    "relationship_ja": "各モデルとそれぞれの研究結果を列で対応させる。",
+    "color_meaning_ja": "地色で種別を補助。形・文字・線種・凡例を併用し、色だけで判定しない。",
+    "caption_ja": "SRは将来訪問、TEMは関係構造、能動推論は信念と方策。",
+    "alt_ja": "SRは将来訪問、TEMは関係構造、能動推論は信念と方策。",
+    "paper_ids": [
+      "AI-P034",
+      "AI-P035",
+      "AI-P044",
+      "AI-P090",
+      "AI-P091"
+    ],
+    "caution_ja": "別課題・別測定の結果。同一脳回路の実装の一致を意味しない。",
+    "kind": "conceptual",
+    "svg_path": "figures/svg/FIG-13.svg",
+    "spec_path": "figures/specifications/FIG-13.md",
+    "drawing_data_path": "figures/drawing_data/FIG-13.json"
+  },
+  {
+    "id": "FIG-14",
+    "title_ja": "ClaimとEvidence",
+    "goal_ja": "一つの研究が主張ごとに違う役割を持つことを説明する。",
+    "page_ids": [
+      "evidence-explorer"
+    ],
+    "relationship_ja": "支持、適用範囲を限定する辺。",
+    "color_meaning_ja": "地色で種別を補助。形・文字・線種・凡例を併用し、色だけで判定しない。",
+    "caption_ja": "実機の動作例は実機での可動性を支持し、一般性能に対しては限定的。",
+    "alt_ja": "実機の動作例は実機での可動性を支持し、一般性能に対しては限定的。",
+    "paper_ids": [
+      "AI-P039",
+      "AI-P096"
+    ],
+    "caution_ja": "関係の役割と、研究設計の評価は別属性。",
+    "kind": "conceptual",
+    "svg_path": "figures/svg/FIG-14.svg",
+    "spec_path": "figures/specifications/FIG-14.md",
+    "drawing_data_path": "figures/drawing_data/FIG-14.json"
+  },
+  {
+    "id": "FIG-15",
+    "title_ja": "成果と未解決の課題",
+    "goal_ja": "一種の証拠から次の主張へ進むときの追加条件を示す。",
+    "page_ids": [
+      "critiques",
+      "getting-started-30m"
+    ],
+    "relationship_ja": "矢印は必要な追加検証。証拠を単一の高低で並べない。",
+    "color_meaning_ja": "地色で種別を補助。形・文字・線種・凡例を併用し、色だけで判定しない。",
+    "caption_ja": "数理の成立、実機の実演、信号の対応にはそれぞれ追加の検証が要る。",
+    "alt_ja": "数理の成立、実機の実演、信号の対応にはそれぞれ追加の検証が要る。",
+    "paper_ids": [
+      "AI-P016",
+      "AI-P031",
+      "AI-P039",
+      "AI-P042"
+    ],
+    "caution_ja": "薬理介入や実機デモを一般的な証明に昇格させない。",
+    "kind": "conceptual",
+    "svg_path": "figures/svg/FIG-15.svg",
+    "spec_path": "figures/specifications/FIG-15.md",
+    "drawing_data_path": "figures/drawing_data/FIG-15.json"
+  }
+]

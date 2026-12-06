@@ -1,0 +1,44 @@
+{
+  "id": "FIG-12",
+  "labels": [
+    {
+      "id": "0",
+      "title": "JEPA",
+      "detail": "潜在予測"
+    },
+    {
+      "id": "1",
+      "title": "SR / SF",
+      "detail": "将来訪問・特徴"
+    },
+    {
+      "id": "2",
+      "title": "能動推論",
+      "detail": "信念・方策・観測"
+    },
+    {
+      "id": "3",
+      "title": "統合の研究仮説",
+      "detail": "潜在遷移と将来特徴で情報取得を計画"
+    }
+  ],
+  "edges": [
+    {
+      "source": "0",
+      "target": "3",
+      "label_ja": "仮説"
+    },
+    {
+      "source": "1",
+      "target": "3",
+      "label_ja": "仮説"
+    },
+    {
+      "source": "2",
+      "target": "3",
+      "label_ja": "仮説"
+    }
+  ],
+  "domain_edges": [],
+  "timeline_events": []
+}

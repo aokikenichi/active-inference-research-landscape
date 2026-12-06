@@ -1,0 +1,44 @@
+{
+  "id": "FIG-15",
+  "labels": [
+    {
+      "id": "0",
+      "title": "数理の成立",
+      "detail": "前提を明示"
+    },
+    {
+      "id": "1",
+      "title": "計算・実機例",
+      "detail": "条件を明示"
+    },
+    {
+      "id": "2",
+      "title": "実証の結果",
+      "detail": "測定・比較を明示"
+    },
+    {
+      "id": "3",
+      "title": "反証可能な問い",
+      "detail": "何が観測されれば主張を変えるか"
+    }
+  ],
+  "edges": [
+    {
+      "source": "0",
+      "target": "3",
+      "label_ja": "成立域"
+    },
+    {
+      "source": "1",
+      "target": "3",
+      "label_ja": "比較条件"
+    },
+    {
+      "source": "2",
+      "target": "3",
+      "label_ja": "代替予測"
+    }
+  ],
+  "domain_edges": [],
+  "timeline_events": []
+}

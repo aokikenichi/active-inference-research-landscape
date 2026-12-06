@@ -1,0 +1,54 @@
+{
+  "id": "FIG-06",
+  "labels": [
+    {
+      "id": "0",
+      "title": "状態",
+      "detail": "どのホーム？"
+    },
+    {
+      "id": "1",
+      "title": "パラメータ",
+      "detail": "掲示はどれほど正確？"
+    },
+    {
+      "id": "2",
+      "title": "構造",
+      "detail": "休日の規則は違う？"
+    },
+    {
+      "id": "3",
+      "title": "inspect",
+      "detail": "手がかりを見る"
+    },
+    {
+      "id": "4",
+      "title": "calibrate",
+      "detail": "反復して確かめる"
+    },
+    {
+      "id": "5",
+      "title": "probe_rule",
+      "detail": "規則が分かれる日を見る"
+    }
+  ],
+  "edges": [
+    {
+      "source": "0",
+      "target": "3",
+      "label_ja": "観測"
+    },
+    {
+      "source": "1",
+      "target": "4",
+      "label_ja": "校正"
+    },
+    {
+      "source": "2",
+      "target": "5",
+      "label_ja": "識別"
+    }
+  ],
+  "domain_edges": [],
+  "timeline_events": []
+}

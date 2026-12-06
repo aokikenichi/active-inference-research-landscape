@@ -1,0 +1,49 @@
+{
+  "id": "FIG-03",
+  "labels": [
+    {
+      "id": "0",
+      "title": "案内が聞こえる",
+      "detail": "観測"
+    },
+    {
+      "id": "1",
+      "title": "行き先の確率を更新",
+      "detail": "知覚"
+    },
+    {
+      "id": "2",
+      "title": "掲示を確かめる",
+      "detail": "行動"
+    },
+    {
+      "id": "3",
+      "title": "新しい手がかり",
+      "detail": "次の観測"
+    }
+  ],
+  "edges": [
+    {
+      "source": "0",
+      "target": "1",
+      "label_ja": "取り入れる"
+    },
+    {
+      "source": "1",
+      "target": "2",
+      "label_ja": "選ぶ"
+    },
+    {
+      "source": "2",
+      "target": "3",
+      "label_ja": "得る"
+    },
+    {
+      "source": "3",
+      "target": "0",
+      "label_ja": "次へ"
+    }
+  ],
+  "domain_edges": [],
+  "timeline_events": []
+}

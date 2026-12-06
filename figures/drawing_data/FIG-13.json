@@ -1,0 +1,54 @@
+{
+  "id": "FIG-13",
+  "labels": [
+    {
+      "id": "0",
+      "title": "SR",
+      "detail": "方策依存の将来訪問"
+    },
+    {
+      "id": "1",
+      "title": "TEM",
+      "detail": "転用できる関係構造"
+    },
+    {
+      "id": "2",
+      "title": "能動推論",
+      "detail": "観測で更新する信念"
+    },
+    {
+      "id": "3",
+      "title": "人間fMRI",
+      "detail": "予測地図との整合"
+    },
+    {
+      "id": "4",
+      "title": "モデル・神経記録",
+      "detail": "構造一般化と関連"
+    },
+    {
+      "id": "5",
+      "title": "階層シミュレーション",
+      "detail": "交互走行の説明"
+    }
+  ],
+  "edges": [
+    {
+      "source": "0",
+      "target": "3",
+      "label_ja": "比較"
+    },
+    {
+      "source": "1",
+      "target": "4",
+      "label_ja": "比較"
+    },
+    {
+      "source": "2",
+      "target": "5",
+      "label_ja": "例示"
+    }
+  ],
+  "domain_edges": [],
+  "timeline_events": []
+}

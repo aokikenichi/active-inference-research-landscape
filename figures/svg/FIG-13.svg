@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 520" role="img" aria-labelledby="FIG-13-title FIG-13-desc">
+<title id="FIG-13-title">SR・TEM・能動推論の認知地図</title><desc id="FIG-13-desc">SRは将来訪問、TEMは関係構造、能動推論は信念と方策。</desc>
+<defs><marker id="arr" orient="auto" markerWidth="8" markerHeight="8" refX="6" refY="3" markerUnits="strokeWidth"><path d="M0,0 L6,3 L0,6 Z" fill="#42576a"/></marker></defs>
+<rect width="960" height="520" rx="16" fill="#f6f8f7"/>
+<g font-family="system-ui, sans-serif" fill="#172738">
+<text x="38" y="48" font-size="28" font-weight="700">SR・TEM・能動推論の認知地図</text>
+<path d="M175.0,208.0 L175.0,353.0" fill="none" stroke="#42576a" stroke-width="2" stroke-dasharray="" marker-end="url(#arr)"/>
+<text x="188.0" y="280.5" fill="#42576a" text-anchor="start" font-size="12" font-weight="400">比較</text>
+<path d="M480.0,208.0 L480.0,353.0" fill="none" stroke="#42576a" stroke-width="2" stroke-dasharray="" marker-end="url(#arr)"/>
+<text x="493.0" y="280.5" fill="#42576a" text-anchor="start" font-size="12" font-weight="400">比較</text>
+<path d="M785.0,208.0 L785.0,353.0" fill="none" stroke="#42576a" stroke-width="2" stroke-dasharray="" marker-end="url(#arr)"/>
+<text x="798.0" y="280.5" fill="#42576a" text-anchor="start" font-size="12" font-weight="400">例示</text>
+<rect x="62.5" y="131" width="225" height="74" rx="10" fill="#e6eef9" stroke="#8ca1ad"/>
+<text x="175" y="164" fill="#172738" text-anchor="middle" font-size="20" font-weight="600">SR</text>
+<text x="175" y="188" fill="#172738" text-anchor="middle" font-size="14" font-weight="400">方策依存の将来訪問</text>
+<rect x="367.5" y="131" width="225" height="74" rx="10" fill="#e2f2eb" stroke="#8ca1ad"/>
+<text x="480" y="164" fill="#172738" text-anchor="middle" font-size="20" font-weight="600">TEM</text>
+<text x="480" y="188" fill="#172738" text-anchor="middle" font-size="14" font-weight="400">転用できる関係構造</text>
+<rect x="672.5" y="131" width="225" height="74" rx="10" fill="#eee8f8" stroke="#8ca1ad"/>
+<text x="785" y="164" fill="#172738" text-anchor="middle" font-size="20" font-weight="600">能動推論</text>
+<text x="785" y="188" fill="#172738" text-anchor="middle" font-size="14" font-weight="400">観測で更新する信念</text>
+<rect x="62.5" y="356" width="225" height="74" rx="10" fill="#fff1d8" stroke="#8ca1ad"/>
+<text x="175" y="389" fill="#172738" text-anchor="middle" font-size="20" font-weight="600">人間fMRI</text>
+<text x="175" y="413" fill="#172738" text-anchor="middle" font-size="14" font-weight="400">予測地図との整合</text>
+<rect x="367.5" y="356" width="225" height="74" rx="10" fill="#e6eef9" stroke="#8ca1ad"/>
+<text x="480" y="389" fill="#172738" text-anchor="middle" font-size="20" font-weight="600">モデル・神経記録</text>
+<text x="480" y="413" fill="#172738" text-anchor="middle" font-size="14" font-weight="400">構造一般化と関連</text>
+<rect x="672.5" y="356" width="225" height="74" rx="10" fill="#e2f2eb" stroke="#8ca1ad"/>
+<text x="785" y="389" fill="#172738" text-anchor="middle" font-size="20" font-weight="600">階層シミュレーション</text>
+<text x="785" y="413" fill="#172738" text-anchor="middle" font-size="14" font-weight="400">交互走行の説明</text>
+</g></svg>

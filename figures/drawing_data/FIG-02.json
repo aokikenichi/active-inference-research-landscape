@@ -1,0 +1,44 @@
+{
+  "id": "FIG-02",
+  "labels": [
+    {
+      "id": "0",
+      "title": "環境の状態",
+      "detail": "生成過程"
+    },
+    {
+      "id": "1",
+      "title": "実際の観測",
+      "detail": "環境から取得"
+    },
+    {
+      "id": "2",
+      "title": "内部モデル",
+      "detail": "尤度・遷移"
+    },
+    {
+      "id": "3",
+      "title": "状態の信念",
+      "detail": "条件づけた分布"
+    }
+  ],
+  "edges": [
+    {
+      "source": "0",
+      "target": "1",
+      "label_ja": "発生"
+    },
+    {
+      "source": "1",
+      "target": "3",
+      "label_ja": "観測"
+    },
+    {
+      "source": "2",
+      "target": "3",
+      "label_ja": "推定"
+    }
+  ],
+  "domain_edges": [],
+  "timeline_events": []
+}

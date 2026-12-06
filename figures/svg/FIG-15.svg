@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 520" role="img" aria-labelledby="FIG-15-title FIG-15-desc">
+<title id="FIG-15-title">成果と未解決の課題</title><desc id="FIG-15-desc">数理の成立、実機の実演、信号の対応にはそれぞれ追加の検証が要る。</desc>
+<defs><marker id="arr" orient="auto" markerWidth="8" markerHeight="8" refX="6" refY="3" markerUnits="strokeWidth"><path d="M0,0 L6,3 L0,6 Z" fill="#42576a"/></marker></defs>
+<rect width="960" height="520" rx="16" fill="#f6f8f7"/>
+<g font-family="system-ui, sans-serif" fill="#172738">
+<text x="38" y="48" font-size="28" font-weight="700">成果と未解決の課題</text>
+<path d="M226.6949152542373,199.0 L428.3050847457627,355.0" fill="none" stroke="#42576a" stroke-width="2" stroke-dasharray="" marker-end="url(#arr)"/>
+<text x="327.5" y="269.0" fill="#42576a" text-anchor="middle" font-size="12" font-weight="400">成立域</text>
+<path d="M480.0,199.0 L480.0,355.0" fill="none" stroke="#42576a" stroke-width="2" stroke-dasharray="" marker-end="url(#arr)"/>
+<text x="493.0" y="277.0" fill="#42576a" text-anchor="start" font-size="12" font-weight="400">比較条件</text>
+<path d="M733.3050847457628,199.0 L531.6949152542372,355.0" fill="none" stroke="#42576a" stroke-width="2" stroke-dasharray="" marker-end="url(#arr)"/>
+<text x="632.5" y="269.0" fill="#42576a" text-anchor="middle" font-size="12" font-weight="400">代替予測</text>
+<rect x="62.5" y="122" width="225" height="74" rx="10" fill="#e6eef9" stroke="#8ca1ad"/>
+<text x="175" y="155" fill="#172738" text-anchor="middle" font-size="20" font-weight="600">数理の成立</text>
+<text x="175" y="179" fill="#172738" text-anchor="middle" font-size="14" font-weight="400">前提を明示</text>
+<rect x="367.5" y="122" width="225" height="74" rx="10" fill="#e2f2eb" stroke="#8ca1ad"/>
+<text x="480" y="155" fill="#172738" text-anchor="middle" font-size="20" font-weight="600">計算・実機例</text>
+<text x="480" y="179" fill="#172738" text-anchor="middle" font-size="14" font-weight="400">条件を明示</text>
+<rect x="672.5" y="122" width="225" height="74" rx="10" fill="#eee8f8" stroke="#8ca1ad"/>
+<text x="785" y="155" fill="#172738" text-anchor="middle" font-size="20" font-weight="600">実証の結果</text>
+<text x="785" y="179" fill="#172738" text-anchor="middle" font-size="14" font-weight="400">測定・比較を明示</text>
+<rect x="320.0" y="358" width="320" height="74" rx="10" fill="#fff1d8" stroke="#8ca1ad"/>
+<text x="480" y="391" fill="#172738" text-anchor="middle" font-size="20" font-weight="600">反証可能な問い</text>
+<text x="480" y="415" fill="#172738" text-anchor="middle" font-size="14" font-weight="400">何が観測されれば主張を変えるか</text>
+</g></svg>

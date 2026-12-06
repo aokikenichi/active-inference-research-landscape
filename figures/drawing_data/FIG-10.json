@@ -1,0 +1,53 @@
+{
+  "id": "FIG-10",
+  "labels": [
+    {
+      "id": "N01",
+      "title": "ベイズ脳と予測処理",
+      "detail": "N01"
+    },
+    {
+      "id": "N02",
+      "title": "神経実装",
+      "detail": "N02"
+    },
+    {
+      "id": "N03",
+      "title": "知覚と注意",
+      "detail": "N03"
+    },
+    {
+      "id": "N04",
+      "title": "意思決定と学習",
+      "detail": "N04"
+    },
+    {
+      "id": "N05",
+      "title": "海馬と認知地図",
+      "detail": "N05"
+    },
+    {
+      "id": "N06",
+      "title": "運動制御と身体性",
+      "detail": "N06"
+    },
+    {
+      "id": "N07",
+      "title": "内受容感覚・感情・臨床モデル",
+      "detail": "N07"
+    },
+    {
+      "id": "N08",
+      "title": "意識と自己",
+      "detail": "N08"
+    },
+    {
+      "id": "N09",
+      "title": "社会認知と集団認知",
+      "detail": "N09"
+    }
+  ],
+  "edges": [],
+  "domain_edges": [],
+  "timeline_events": []
+}

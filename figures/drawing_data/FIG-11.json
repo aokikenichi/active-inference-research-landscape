@@ -1,0 +1,585 @@
+{
+  "id": "FIG-11",
+  "labels": [
+    {
+      "id": "theory",
+      "title": "理論・数理",
+      "detail": "track"
+    },
+    {
+      "id": "brain",
+      "title": "脳・認知",
+      "detail": "track"
+    },
+    {
+      "id": "ai",
+      "title": "AI・機械学習",
+      "detail": "track"
+    },
+    {
+      "id": "robotics",
+      "title": "ロボティクス",
+      "detail": "track"
+    },
+    {
+      "id": "reasoning",
+      "title": "人工的推論",
+      "detail": "track"
+    },
+    {
+      "id": "critiques",
+      "title": "批判・代替",
+      "detail": "track"
+    }
+  ],
+  "edges": [],
+  "domain_edges": [],
+  "timeline_events": [
+    {
+      "id": "AI-T001",
+      "period": "1860年代",
+      "tracks": [
+        "brain"
+      ],
+      "summary_ja": "Helmholtzのunconscious inference",
+      "paper_ids": [],
+      "impact_ja": "知覚を原因推定とみなす思想的起点。",
+      "verification": "historical_reference_pending",
+      "checked_on": "2026-12-05",
+      "sort_year": 1860,
+      "domain_ids": []
+    },
+    {
+      "id": "AI-T002",
+      "period": "1993",
+      "tracks": [
+        "ai"
+      ],
+      "summary_ja": "Successor Representation",
+      "paper_ids": [
+        "AI-P036"
+      ],
+      "impact_ja": "Active Inference外部だが予測的状態表現比較の基準。",
+      "verification": "bibliography_linked",
+      "checked_on": "2026-12-05",
+      "sort_year": 1993,
+      "domain_ids": [
+        "R01",
+        "R05"
+      ]
+    },
+    {
+      "id": "AI-T003",
+      "period": "1999",
+      "tracks": [
+        "brain"
+      ],
+      "summary_ja": "Rao–Ballard predictive coding",
+      "paper_ids": [
+        "AI-P001"
+      ],
+      "impact_ja": "階層予測・prediction errorの代表モデル。",
+      "verification": "bibliography_linked",
+      "checked_on": "2026-12-05",
+      "sort_year": 1999,
+      "domain_ids": [
+        "R01",
+        "R06"
+      ]
+    },
+    {
+      "id": "AI-T004",
+      "period": "2004",
+      "tracks": [
+        "brain"
+      ],
+      "summary_ja": "Bayesian brain synthesis",
+      "paper_ids": [
+        "AI-P002"
+      ],
+      "impact_ja": "不確実性表現を明示。",
+      "verification": "bibliography_linked",
+      "checked_on": "2026-12-05",
+      "sort_year": 2004,
+      "domain_ids": [
+        "R01",
+        "R06"
+      ]
+    },
+    {
+      "id": "AI-T005",
+      "period": "2006",
+      "tracks": [
+        "theory"
+      ],
+      "summary_ja": "FEP for brain",
+      "paper_ids": [
+        "AI-P003"
+      ],
+      "impact_ja": "variational free energyを脳理論の中心へ。",
+      "verification": "bibliography_linked",
+      "checked_on": "2026-12-05",
+      "sort_year": 2006,
+      "domain_ids": [
+        "R02"
+      ]
+    },
+    {
+      "id": "AI-T006",
+      "period": "2009–10",
+      "tracks": [
+        "theory",
+        "brain"
+      ],
+      "summary_ja": "actionをfree-energy minimizationへ拡張",
+      "paper_ids": [
+        "AI-P005",
+        "AI-P006"
+      ],
+      "impact_ja": "active perception/actionの形成。",
+      "verification": "bibliography_linked",
+      "checked_on": "2026-12-05",
+      "sort_year": 2009,
+      "domain_ids": [
+        "R04",
+        "R05"
+      ]
+    },
+    {
+      "id": "AI-T007",
+      "period": "2012",
+      "tracks": [
+        "ai"
+      ],
+      "summary_ja": "POMDP/optimal controlとしてActive Inference",
+      "paper_ids": [
+        "AI-P007"
+      ],
+      "impact_ja": "AI・decision theoryへの接続。",
+      "verification": "bibliography_linked",
+      "checked_on": "2026-12-05",
+      "sort_year": 2012,
+      "domain_ids": [
+        "R03",
+        "R05"
+      ]
+    },
+    {
+      "id": "AI-T008",
+      "period": "2015",
+      "tracks": [
+        "ai",
+        "reasoning"
+      ],
+      "summary_ja": "epistemic value",
+      "paper_ids": [
+        "AI-P008"
+      ],
+      "impact_ja": "explorationを情報価値として定式化。",
+      "verification": "bibliography_linked",
+      "checked_on": "2026-12-05",
+      "sort_year": 2015,
+      "domain_ids": [
+        "R04",
+        "R05"
+      ]
+    },
+    {
+      "id": "AI-T009",
+      "period": "2016–17",
+      "tracks": [
+        "theory",
+        "brain",
+        "ai"
+      ],
+      "summary_ja": "learning/process theory",
+      "paper_ids": [
+        "AI-P010",
+        "AI-P011"
+      ],
+      "impact_ja": "状態・方策・学習の体系化。",
+      "verification": "bibliography_linked",
+      "checked_on": "2026-12-05",
+      "sort_year": 2016,
+      "domain_ids": [
+        "R03",
+        "R04",
+        "R06"
+      ]
+    },
+    {
+      "id": "AI-T010",
+      "period": "2017",
+      "tracks": [
+        "brain"
+      ],
+      "summary_ja": "hippocampus as predictive map",
+      "paper_ids": [
+        "AI-P035"
+      ],
+      "impact_ja": "SRと認知地図の橋。",
+      "verification": "bibliography_linked",
+      "checked_on": "2026-12-05",
+      "sort_year": 2017,
+      "domain_ids": [
+        "R06"
+      ]
+    },
+    {
+      "id": "AI-T011",
+      "period": "2019–20",
+      "tracks": [
+        "theory",
+        "ai"
+      ],
+      "summary_ja": "一般化自由エネルギーと離散状態の総合的整理",
+      "paper_ids": [
+        "AI-P015",
+        "AI-P016"
+      ],
+      "impact_ja": "離散Active Inferenceの標準化。",
+      "verification": "bibliography_linked",
+      "checked_on": "2026-12-05",
+      "sort_year": 2019,
+      "domain_ids": [
+        "R03"
+      ]
+    },
+    {
+      "id": "AI-T012",
+      "period": "2020",
+      "tracks": [
+        "brain",
+        "ai"
+      ],
+      "summary_ja": "TEM",
+      "paper_ids": [
+        "AI-P034"
+      ],
+      "impact_ja": "構造知識・感覚表現の分離と一般化。",
+      "verification": "bibliography_linked",
+      "checked_on": "2026-12-05",
+      "sort_year": 2020,
+      "domain_ids": [
+        "R06"
+      ]
+    },
+    {
+      "id": "AI-T013",
+      "period": "2020–21",
+      "tracks": [
+        "ai"
+      ],
+      "summary_ja": "deep AIF、CAI比較、EFE批判",
+      "paper_ids": [
+        "AI-P018",
+        "AI-P023",
+        "AI-P024"
+      ],
+      "impact_ja": "AI理論として再検討。",
+      "verification": "bibliography_linked",
+      "checked_on": "2026-12-05",
+      "sort_year": 2020,
+      "domain_ids": [
+        "R03",
+        "R05",
+        "R10"
+      ]
+    },
+    {
+      "id": "AI-T014",
+      "period": "2021–22",
+      "tracks": [
+        "theory",
+        "critiques"
+      ],
+      "summary_ja": "FEPの数学的条件を精査",
+      "paper_ids": [
+        "AI-P025",
+        "AI-P026",
+        "AI-P027",
+        "AI-P028"
+      ],
+      "impact_ja": "universality claimへの重要な制約。",
+      "verification": "bibliography_linked",
+      "checked_on": "2026-12-05",
+      "sort_year": 2021,
+      "domain_ids": [
+        "R10"
+      ]
+    },
+    {
+      "id": "AI-T015",
+      "period": "2022",
+      "tracks": [
+        "robotics"
+      ],
+      "summary_ja": "robotics survey",
+      "paper_ids": [
+        "AI-P021",
+        "AI-P022"
+      ],
+      "impact_ja": "工学的応用を体系化。",
+      "verification": "bibliography_linked",
+      "checked_on": "2026-12-05",
+      "sort_year": 2022,
+      "domain_ids": [
+        "R07"
+      ]
+    },
+    {
+      "id": "AI-T016",
+      "period": "2023–24",
+      "tracks": [
+        "brain",
+        "critiques"
+      ],
+      "summary_ja": "empirical status再評価",
+      "paper_ids": [
+        "AI-P031"
+      ],
+      "impact_ja": "説明力と検証力の区別を明確化。",
+      "verification": "bibliography_linked",
+      "checked_on": "2026-12-05",
+      "sort_year": 2023,
+      "domain_ids": [
+        "R06",
+        "R10"
+      ]
+    },
+    {
+      "id": "AI-T017",
+      "period": "2025",
+      "tracks": [
+        "ai"
+      ],
+      "summary_ja": "Active Inference Tree Search",
+      "paper_ids": [
+        "AI-P054"
+      ],
+      "impact_ja": "方策全列挙のスケーリング改善。",
+      "verification": "bibliography_linked",
+      "checked_on": "2026-12-05",
+      "sort_year": 2025,
+      "domain_ids": [
+        "R05"
+      ]
+    },
+    {
+      "id": "AI-T018",
+      "period": "2025–26",
+      "tracks": [
+        "robotics"
+      ],
+      "summary_ja": "hierarchical deep AIF real robot",
+      "paper_ids": [
+        "AI-P039"
+      ],
+      "impact_ja": "world modelと実機制御の統合。",
+      "verification": "bibliography_linked",
+      "checked_on": "2026-12-05",
+      "sort_year": 2025,
+      "domain_ids": [
+        "R05",
+        "R07"
+      ]
+    },
+    {
+      "id": "AI-T019",
+      "period": "2026",
+      "tracks": [
+        "reasoning"
+      ],
+      "summary_ja": "artificial reasoning/structure learning",
+      "paper_ids": [
+        "AI-P040"
+      ],
+      "impact_ja": "モデル構造情報利得を行動選択へ統合。",
+      "verification": "bibliography_linked",
+      "checked_on": "2026-12-05",
+      "sort_year": 2026,
+      "domain_ids": [
+        "R08"
+      ]
+    },
+    {
+      "id": "AI-T020",
+      "period": "2026",
+      "tracks": [
+        "brain",
+        "critiques"
+      ],
+      "summary_ja": "empirical science agenda",
+      "paper_ids": [
+        "AI-P042"
+      ],
+      "impact_ja": "Active Inference固有予測の検証を要求。",
+      "verification": "bibliography_linked",
+      "checked_on": "2026-12-05",
+      "sort_year": 2026,
+      "domain_ids": [
+        "R06",
+        "R10"
+      ]
+    },
+    {
+      "id": "AI-T021",
+      "period": "2015–16",
+      "tracks": [
+        "brain"
+      ],
+      "summary_ja": "方策の確かさと神経調節の研究",
+      "paper_ids": [
+        "AI-P076",
+        "AI-P085",
+        "AI-P086"
+      ],
+      "impact_ja": "神経記録と薬理介入の問いを分ける。",
+      "verification": "editorial_and_bibliography",
+      "checked_on": "2026-12-06",
+      "sort_year": 2015,
+      "domain_ids": [
+        "R06"
+      ]
+    },
+    {
+      "id": "AI-T022",
+      "period": "2016",
+      "tracks": [
+        "robotics"
+      ],
+      "summary_ja": "模擬PR2アームで感覚を使った到達",
+      "paper_ids": [
+        "AI-P106"
+      ],
+      "impact_ja": "視覚と固有感覚を統合する初期の計算例。",
+      "verification": "editorial_and_bibliography",
+      "checked_on": "2026-12-06",
+      "sort_year": 2016,
+      "domain_ids": [
+        "R07"
+      ]
+    },
+    {
+      "id": "AI-T023",
+      "period": "2020–22",
+      "tracks": [
+        "brain",
+        "critiques"
+      ],
+      "summary_ja": "PET研究と二段階課題のモデル比較",
+      "paper_ids": [
+        "AI-P077",
+        "AI-P078"
+      ],
+      "impact_ja": "競合理論の説明力をデータごとに比較する。",
+      "verification": "editorial_and_bibliography",
+      "checked_on": "2026-12-06",
+      "sort_year": 2020,
+      "domain_ids": [
+        "R06",
+        "R10"
+      ]
+    },
+    {
+      "id": "AI-T024",
+      "period": "2022–23",
+      "tracks": [
+        "brain"
+      ],
+      "summary_ja": "海馬と予測表現を調べた人間fMRI研究",
+      "paper_ids": [
+        "AI-P090",
+        "AI-P091",
+        "AI-P092",
+        "AI-P093"
+      ],
+      "impact_ja": "SRに近い信号・予測の時間尺度と実装仮説を区別。",
+      "verification": "editorial_and_bibliography",
+      "checked_on": "2026-12-06",
+      "sort_year": 2022,
+      "domain_ids": [
+        "R06"
+      ]
+    },
+    {
+      "id": "AI-T025",
+      "period": "2022–24",
+      "tracks": [
+        "robotics"
+      ],
+      "summary_ja": "生成モデルを使った実機研究",
+      "paper_ids": [
+        "AI-P094",
+        "AI-P095",
+        "AI-P096",
+        "AI-P098"
+      ],
+      "impact_ja": "少数課題での動作実演を積み重ねた。",
+      "verification": "editorial_and_bibliography",
+      "checked_on": "2026-12-06",
+      "sort_year": 2022,
+      "domain_ids": [
+        "R07"
+      ]
+    },
+    {
+      "id": "AI-T026",
+      "period": "2025",
+      "tracks": [
+        "ai",
+        "robotics"
+      ],
+      "summary_ja": "V-JEPA 2-ACの潜在空間による実機計画",
+      "paper_ids": [
+        "AI-P060"
+      ],
+      "impact_ja": "行動条件付き世界モデルとの比較点。",
+      "verification": "editorial_and_bibliography",
+      "checked_on": "2026-12-06",
+      "sort_year": 2025,
+      "domain_ids": [
+        "R05",
+        "R07"
+      ]
+    },
+    {
+      "id": "AI-T027",
+      "period": "2026",
+      "tracks": [
+        "robotics"
+      ],
+      "summary_ja": "オンライン地図と連続潜在空間での計画",
+      "paper_ids": [
+        "AI-P099",
+        "AI-P100"
+      ],
+      "impact_ja": "版と実機・模擬環境を区別して掲載。",
+      "verification": "editorial_and_bibliography",
+      "checked_on": "2026-12-06",
+      "sort_year": 2026,
+      "domain_ids": [
+        "R07",
+        "R08"
+      ]
+    },
+    {
+      "id": "AI-T028",
+      "period": "2026",
+      "tracks": [
+        "brain"
+      ],
+      "summary_ja": "VRの共同カテゴリ課題",
+      "paper_ids": [
+        "AI-P101"
+      ],
+      "impact_ja": "共同認知への小規模な経験研究。",
+      "verification": "editorial_and_bibliography",
+      "checked_on": "2026-12-06",
+      "sort_year": 2026,
+      "domain_ids": [
+        "R09"
+      ]
+    }
+  ]
+}

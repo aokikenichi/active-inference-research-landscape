@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 520" role="img" aria-labelledby="FIG-06-title FIG-06-desc">
+<title id="FIG-06-title">三種類の不確実性</title><desc id="FIG-06-desc">状態は現在、パラメータは生成分布の数値、構造は仮説の違い。</desc>
+<defs><marker id="arr" orient="auto" markerWidth="8" markerHeight="8" refX="6" refY="3" markerUnits="strokeWidth"><path d="M0,0 L6,3 L0,6 Z" fill="#42576a"/></marker></defs>
+<rect width="960" height="520" rx="16" fill="#f6f8f7"/>
+<g font-family="system-ui, sans-serif" fill="#172738">
+<text x="38" y="48" font-size="28" font-weight="700">三種類の不確実性</text>
+<path d="M175.0,208.0 L175.0,353.0" fill="none" stroke="#42576a" stroke-width="2" stroke-dasharray="" marker-end="url(#arr)"/>
+<text x="188.0" y="280.5" fill="#42576a" text-anchor="start" font-size="12" font-weight="400">観測</text>
+<path d="M480.0,208.0 L480.0,353.0" fill="none" stroke="#42576a" stroke-width="2" stroke-dasharray="" marker-end="url(#arr)"/>
+<text x="493.0" y="280.5" fill="#42576a" text-anchor="start" font-size="12" font-weight="400">校正</text>
+<path d="M785.0,208.0 L785.0,353.0" fill="none" stroke="#42576a" stroke-width="2" stroke-dasharray="" marker-end="url(#arr)"/>
+<text x="798.0" y="280.5" fill="#42576a" text-anchor="start" font-size="12" font-weight="400">識別</text>
+<rect x="62.5" y="131" width="225" height="74" rx="10" fill="#e6eef9" stroke="#8ca1ad"/>
+<text x="175" y="164" fill="#172738" text-anchor="middle" font-size="20" font-weight="600">状態</text>
+<text x="175" y="188" fill="#172738" text-anchor="middle" font-size="14" font-weight="400">どのホーム？</text>
+<rect x="367.5" y="131" width="225" height="74" rx="10" fill="#e2f2eb" stroke="#8ca1ad"/>
+<text x="480" y="164" fill="#172738" text-anchor="middle" font-size="20" font-weight="600">パラメータ</text>
+<text x="480" y="188" fill="#172738" text-anchor="middle" font-size="14" font-weight="400">掲示はどれほど正確？</text>
+<rect x="672.5" y="131" width="225" height="74" rx="10" fill="#eee8f8" stroke="#8ca1ad"/>
+<text x="785" y="164" fill="#172738" text-anchor="middle" font-size="20" font-weight="600">構造</text>
+<text x="785" y="188" fill="#172738" text-anchor="middle" font-size="14" font-weight="400">休日の規則は違う？</text>
+<rect x="62.5" y="356" width="225" height="74" rx="10" fill="#fff1d8" stroke="#8ca1ad"/>
+<text x="175" y="389" fill="#172738" text-anchor="middle" font-size="20" font-weight="600">inspect</text>
+<text x="175" y="413" fill="#172738" text-anchor="middle" font-size="14" font-weight="400">手がかりを見る</text>
+<rect x="367.5" y="356" width="225" height="74" rx="10" fill="#e6eef9" stroke="#8ca1ad"/>
+<text x="480" y="389" fill="#172738" text-anchor="middle" font-size="20" font-weight="600">calibrate</text>
+<text x="480" y="413" fill="#172738" text-anchor="middle" font-size="14" font-weight="400">反復して確かめる</text>
+<rect x="672.5" y="356" width="225" height="74" rx="10" fill="#e2f2eb" stroke="#8ca1ad"/>
+<text x="785" y="389" fill="#172738" text-anchor="middle" font-size="20" font-weight="600">probe_rule</text>
+<text x="785" y="413" fill="#172738" text-anchor="middle" font-size="14" font-weight="400">規則が分かれる日を見る</text>
+</g></svg>

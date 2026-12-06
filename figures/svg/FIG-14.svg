@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 520" role="img" aria-labelledby="FIG-14-title FIG-14-desc">
+<title id="FIG-14-title">ClaimとEvidence</title><desc id="FIG-14-desc">実機の動作例は実機での可動性を支持し、一般性能に対しては限定的。</desc>
+<defs><marker id="arr" orient="auto" markerWidth="8" markerHeight="8" refX="6" refY="3" markerUnits="strokeWidth"><path d="M0,0 L6,3 L0,6 Z" fill="#42576a"/></marker></defs>
+<rect width="960" height="520" rx="16" fill="#f6f8f7"/>
+<g font-family="system-ui, sans-serif" fill="#172738">
+<text x="38" y="48" font-size="28" font-weight="700">ClaimとEvidence</text>
+<path d="M345.5,242.28 L614.5,177.72" fill="none" stroke="#42576a" stroke-width="2" stroke-dasharray="" marker-end="url(#arr)"/>
+<text x="480.0" y="202.0" fill="#42576a" text-anchor="middle" font-size="12" font-weight="400">支持</text>
+<path d="M345.5,295.41 L614.5,354.59" fill="none" stroke="#42576a" stroke-width="2" stroke-dasharray="" marker-end="url(#arr)"/>
+<text x="480.0" y="317.0" fill="#42576a" text-anchor="middle" font-size="12" font-weight="400">範囲を限定</text>
+<rect x="117.5" y="233" width="225" height="74" rx="10" fill="#e6eef9" stroke="#8ca1ad"/>
+<text x="230" y="266" fill="#172738" text-anchor="middle" font-size="20" font-weight="600">実機操作の研究</text>
+<text x="230" y="290" fill="#172738" text-anchor="middle" font-size="14" font-weight="400">AI-E026</text>
+<rect x="617.5" y="113" width="225" height="74" rx="10" fill="#e2f2eb" stroke="#8ca1ad"/>
+<text x="730" y="146" fill="#172738" text-anchor="middle" font-size="20" font-weight="600">実機で動作する</text>
+<text x="730" y="170" fill="#172738" text-anchor="middle" font-size="14" font-weight="400">AI-C017</text>
+<rect x="617.5" y="343" width="225" height="74" rx="10" fill="#eee8f8" stroke="#8ca1ad"/>
+<text x="730" y="376" fill="#172738" text-anchor="middle" font-size="20" font-weight="600">一般に優れる</text>
+<text x="730" y="400" fill="#172738" text-anchor="middle" font-size="14" font-weight="400">AI-C018</text>
+</g></svg>

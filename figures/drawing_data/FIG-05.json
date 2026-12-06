@@ -1,0 +1,64 @@
+{
+  "id": "FIG-05",
+  "labels": [
+    {
+      "id": "0",
+      "title": "D",
+      "detail": "初期の状態"
+    },
+    {
+      "id": "1",
+      "title": "B",
+      "detail": "行動条件付き遷移"
+    },
+    {
+      "id": "2",
+      "title": "A",
+      "detail": "状態条件付き観測"
+    },
+    {
+      "id": "3",
+      "title": "C",
+      "detail": "観測の選好"
+    },
+    {
+      "id": "4",
+      "title": "E",
+      "detail": "方策の事前"
+    },
+    {
+      "id": "5",
+      "title": "方策事後",
+      "detail": "結果と情報を計算"
+    }
+  ],
+  "edges": [
+    {
+      "source": "0",
+      "target": "1",
+      "label_ja": "初期化"
+    },
+    {
+      "source": "1",
+      "target": "2",
+      "label_ja": "状態予測"
+    },
+    {
+      "source": "2",
+      "target": "5",
+      "label_ja": "結果予測"
+    },
+    {
+      "source": "3",
+      "target": "5",
+      "label_ja": "評価"
+    },
+    {
+      "source": "4",
+      "target": "5",
+      "label_ja": "重み"
+    }
+  ],
+  "domain_edges": [],
+  "timeline_events": []
+}
