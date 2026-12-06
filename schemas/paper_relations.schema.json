@@ -1,0 +1,63 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "paper_relations",
+  "type": "array",
+  "items": {
+    "type": "object",
+    "required": [
+      "id",
+      "source_paper_id",
+      "target_paper_id",
+      "relation_type",
+      "citation_verified",
+      "relation_scope",
+      "description_ja"
+    ],
+    "properties": {
+      "checked_on": {
+        "type": "string"
+      },
+      "citation_verified": {
+        "type": "boolean"
+      },
+      "description_ja": {
+        "type": "string"
+      },
+      "evidence_type": {
+        "type": "string"
+      },
+      "id": {
+        "type": "string",
+        "minLength": 1
+      },
+      "reference_number": {
+        "type": "integer"
+      },
+      "relation_scope": {
+        "type": "string"
+      },
+      "relation_type": {
+        "type": "string"
+      },
+      "source_paper_id": {
+        "type": "string"
+      },
+      "source_url": {
+        "type": "string"
+      },
+      "step1_row": {
+        "type": [
+          "integer",
+          "null"
+        ]
+      },
+      "target_paper_id": {
+        "type": "string"
+      },
+      "verification": {
+        "type": "string"
+      }
+    },
+    "additionalProperties": false
+  }
+}

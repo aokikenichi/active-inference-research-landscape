@@ -1,0 +1,88 @@
+{
+  "seed": 72,
+  "true_state": 1,
+  "true_structure": 1,
+  "sensors": {
+    "inspect": {
+      "state_channel": [
+        [
+          0.96,
+          0.04
+        ],
+        [
+          0.04,
+          0.96
+        ]
+      ],
+      "structure_channel": [
+        [
+          0.55,
+          0.45
+        ],
+        [
+          0.45,
+          0.55
+        ]
+      ],
+      "beta": [
+        25,
+        25
+      ],
+      "true_parameter": 0.52
+    },
+    "calibrate": {
+      "state_channel": [
+        [
+          0.55,
+          0.45
+        ],
+        [
+          0.45,
+          0.55
+        ]
+      ],
+      "structure_channel": [
+        [
+          0.6,
+          0.4
+        ],
+        [
+          0.4,
+          0.6
+        ]
+      ],
+      "beta": [
+        0.5,
+        0.5
+      ],
+      "true_parameter": 0.78
+    },
+    "probe_rule": {
+      "state_channel": [
+        [
+          0.6,
+          0.4
+        ],
+        [
+          0.4,
+          0.6
+        ]
+      ],
+      "structure_channel": [
+        [
+          0.94,
+          0.06
+        ],
+        [
+          0.06,
+          0.94
+        ]
+      ],
+      "beta": [
+        10,
+        10
+      ],
+      "true_parameter": 0.36
+    }
+  }
+}

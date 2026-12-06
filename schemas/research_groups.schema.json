@@ -1,0 +1,59 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "research_groups",
+  "type": "array",
+  "items": {
+    "type": "object",
+    "required": [
+      "id",
+      "title_en",
+      "paper_ids"
+    ],
+    "properties": {
+      "checked_on": {
+        "type": "string"
+      },
+      "domain_ids": {
+        "type": "array",
+        "items": {
+          "type": "string"
+        }
+      },
+      "evidence_type": {
+        "type": "string"
+      },
+      "id": {
+        "type": "string",
+        "minLength": 1
+      },
+      "paper_ids": {
+        "type": "array",
+        "items": {
+          "type": "string"
+        }
+      },
+      "researcher_ids": {
+        "type": "array",
+        "items": {
+          "type": "string"
+        }
+      },
+      "source_urls": {
+        "type": "array",
+        "items": {
+          "type": "string"
+        }
+      },
+      "title_en": {
+        "type": "string"
+      },
+      "title_ja": {
+        "type": "string"
+      },
+      "verification": {
+        "type": "string"
+      }
+    },
+    "additionalProperties": false
+  }
+}

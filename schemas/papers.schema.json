@@ -1,0 +1,250 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "papers",
+  "type": "array",
+  "items": {
+    "type": "object",
+    "required": [
+      "id",
+      "title_en",
+      "title_ja",
+      "authors",
+      "year",
+      "venue",
+      "doi",
+      "arxiv_id",
+      "domain_ids",
+      "subdomain_ids",
+      "publication_status",
+      "importance",
+      "difficulty",
+      "source_urls",
+      "versions",
+      "verification_dimensions",
+      "public",
+      "claim_ids",
+      "evidence_ids",
+      "summary_ja",
+      "full_text_url"
+    ],
+    "properties": {
+      "aliases": {
+        "type": "array",
+        "items": {
+          "type": "string"
+        }
+      },
+      "arxiv_id": {
+        "type": [
+          "null",
+          "string"
+        ]
+      },
+      "authors": {
+        "type": "array",
+        "items": {
+          "type": "string"
+        },
+        "minItems": 1
+      },
+      "checked_on": {
+        "type": "string"
+      },
+      "claim_ids": {
+        "type": "array",
+        "items": {
+          "type": "string"
+        }
+      },
+      "difficulty": {
+        "type": "string"
+      },
+      "doi": {
+        "type": [
+          "null",
+          "string"
+        ],
+        "pattern": "^10\\.\\d{4,9}/\\S+$"
+      },
+      "domain_ids": {
+        "type": "array",
+        "items": {
+          "type": "string"
+        }
+      },
+      "equation_ids": {
+        "type": "array",
+        "items": {
+          "type": "string"
+        }
+      },
+      "evidence_ids": {
+        "type": "array",
+        "items": {
+          "type": "string"
+        }
+      },
+      "evidence_type": {
+        "type": "string"
+      },
+      "evidence_types": {
+        "type": "array",
+        "items": {
+          "type": "string"
+        }
+      },
+      "full_text_url": {
+        "type": [
+          "null",
+          "string"
+        ]
+      },
+      "id": {
+        "type": "string",
+        "minLength": 1,
+        "pattern": "^AI-P[0-9]{3}$"
+      },
+      "importance": {
+        "type": "string"
+      },
+      "issue": {
+        "type": "string"
+      },
+      "keywords": {
+        "type": "array",
+        "items": {
+          "type": "string"
+        }
+      },
+      "lab_ids": {
+        "type": "array",
+        "items": {
+          "type": "string"
+        }
+      },
+      "notes": {
+        "type": "string"
+      },
+      "online_first": {
+        "type": [
+          "null",
+          "string"
+        ]
+      },
+      "open_access": {
+        "type": "string"
+      },
+      "open_question_ids": {
+        "type": "array",
+        "items": {
+          "type": "string"
+        }
+      },
+      "origin": {
+        "type": "string"
+      },
+      "pages_or_article": {
+        "type": "string"
+      },
+      "public": {
+        "type": "boolean"
+      },
+      "publication_note": {
+        "type": "string"
+      },
+      "publication_status": {
+        "type": "string",
+        "enum": [
+          "book_chapter",
+          "conference",
+          "preprint",
+          "published",
+          "technical_report"
+        ]
+      },
+      "related_paper_ids": {
+        "type": "array",
+        "items": {
+          "type": "string"
+        }
+      },
+      "researcher_ids": {
+        "type": "array",
+        "items": {
+          "type": "string"
+        }
+      },
+      "source_urls": {
+        "type": "array",
+        "items": {
+          "type": "string"
+        },
+        "minItems": 1
+      },
+      "subdomain_ids": {
+        "type": "array",
+        "items": {
+          "type": "string"
+        }
+      },
+      "summary_ja": {
+        "type": "string"
+      },
+      "timeline_ids": {
+        "type": "array",
+        "items": {
+          "type": "string"
+        }
+      },
+      "title_en": {
+        "type": "string"
+      },
+      "title_ja": {
+        "type": "string"
+      },
+      "venue": {
+        "type": "string"
+      },
+      "venue_status": {
+        "type": "string"
+      },
+      "verification": {
+        "type": "string"
+      },
+      "verification_dimensions": {
+        "type": "object",
+        "required": [
+          "existence",
+          "bibliography",
+          "full_text",
+          "claim_support",
+          "direct_http"
+        ],
+        "additionalProperties": {
+          "type": "string"
+        }
+      },
+      "version_of_record": {
+        "type": [
+          "null",
+          "string"
+        ]
+      },
+      "versions": {
+        "type": "array",
+        "items": {
+          "type": "object"
+        }
+      },
+      "volume": {
+        "type": "string"
+      },
+      "year": {
+        "type": "integer",
+        "minimum": 1700,
+        "maximum": 2030
+      }
+    },
+    "additionalProperties": false
+  }
+}

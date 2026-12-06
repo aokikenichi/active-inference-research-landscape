@@ -1,0 +1,47 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "subdomains",
+  "type": "array",
+  "items": {
+    "type": "object",
+    "required": [
+      "id",
+      "title_ja",
+      "title_en",
+      "domain_ids",
+      "paper_ids",
+      "evidence_ids"
+    ],
+    "properties": {
+      "domain_ids": {
+        "type": "array",
+        "items": {
+          "type": "string"
+        }
+      },
+      "evidence_ids": {
+        "type": "array",
+        "items": {
+          "type": "string"
+        }
+      },
+      "id": {
+        "type": "string",
+        "minLength": 1
+      },
+      "paper_ids": {
+        "type": "array",
+        "items": {
+          "type": "string"
+        }
+      },
+      "title_en": {
+        "type": "string"
+      },
+      "title_ja": {
+        "type": "string"
+      }
+    },
+    "additionalProperties": false
+  }
+}

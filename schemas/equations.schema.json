@@ -1,0 +1,122 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "equations",
+  "type": "array",
+  "items": {
+    "type": "object",
+    "required": [
+      "id",
+      "title_ja",
+      "title_en",
+      "level",
+      "latex",
+      "symbols_ja",
+      "derivation_ja",
+      "conditions_ja",
+      "example_ja",
+      "paper_ids"
+    ],
+    "properties": {
+      "active_inference_role_ja": {
+        "type": "string"
+      },
+      "ai_relationship_ja": {
+        "type": "string"
+      },
+      "checked_on": {
+        "type": "string"
+      },
+      "concept_ids": {
+        "type": "array",
+        "items": {
+          "type": "string"
+        }
+      },
+      "conditions_ja": {
+        "type": "string"
+      },
+      "derivation_ja": {
+        "type": "string"
+      },
+      "difficulty": {
+        "type": "string"
+      },
+      "domain_ids": {
+        "type": "array",
+        "items": {
+          "type": "string"
+        }
+      },
+      "evidence_type": {
+        "type": "string"
+      },
+      "example_ja": {
+        "type": "string"
+      },
+      "experiment_ids": {
+        "type": "array",
+        "items": {
+          "type": "string"
+        }
+      },
+      "id": {
+        "type": "string",
+        "minLength": 1
+      },
+      "intuition_ja": {
+        "type": "string"
+      },
+      "lab_ids": {
+        "type": "array",
+        "items": {
+          "type": "string"
+        }
+      },
+      "latex": {
+        "type": "string"
+      },
+      "level": {
+        "type": "integer",
+        "minimum": 1,
+        "maximum": 6
+      },
+      "misconception_ja": {
+        "type": "string"
+      },
+      "paper_ids": {
+        "type": "array",
+        "items": {
+          "type": "string"
+        }
+      },
+      "problem_ja": {
+        "type": "string"
+      },
+      "related_equation_ids": {
+        "type": "array",
+        "items": {
+          "type": "string"
+        }
+      },
+      "sources": {
+        "type": "array",
+        "items": {
+          "type": "object"
+        }
+      },
+      "symbols_ja": {
+        "type": "string"
+      },
+      "title_en": {
+        "type": "string"
+      },
+      "title_ja": {
+        "type": "string"
+      },
+      "verification": {
+        "type": "string"
+      }
+    },
+    "additionalProperties": false
+  }
+}

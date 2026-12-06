@@ -1,0 +1,45 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "domains",
+  "type": "array",
+  "items": {
+    "type": "object",
+    "required": [
+      "id",
+      "title_ja",
+      "title_en",
+      "paper_ids"
+    ],
+    "properties": {
+      "checked_on": {
+        "type": "string"
+      },
+      "id": {
+        "type": "string",
+        "minLength": 1
+      },
+      "paper_ids": {
+        "type": "array",
+        "items": {
+          "type": "string"
+        }
+      },
+      "portal_note_ja": {
+        "type": "string"
+      },
+      "scope_ja": {
+        "type": "string"
+      },
+      "title_en": {
+        "type": "string"
+      },
+      "title_ja": {
+        "type": "string"
+      },
+      "verification": {
+        "type": "string"
+      }
+    },
+    "additionalProperties": false
+  }
+}

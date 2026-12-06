@@ -1,0 +1,92 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "claims",
+  "type": "array",
+  "items": {
+    "type": "object",
+    "required": [
+      "id",
+      "claim_ja",
+      "category",
+      "status",
+      "evidence_ids",
+      "support_paper_ids",
+      "critical_paper_ids",
+      "assessment_ja",
+      "public"
+    ],
+    "properties": {
+      "assessment_ja": {
+        "type": "string"
+      },
+      "category": {
+        "type": "string"
+      },
+      "checked_on": {
+        "type": "string"
+      },
+      "claim_ja": {
+        "type": "string"
+      },
+      "critical_paper_ids": {
+        "type": "array",
+        "items": {
+          "type": "string"
+        }
+      },
+      "evidence_ids": {
+        "type": "array",
+        "items": {
+          "type": "string"
+        }
+      },
+      "evidence_type": {
+        "type": "string"
+      },
+      "experiment_ids": {
+        "type": "array",
+        "items": {
+          "type": "string"
+        }
+      },
+      "id": {
+        "type": "string",
+        "minLength": 1
+      },
+      "public": {
+        "type": "boolean"
+      },
+      "source_location": {
+        "type": "string"
+      },
+      "source_urls": {
+        "type": "array",
+        "items": {
+          "type": "string"
+        }
+      },
+      "status": {
+        "type": "string"
+      },
+      "step2_status": {
+        "type": "string"
+      },
+      "step3_reason_ja": {
+        "type": "string"
+      },
+      "step3_status": {
+        "type": "string"
+      },
+      "support_paper_ids": {
+        "type": "array",
+        "items": {
+          "type": "string"
+        }
+      },
+      "verification": {
+        "type": "string"
+      }
+    },
+    "additionalProperties": false
+  }
+}

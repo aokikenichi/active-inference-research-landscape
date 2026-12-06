@@ -1,0 +1,53 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "researchers",
+  "type": "array",
+  "items": {
+    "type": "object",
+    "required": [
+      "id",
+      "name_en",
+      "paper_ids"
+    ],
+    "properties": {
+      "affiliation": {
+        "type": [
+          "null",
+          "string"
+        ]
+      },
+      "affiliation_scope": {
+        "type": "string"
+      },
+      "checked_on": {
+        "type": "string"
+      },
+      "focus_ja": {
+        "type": "string"
+      },
+      "id": {
+        "type": "string",
+        "minLength": 1
+      },
+      "name_en": {
+        "type": "string"
+      },
+      "paper_ids": {
+        "type": "array",
+        "items": {
+          "type": "string"
+        }
+      },
+      "step1_affiliation": {
+        "type": [
+          "null",
+          "string"
+        ]
+      },
+      "verification": {
+        "type": "string"
+      }
+    },
+    "additionalProperties": false
+  }
+}

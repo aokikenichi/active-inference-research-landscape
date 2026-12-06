@@ -1,0 +1,147 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "labs",
+  "type": "array",
+  "items": {
+    "type": "object",
+    "required": [
+      "id",
+      "title_ja",
+      "title_en",
+      "equation_ids",
+      "experiment_ids",
+      "paper_ids",
+      "evidence_ids",
+      "public",
+      "spec_path",
+      "fixtures_path"
+    ],
+    "properties": {
+      "algorithm_ja": {
+        "type": "string"
+      },
+      "checked_on": {
+        "type": "string"
+      },
+      "control_contract": {
+        "type": "array",
+        "items": {
+          "type": "object"
+        }
+      },
+      "difficulty": {
+        "type": "string"
+      },
+      "domain_ids": {
+        "type": "array",
+        "items": {
+          "type": "string"
+        }
+      },
+      "equation_ids": {
+        "type": "array",
+        "items": {
+          "type": "string"
+        }
+      },
+      "evidence_ids": {
+        "type": "array",
+        "items": {
+          "type": "string"
+        }
+      },
+      "evidence_type": {
+        "type": "string"
+      },
+      "experiment_ids": {
+        "type": "array",
+        "items": {
+          "type": "string"
+        }
+      },
+      "fixtures_path": {
+        "type": [
+          "null",
+          "string"
+        ]
+      },
+      "goal_ja": {
+        "type": "string"
+      },
+      "id": {
+        "type": "string",
+        "minLength": 1
+      },
+      "inherits_step1": {
+        "type": "array",
+        "items": {
+          "type": "string"
+        }
+      },
+      "input_parameter_status": {
+        "type": "string"
+      },
+      "input_parameters": {
+        "type": "array",
+        "items": {
+          "type": "object"
+        }
+      },
+      "interpretation_note_ja": {
+        "type": "string"
+      },
+      "js_portability_ja": {
+        "type": "string"
+      },
+      "launch_seed": {
+        "type": "integer"
+      },
+      "outputs_ja": {
+        "type": "array",
+        "items": {
+          "type": "string"
+        }
+      },
+      "paper_ids": {
+        "type": "array",
+        "items": {
+          "type": "string"
+        }
+      },
+      "public": {
+        "type": "boolean"
+      },
+      "recommended_v1": {
+        "type": "boolean"
+      },
+      "source_urls": {
+        "type": "array",
+        "items": {
+          "type": "string"
+        }
+      },
+      "spec_path": {
+        "type": [
+          "null",
+          "string"
+        ]
+      },
+      "step4_fixture_count": {
+        "type": "integer"
+      },
+      "title_en": {
+        "type": "string"
+      },
+      "title_ja": {
+        "type": "string"
+      },
+      "verification": {
+        "type": "string"
+      },
+      "visualisation_ja": {
+        "type": "string"
+      }
+    },
+    "additionalProperties": false
+  }
+}

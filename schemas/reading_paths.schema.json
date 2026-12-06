@@ -1,0 +1,86 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "reading_paths",
+  "type": "array",
+  "items": {
+    "type": "object",
+    "required": [
+      "id",
+      "title_en",
+      "prerequisites_ja",
+      "page_ids",
+      "paper_ids",
+      "lab_ids"
+    ],
+    "properties": {
+      "checked_on": {
+        "type": "string"
+      },
+      "difficulty": {
+        "type": "string"
+      },
+      "domain_ids": {
+        "type": "array",
+        "items": {
+          "type": "string"
+        }
+      },
+      "equation_ids": {
+        "type": "array",
+        "items": {
+          "type": "string"
+        }
+      },
+      "evidence_type": {
+        "type": "string"
+      },
+      "id": {
+        "type": "string",
+        "minLength": 1
+      },
+      "lab_ids": {
+        "type": "array",
+        "items": {
+          "type": "string"
+        }
+      },
+      "page_ids": {
+        "type": "array",
+        "items": {
+          "type": "string"
+        }
+      },
+      "paper_ids": {
+        "type": "array",
+        "items": {
+          "type": "string"
+        }
+      },
+      "prerequisites_ja": {
+        "type": "string"
+      },
+      "sequence_ja": {
+        "type": "array",
+        "items": {
+          "type": "string"
+        }
+      },
+      "source_urls": {
+        "type": "array",
+        "items": {
+          "type": "string"
+        }
+      },
+      "title_en": {
+        "type": "string"
+      },
+      "title_ja": {
+        "type": "string"
+      },
+      "verification": {
+        "type": "string"
+      }
+    },
+    "additionalProperties": false
+  }
+}

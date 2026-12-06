@@ -1,0 +1,61 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "timeline",
+  "type": "array",
+  "items": {
+    "type": "object",
+    "required": [
+      "id",
+      "sort_year",
+      "tracks",
+      "period",
+      "paper_ids",
+      "summary_ja"
+    ],
+    "properties": {
+      "checked_on": {
+        "type": "string"
+      },
+      "domain_ids": {
+        "type": "array",
+        "items": {
+          "type": "string"
+        }
+      },
+      "id": {
+        "type": "string",
+        "minLength": 1
+      },
+      "impact_ja": {
+        "type": "string"
+      },
+      "paper_ids": {
+        "type": "array",
+        "items": {
+          "type": "string"
+        }
+      },
+      "period": {
+        "type": "string"
+      },
+      "sort_year": {
+        "type": "integer",
+        "minimum": 1700,
+        "maximum": 2030
+      },
+      "summary_ja": {
+        "type": "string"
+      },
+      "tracks": {
+        "type": "array",
+        "items": {
+          "type": "string"
+        }
+      },
+      "verification": {
+        "type": "string"
+      }
+    },
+    "additionalProperties": false
+  }
+}

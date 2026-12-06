@@ -1,0 +1,44 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "robots",
+  "type": "array",
+  "items": {
+    "type": "object",
+    "required": [
+      "id",
+      "environment",
+      "paper_ids"
+    ],
+    "properties": {
+      "environment": {
+        "type": "string"
+      },
+      "evidence_ids": {
+        "type": "array",
+        "items": {
+          "type": "string"
+        }
+      },
+      "id": {
+        "type": "string",
+        "minLength": 1
+      },
+      "paper_ids": {
+        "type": "array",
+        "items": {
+          "type": "string"
+        }
+      },
+      "platform": {
+        "type": [
+          "null",
+          "string"
+        ]
+      },
+      "task_ja": {
+        "type": "string"
+      }
+    },
+    "additionalProperties": false
+  }
+}

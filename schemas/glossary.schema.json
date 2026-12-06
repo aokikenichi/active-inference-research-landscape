@@ -1,0 +1,57 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "glossary",
+  "type": "array",
+  "items": {
+    "type": "object",
+    "required": [
+      "id",
+      "term_ja",
+      "term_en",
+      "definition_ja"
+    ],
+    "properties": {
+      "checked_on": {
+        "type": "string"
+      },
+      "definition_ja": {
+        "type": "string"
+      },
+      "difficulty": {
+        "type": "string"
+      },
+      "domain_ids": {
+        "type": "array",
+        "items": {
+          "type": "string"
+        }
+      },
+      "equation_ids": {
+        "type": "array",
+        "items": {
+          "type": "string"
+        }
+      },
+      "id": {
+        "type": "string",
+        "minLength": 1
+      },
+      "paper_ids": {
+        "type": "array",
+        "items": {
+          "type": "string"
+        }
+      },
+      "term_en": {
+        "type": "string"
+      },
+      "term_ja": {
+        "type": "string"
+      },
+      "verification": {
+        "type": "string"
+      }
+    },
+    "additionalProperties": false
+  }
+}

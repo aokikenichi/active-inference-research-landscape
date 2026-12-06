@@ -1,0 +1,53 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "original_paper_audit",
+  "type": "array",
+  "items": {
+    "type": "object",
+    "required": [
+      "id",
+      "step1_entry",
+      "verification"
+    ],
+    "properties": {
+      "changes": {
+        "type": "array",
+        "items": {
+          "type": "string"
+        }
+      },
+      "direct_http_status": {
+        "type": "string"
+      },
+      "doi": {
+        "type": [
+          "null",
+          "string"
+        ],
+        "pattern": "^10\\.\\d{4,9}/\\S+$"
+      },
+      "id": {
+        "type": "string",
+        "minLength": 1
+      },
+      "source_url": {
+        "type": "string"
+      },
+      "step1_entry": {
+        "type": "string"
+      },
+      "step1_identifier": {
+        "type": "string"
+      },
+      "verification": {
+        "type": "string"
+      },
+      "year": {
+        "type": "integer",
+        "minimum": 1700,
+        "maximum": 2030
+      }
+    },
+    "additionalProperties": false
+  }
+}

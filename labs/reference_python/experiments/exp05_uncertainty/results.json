@@ -1,0 +1,87 @@
+{
+  "rows": [
+    {
+      "sensor": "inspect",
+      "state_ig": 0.5252030328257723,
+      "state_observation": 1,
+      "state_posterior": [
+        0.04,
+        0.96
+      ],
+      "parameter_ig": 0.009900019984027453,
+      "parameter_pred_mean": 0.5,
+      "parameter_observation": 1,
+      "beta_prior": [
+        25,
+        25
+      ],
+      "beta_posterior": [
+        26,
+        25
+      ],
+      "structure_ig": 0.00500836684635686,
+      "structure_observation": 0,
+      "structure_posterior": [
+        0.55,
+        0.45
+      ]
+    },
+    {
+      "sensor": "calibrate",
+      "state_ig": 0.00500836684635686,
+      "state_observation": 0,
+      "state_posterior": [
+        0.55,
+        0.45
+      ],
+      "parameter_ig": 0.3068528194400547,
+      "parameter_pred_mean": 0.5,
+      "parameter_observation": 1,
+      "beta_prior": [
+        0.5,
+        0.5
+      ],
+      "beta_posterior": [
+        1.5,
+        0.5
+      ],
+      "structure_ig": 0.020135513550688766,
+      "structure_observation": 0,
+      "structure_posterior": [
+        0.6,
+        0.4
+      ]
+    },
+    {
+      "sensor": "probe_rule",
+      "state_ig": 0.020135513550688766,
+      "state_observation": 1,
+      "state_posterior": [
+        0.4,
+        0.6
+      ],
+      "parameter_ig": 0.024375777384517572,
+      "parameter_pred_mean": 0.5,
+      "parameter_observation": 1,
+      "beta_prior": [
+        10,
+        10
+      ],
+      "beta_posterior": [
+        11,
+        10
+      ],
+      "structure_ig": 0.4661796580593408,
+      "structure_observation": 1,
+      "structure_posterior": [
+        0.06,
+        0.94
+      ]
+    }
+  ],
+  "choice_by_uncertainty": {
+    "state_ig": "inspect",
+    "parameter_ig": "calibrate",
+    "structure_ig": "probe_rule"
+  }
+}

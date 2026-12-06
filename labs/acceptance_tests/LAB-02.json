@@ -1,0 +1,19 @@
+{
+  "lab_id": "LAB-02",
+  "numeric_cases": [
+    "efe_at_0.01",
+    "efe_at_0.05",
+    "efe_at_0.5",
+    "efe_at_0.95",
+    "efe_at_0.99",
+    "vfe_gap"
+  ],
+  "interactive_criteria": [
+    "keyboard_operation",
+    "labeled_controls",
+    "reset_restores_defaults_and_seed",
+    "accessible_table",
+    "invalid_input_retains_last_valid_value",
+    "deep_link_and_mobile"
+  ]
+}
