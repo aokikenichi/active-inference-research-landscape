@@ -31,6 +31,9 @@ function breadcrumbs(ctx) {
   return chain.length ? `<nav class="breadcrumbs" aria-label="パンくず"><ol>${chain.map(id =>
     `<li>${ctx.link(id, id === 'home' ? 'Home' : routeFor(id).title_ja)}</li>`).join('')}<li aria-current="page">${e(ctx.route.title_ja)}</li></ol></nav>` : '';
 }
+function seriesNav(footer = false) {
+  return '<nav class="wrap series-nav'+(footer?' series-footer':'')+'" aria-label="研究シリーズと個人サイト"><a href="https://aokikenichi.github.io/">個人サイトへ戻る</a><span class="series-label">研究シリーズ</span><a href="https://aokikenichi.github.io/jepa-research-landscape/">JEPA</a><a href="https://aokikenichi.github.io/successor-representation-landscape/">SR</a><a href="https://aokikenichi.github.io/active-inference-research-landscape/" aria-current="true">能動推論</a></nav>';
+}
 export function layout(ctx, {title, description, body, missing = false}) {
   const fullTitle = ctx.route.id === 'home' ? siteName : `${title} | ${siteName}`;
   const canonical = new URL(ctx.route.path, origin).href;
@@ -52,11 +55,11 @@ ${ctx.link('home', '', 'class="brand" aria-label="Active Inference Research Land
   '><span class="brand-symbol" aria-hidden="true">∴</span><span><strong>Research Landscape</strong><small>VOL. 03 · ACTIVE INFERENCE</small></span></a>')}
 <nav class="desktop-nav" aria-label="主ナビゲーション">${nav(ctx, navigation.primary)}</nav>
 <details class="mobile-nav"><summary>メニュー</summary><nav aria-label="主ナビゲーション">${nav(ctx, navigation.mobile)}</nav></details>
-</div></header>
+</div>${seriesNav()}</header>
 <main class="wrap" id="main" tabindex="-1">${breadcrumbs(ctx)}${body}</main>
 <footer class="site-footer"><div class="wrap footer-inner"><div><strong>${siteName}</strong>
 <p>Research Landscape Vol. 03 · ${version} · 調査基準日 ${siteConfig.research_cutoff}</p></div>
-<nav aria-label="補助ナビゲーション">${nav(ctx, navigation.footer)}</nav></div></footer></body></html>`;
+<nav aria-label="補助ナビゲーション">${nav(ctx, navigation.footer)}</nav></div>${seriesNav(true)}</footer></body></html>`;
 }
 function home(ctx, source) {
   const [intro, remaining] = source.split('{{figure:FIG-01}}');
